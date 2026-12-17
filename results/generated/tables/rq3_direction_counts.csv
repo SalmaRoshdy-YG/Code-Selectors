@@ -1,0 +1,7 @@
+unit,metric,configurations,positive,negative,zero,holm_or_bh_significant,significant_positive,significant_negative
+external,AUROC,42,41,1,0,39,39,0
+external,Pairwise accuracy,42,2,36,4,20,0,20
+external,Top-1 accuracy,42,0,38,4,29,0,29
+fixed,AUROC,47,45,2,0,17,17,0
+fixed,Pairwise accuracy,47,14,30,3,0,0,0
+fixed,Top-1 accuracy,47,12,24,11,1,0,1

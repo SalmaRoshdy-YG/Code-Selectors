@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "independent_point_checks": 81,
+  "fit_eval_partition_groups": 18,
+  "paired_rows_checked": 135,
+  "disputed_records": 20,
+  "candidates_in_sensitivity_predictions": 16528,
+  "limitations": "Bootstrap intervals use the reviewed task-cluster kernel; independent verification here recomputes all point metrics and pairing, not each bootstrap replicate."
+}

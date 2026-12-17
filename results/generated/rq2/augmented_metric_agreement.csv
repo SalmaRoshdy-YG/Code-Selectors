@@ -1,0 +1,21 @@
+unit,cohort,metric_a,metric_b,n_configurations,spearman,kendall,interpretation
+external,full,somers_d,auroc,42,0.9387407827566648,0.8118466898954705,descriptive rank correlation across fitted configurations
+external,full,somers_d,pair_accuracy,42,-0.19830436855752145,-0.11301800790368317,descriptive rank correlation across fitted configurations
+external,full,somers_d,top1,42,-0.43678284387690447,-0.2741406037384011,descriptive rank correlation across fitted configurations
+external,full,somers_d,auprc_incorrect,42,0.769062474677903,0.6236933797909407,descriptive rank correlation across fitted configurations
+external,full,auroc,pair_accuracy,42,0.007627091098366211,0.014127250987960397,descriptive rank correlation across fitted configurations
+external,full,auroc,top1,42,-0.22642290439458407,-0.14236486288560746,descriptive rank correlation across fitted configurations
+external,full,auroc,auprc_incorrect,42,0.9087594198201119,0.7932636469221834,descriptive rank correlation across fitted configurations
+external,full,pair_accuracy,top1,42,0.9424045615850555,0.8348242390602795,descriptive rank correlation across fitted configurations
+external,full,pair_accuracy,auprc_incorrect,42,0.2559943873972914,0.19542697200011885,descriptive rank correlation across fitted configurations
+external,full,top1,auprc_incorrect,42,0.007301347687392535,0.03882678078698385,descriptive rank correlation across fitted configurations
+fixed,full,somers_d,auroc,47,0.9257631822386679,0.7650323774283072,descriptive rank correlation across fitted configurations
+fixed,full,somers_d,pair_accuracy,47,0.15064216335384875,0.10992350252373724,descriptive rank correlation across fitted configurations
+fixed,full,somers_d,top1,47,0.22379466384392996,0.16823182760973543,descriptive rank correlation across fitted configurations
+fixed,full,somers_d,auprc_incorrect,47,0.924722479185939,0.7724329324699354,descriptive rank correlation across fitted configurations
+fixed,full,auroc,pair_accuracy,47,0.27577234743002954,0.18258480080213982,descriptive rank correlation across fitted configurations
+fixed,full,auroc,top1,47,0.33854622234797527,0.24321515648721753,descriptive rank correlation across fitted configurations
+fixed,full,auroc,auprc_incorrect,47,0.9549028677150787,0.8186864014801112,descriptive rank correlation across fitted configurations
+fixed,full,pair_accuracy,top1,47,0.8595027832186906,0.7183039657799101,descriptive rank correlation across fitted configurations
+fixed,full,pair_accuracy,auprc_incorrect,47,0.20345948099673042,0.13787015570773822,descriptive rank correlation across fitted configurations
+fixed,full,top1,auprc_incorrect,47,0.24488099083807432,0.16630917815133847,descriptive rank correlation across fitted configurations

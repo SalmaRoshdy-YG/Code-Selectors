@@ -1,0 +1,8 @@
+unit,partition,training_candidates,training_tasks,evaluation_candidates,evaluation_tasks,task_disjoint,features_M2,features_M3
+oof,0,3606,1202,1005,335,True,"model,benchmark","model,benchmark,crashed"
+oof,1,3606,1202,1005,335,True,"model,benchmark","model,benchmark,crashed"
+oof,2,3609,1203,1002,334,True,"model,benchmark","model,benchmark,crashed"
+oof,3,3609,1203,1002,334,True,"model,benchmark","model,benchmark,crashed"
+oof,4,3615,1205,996,332,True,"model,benchmark","model,benchmark,crashed"
+fixed,fixed,4005,1335,507,169,True,"model,benchmark","model,benchmark,crashed"
+external,external,4005,1335,1833,611,True,"model,benchmark","model,benchmark,crashed"

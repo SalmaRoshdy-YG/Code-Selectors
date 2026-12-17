@@ -1,0 +1,349 @@
+{
+  "status": "PASS",
+  "regenerated_with_different_bytes": [],
+  "checks_passed": 85,
+  "checks_failed": 0,
+  "passed": [
+    {
+      "check": "bootstrap kernel compiles",
+      "detail": ""
+    },
+    {
+      "check": "synthetic metric and edge-case tests pass",
+      "detail": "passed"
+    },
+    {
+      "check": "candidate count is 6843",
+      "detail": "6843"
+    },
+    {
+      "check": "candidate keys unique",
+      "detail": "0"
+    },
+    {
+      "check": "task count is 2281",
+      "detail": "2281"
+    },
+    {
+      "check": "three generators",
+      "detail": "['DeepSeek', 'Llama', 'Qwen']"
+    },
+    {
+      "check": "four benchmarks",
+      "detail": "['BigCodeBench', 'HumanEvalPlus', 'LiveCodeBench', 'MBPP']"
+    },
+    {
+      "check": "oof candidate coverage",
+      "detail": "pred=5010 pop=5010"
+    },
+    {
+      "check": "oof keys unique",
+      "detail": ""
+    },
+    {
+      "check": "fixed candidate coverage",
+      "detail": "pred=507 pop=507"
+    },
+    {
+      "check": "fixed keys unique",
+      "detail": ""
+    },
+    {
+      "check": "external candidate coverage",
+      "detail": "pred=1833 pop=1833"
+    },
+    {
+      "check": "external keys unique",
+      "detail": ""
+    },
+    {
+      "check": "RQ3 candidate keys unique: predictions_oof_all.csv",
+      "detail": ""
+    },
+    {
+      "check": "RQ3 candidate keys unique: predictions_fixed.csv",
+      "detail": ""
+    },
+    {
+      "check": "RQ3 candidate keys unique: predictions_external.csv",
+      "detail": ""
+    },
+    {
+      "check": "all 27 LLM judge configurations are packaged",
+      "detail": "27"
+    },
+    {
+      "check": "fixed archived augmentation inventory",
+      "detail": "50"
+    },
+    {
+      "check": "external archived augmentation inventory",
+      "detail": "42"
+    },
+    {
+      "check": "task-disjoint lineage: results/generated/rq1/prior_fit_checks.csv",
+      "detail": ""
+    },
+    {
+      "check": "task-disjoint lineage: results/generated/rq3/fit_lineage.csv",
+      "detail": ""
+    },
+    {
+      "check": "task-disjoint lineage: results/generated/sensitivity/augmentation_fit_lineage.csv",
+      "detail": ""
+    },
+    {
+      "check": "RQ1 OOF headline points reproduce: auroc",
+      "detail": "0.0"
+    },
+    {
+      "check": "RQ1 OOF headline points reproduce: pair_accuracy",
+      "detail": "0.0"
+    },
+    {
+      "check": "RQ1 OOF headline points reproduce: top1",
+      "detail": "0.0"
+    },
+    {
+      "check": "RQ1 all expected method rows found",
+      "detail": "matched 108 methods of 108"
+    },
+    {
+      "check": "all RQ1 point rows and candidate/task counts align",
+      "detail": "11718 regenerated / 11718 reference rows; 11718 keyed matches"
+    },
+    {
+      "check": "all RQ1 point estimates reproduce",
+      "detail": "0.0"
+    },
+    {
+      "check": "all RQ1 paired macro contrasts align",
+      "detail": "14976 regenerated / 14976 reference rows; 14976 keyed matches"
+    },
+    {
+      "check": "all RQ1 paired effect values reproduce",
+      "detail": "0.0"
+    },
+    {
+      "check": "all RQ1 paired lo_new values reproduce",
+      "detail": "0.0"
+    },
+    {
+      "check": "all RQ1 paired hi_new values reproduce",
+      "detail": "0.0"
+    },
+    {
+      "check": "all RQ1 paired valid-draw counts reproduce",
+      "detail": "14976 paired rows"
+    },
+    {
+      "check": "RQ1 absolute CI: auroc",
+      "detail": "108 methods"
+    },
+    {
+      "check": "RQ1 absolute CI: pair_accuracy",
+      "detail": "108 methods"
+    },
+    {
+      "check": "RQ1 absolute CI: top1",
+      "detail": "108 methods"
+    },
+    {
+      "check": "RQ1 pooled/task-weighted sensitivity points reproduce (excluding orientation-different no_code flag)",
+      "detail": "324 matched method-metric rows; no_code orientation checked separately"
+    },
+    {
+      "check": "archived pooled no_code reference is the inverted correctness-score orientation",
+      "detail": "inverted-score reference=[0.49745497259201255, 0.4965701219512195, 0.48842315369261474]; archived=[0.4974549725920125, 0.4965701219512195, 0.4884231536926138]"
+    },
+    {
+      "check": "fixed held-out probabilities reproduce: M3",
+      "detail": "1.6653345369377348e-16"
+    },
+    {
+      "check": "fixed held-out probabilities reproduce: M3+orig_s42",
+      "detail": "2.220446049250313e-16"
+    },
+    {
+      "check": "fixed held-out probabilities reproduce: M3+orig_s43",
+      "detail": "1.3440359936112145e-12"
+    },
+    {
+      "check": "fixed held-out probabilities reproduce: M3+orig_s44",
+      "detail": "4.440892098500626e-16"
+    },
+    {
+      "check": "all RQ3 paired contrast rows align",
+      "detail": "3042 / 3042 rows"
+    },
+    {
+      "check": "all RQ3 paired estimate values reproduce",
+      "detail": "0.0"
+    },
+    {
+      "check": "all RQ3 paired lo values reproduce",
+      "detail": "0.0"
+    },
+    {
+      "check": "all RQ3 paired hi values reproduce",
+      "detail": "0.0"
+    },
+    {
+      "check": "all RQ3 paired p_boot values reproduce",
+      "detail": "0.0"
+    },
+    {
+      "check": "all RQ3 paired p_adjusted values reproduce",
+      "detail": "0.0"
+    },
+    {
+      "check": "all RQ3 performance rows align",
+      "detail": "1134 / 1134 rows"
+    },
+    {
+      "check": "all RQ3 auc values reproduce (atol=1e-09)",
+      "detail": "0.0"
+    },
+    {
+      "check": "all RQ3 macro_pair values reproduce (atol=1e-09)",
+      "detail": "0.0"
+    },
+    {
+      "check": "all RQ3 top1 values reproduce (atol=1e-09)",
+      "detail": "0.0"
+    },
+    {
+      "check": "all RQ3 somers_d values reproduce (atol=1e-09)",
+      "detail": "0.0"
+    },
+    {
+      "check": "all RQ3 brier values reproduce (atol=1e-05)",
+      "detail": "1.8174854386904249e-06"
+    },
+    {
+      "check": "all RQ3 log_loss values reproduce (atol=1e-05)",
+      "detail": "4.558587401004566e-06"
+    },
+    {
+      "check": "crash-independent held-out output contains no crash feature",
+      "detail": "benchmark,model,task_id,sol_idx,label_full,unit,method,M2,M3,M2_plus_score,M3_plus_score,base_score_column,m3_augmentation_column"
+    },
+    {
+      "check": "crash-independent scores finite",
+      "detail": ""
+    },
+    {
+      "check": "no duplicate candidate-method rows",
+      "detail": ""
+    },
+    {
+      "check": "archived independent verification reports 208 passed checks",
+      "detail": "208"
+    },
+    {
+      "check": "local independent verification passes",
+      "detail": "PASS"
+    },
+    {
+      "check": "local independent verification count",
+      "detail": "208"
+    },
+    {
+      "check": "BigCodeBench disputed-record sensitivity rows match",
+      "detail": "117 vs 117"
+    },
+    {
+      "check": "BigCodeBench sensitivity point estimates",
+      "detail": "max abs error=0"
+    },
+    {
+      "check": "BigCodeBench independent checks pass",
+      "detail": "PASS"
+    },
+    {
+      "check": "RQ2 external full correlations match restricted archived scores",
+      "detail": "42"
+    },
+    {
+      "check": "RQ2 external recorded_nc correlations match restricted archived scores",
+      "detail": "42"
+    },
+    {
+      "check": "RQ2 external recorded_nc_exposed_pass correlations match restricted archived scores",
+      "detail": "42"
+    },
+    {
+      "check": "RQ2 fixed full correlations match restricted archived scores",
+      "detail": "47"
+    },
+    {
+      "check": "RQ2 fixed recorded_nc correlations match restricted archived scores",
+      "detail": "47"
+    },
+    {
+      "check": "RQ2 fixed recorded_nc_exposed_pass correlations match restricted archived scores",
+      "detail": "47"
+    },
+    {
+      "check": "RQ3 manuscript groups complete",
+      "detail": ""
+    },
+    {
+      "check": "RQ3 external auc methods, effects and corrections",
+      "detail": "42"
+    },
+    {
+      "check": "RQ3 external auc direction and significance counts",
+      "detail": "[42, 41, 1, 0, 39, 39, 0]"
+    },
+    {
+      "check": "RQ3 external macro_pair methods, effects and corrections",
+      "detail": "42"
+    },
+    {
+      "check": "RQ3 external macro_pair direction and significance counts",
+      "detail": "[42, 2, 36, 4, 20, 0, 20]"
+    },
+    {
+      "check": "RQ3 external top1 methods, effects and corrections",
+      "detail": "42"
+    },
+    {
+      "check": "RQ3 external top1 direction and significance counts",
+      "detail": "[42, 0, 38, 4, 29, 0, 29]"
+    },
+    {
+      "check": "RQ3 fixed auc methods, effects and corrections",
+      "detail": "47"
+    },
+    {
+      "check": "RQ3 fixed auc direction and significance counts",
+      "detail": "[47, 45, 2, 0, 17, 17, 0]"
+    },
+    {
+      "check": "RQ3 fixed macro_pair methods, effects and corrections",
+      "detail": "47"
+    },
+    {
+      "check": "RQ3 fixed macro_pair direction and significance counts",
+      "detail": "[47, 14, 30, 3, 0, 0, 0]"
+    },
+    {
+      "check": "RQ3 fixed top1 methods, effects and corrections",
+      "detail": "47"
+    },
+    {
+      "check": "RQ3 fixed top1 direction and significance counts",
+      "detail": "[47, 12, 24, 11, 1, 0, 1]"
+    },
+    {
+      "check": "Independent publication checks",
+      "detail": "passed"
+    },
+    {
+      "check": "SHA256 and regenerated output checks",
+      "detail": "[]"
+    }
+  ],
+  "failed": []
+}

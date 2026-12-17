@@ -1,0 +1,5 @@
+benchmark,component,candidates,tasks,crashes,mismatches,exposed_slots,trace_slots,markers,common_input_tasks,all_markers_tasks,short_stdout_tasks
+BigCodeBench,test_errored,3396,1132,777,0,8529,8470,8173,1132.0,1030.0,0.0
+HumanEvalPlus,call_failed,492,164,19,2,26424,26424,25822,164.0,139.0,0.0
+LiveCodeBench,lcb_exposed_crash,1833,611,527,17,23547,23547,21427,611.0,379.0,217.0
+MBPP,call_failed,1122,374,116,0,56532,56532,53009,374.0,293.0,0.0

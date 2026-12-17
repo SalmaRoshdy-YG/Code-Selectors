@@ -1,0 +1,13 @@
+unit,baseline,metric,configurations,positive,negative,zero,exploratory_fdr
+external,M2,auroc,46,44,2,0,BH within unit x aggregation x benchmark x metric family
+external,M2,pair_accuracy,46,3,37,6,BH within unit x aggregation x benchmark x metric family
+external,M2,top1_accuracy,46,0,41,5,BH within unit x aggregation x benchmark x metric family
+external,M3,auroc,46,45,1,0,BH within unit x aggregation x benchmark x metric family
+external,M3,pair_accuracy,46,2,38,6,BH within unit x aggregation x benchmark x metric family
+external,M3,top1_accuracy,46,0,40,6,BH within unit x aggregation x benchmark x metric family
+fixed,M2,auroc,54,53,1,0,BH within unit x aggregation x benchmark x metric family
+fixed,M2,pair_accuracy,54,26,26,2,BH within unit x aggregation x benchmark x metric family
+fixed,M2,top1_accuracy,54,21,21,12,BH within unit x aggregation x benchmark x metric family
+fixed,M3,auroc,54,52,2,0,BH within unit x aggregation x benchmark x metric family
+fixed,M3,pair_accuracy,54,14,34,6,BH within unit x aggregation x benchmark x metric family
+fixed,M3,top1_accuracy,54,12,24,18,BH within unit x aggregation x benchmark x metric family

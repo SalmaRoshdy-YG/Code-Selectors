@@ -1,0 +1,13 @@
+unit,baseline,metric,configurations,positive,negative,zero,ci_positive,ci_negative
+external,M2,auroc,42,40,2,0,37,0
+external,M2,pair_accuracy,42,3,35,4,0,26
+external,M2,top1_accuracy,42,0,39,3,0,38
+external,M3,auroc,42,41,1,0,40,0
+external,M3,pair_accuracy,42,2,36,4,0,24
+external,M3,top1_accuracy,42,0,38,4,0,31
+fixed,M2,auroc,47,46,1,0,33,0
+fixed,M2,pair_accuracy,47,21,25,1,4,3
+fixed,M2,top1_accuracy,47,18,21,8,1,4
+fixed,M3,auroc,47,45,2,0,22,0
+fixed,M3,pair_accuracy,47,14,30,3,1,1
+fixed,M3,top1_accuracy,47,12,24,11,0,2

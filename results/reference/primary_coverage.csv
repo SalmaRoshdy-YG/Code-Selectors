@@ -1,0 +1,10 @@
+unit,cohort,benchmarks,rows,tasks,generators,missing_prior
+oof,full,3,5010,1670,3,0
+oof,recorded_nc,3,4098,1560,3,0
+oof,exposed_pass_nc,3,2858,1273,3,0
+fixed,full,3,507,169,3,0
+fixed,recorded_nc,3,419,162,3,0
+fixed,exposed_pass_nc,3,280,131,3,0
+external,full,1,1833,611,3,0
+external,recorded_nc,1,1306,577,3,0
+external,exposed_pass_nc,1,650,411,3,0

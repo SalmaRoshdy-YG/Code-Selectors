@@ -1,0 +1,11 @@
+unit,baseline,configurations,no_set_change,median_changed,max_changed,median_improved,median_worsened,median_neutral,median_net
+external,G,42,1,70.5,329.0,1.0,20.0,48.0,-18.5
+external,M2,42,3,72.5,309.0,1.0,20.0,50.0,-19.5
+external,M3,42,3,52.0,246.0,0.0,15.0,36.0,-14.0
+external,P1,42,8,27.5,120.0,0.0,5.0,21.0,-5.0
+external,P2,42,14,5.0,71.0,0.0,1.0,4.5,-1.0
+fixed,G,47,4,16.0,140.0,2.0,2.0,12.0,0.0
+fixed,M2,47,3,14.0,117.0,2.0,2.0,12.0,0.0
+fixed,M3,47,0,10.0,107.0,1.0,1.0,7.0,0.0
+fixed,P1,47,17,6.0,32.0,1.0,0.0,6.0,0.0
+fixed,P2,47,20,2.0,29.0,0.0,0.0,2.0,0.0

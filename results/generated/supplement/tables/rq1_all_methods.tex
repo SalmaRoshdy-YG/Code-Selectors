@@ -1,0 +1,114 @@
+\begin{longtable}{lrrr}
+\caption{All compatible OOF evaluator configurations, full population, equal-benchmark macro.}\label{tab:rq1-all-rep}\\
+\hline Method & AUROC & Pairwise accuracy & Top-1 \\
+\hline
+AllExposed b384 s43 & 0.6859 & 0.6876 & 0.6760 \\
+AllExposed b384 s44 & 0.6873 & 0.6800 & 0.6712 \\
+AllExposed b510 s42 & 0.6716 & 0.6591 & 0.6582 \\
+DeepSeek-R1 CodeJudge (static) & 0.7403 & 0.7698 & 0.7060 \\
+DeepSeek-R1 CodeJudge (+ inputs) & 0.7483 & 0.7698 & 0.7096 \\
+DeepSeek-R1 CodeJudge (+ trace) & 0.7952 & 0.8326 & 0.7301 \\
+Llama CodeJudge (static) & 0.5553 & 0.5204 & 0.6164 \\
+Llama CodeJudge (+ inputs) & 0.5668 & 0.5350 & 0.6243 \\
+Llama CodeJudge (+ trace) & 0.6440 & 0.5954 & 0.6449 \\
+Qwen CodeJudge (static) & 0.6181 & 0.5969 & 0.6415 \\
+Qwen CodeJudge (+ inputs) & 0.6207 & 0.6024 & 0.6446 \\
+Qwen CodeJudge (+ trace) & 0.7026 & 0.6885 & 0.6735 \\
+Crash detector & 0.6440 & 0.6505 & 0.6596 \\
+Code-DiTing 1.5B & 0.7542 & 0.7228 & 0.6905 \\
+Code-DiTing 7B & 0.7958 & 0.7808 & 0.7056 \\
+gate alltests b384 s43 & 0.7060 & 0.6972 & 0.6792 \\
+gate alltests b384 s44 & 0.7046 & 0.6876 & 0.6739 \\
+gate alltests b510 s42 & 0.6930 & 0.6685 & 0.6609 \\
+gate notrace s42 & 0.6921 & 0.6489 & 0.6523 \\
+gate notrace s43 & 0.7001 & 0.6682 & 0.6626 \\
+gate notrace s44 & 0.6943 & 0.6679 & 0.6599 \\
+gate orig s42 & 0.7089 & 0.7046 & 0.6814 \\
+gate orig s43 & 0.7141 & 0.6802 & 0.6730 \\
+gate orig s44 & 0.7153 & 0.6798 & 0.6789 \\
+DeepSeek-R1 ICE-Score (static) & 0.7192 & 0.7572 & 0.7020 \\
+DeepSeek-R1 ICE-Score (+ inputs) & 0.7370 & 0.7678 & 0.7083 \\
+DeepSeek-R1 ICE-Score (+ trace) & 0.7677 & 0.7883 & 0.7187 \\
+Llama ICE-Score (static) & 0.5744 & 0.5287 & 0.6203 \\
+Llama ICE-Score (+ inputs) & 0.5857 & 0.5397 & 0.6235 \\
+Llama ICE-Score (+ trace) & 0.6396 & 0.5828 & 0.6390 \\
+Qwen ICE-Score (static) & 0.6114 & 0.5870 & 0.6366 \\
+Qwen ICE-Score (+ inputs) & 0.6684 & 0.6147 & 0.6494 \\
+Qwen ICE-Score (+ trace) & 0.7345 & 0.7112 & 0.6835 \\
+LEVER noexec s42 & 0.6306 & 0.5424 & 0.6322 \\
+LEVER (verifier) & 0.7193 & 0.6894 & 0.6795 \\
+Logistic M2 & 0.6257 & 0.8120 & 0.7295 \\
+lr refitNC & 0.6250 & 0.8120 & 0.7295 \\
+Logistic M3 & 0.7278 & 0.8678 & 0.7481 \\
+no code & 0.5049 & 0.5050 & 0.6133 \\
+No-trace s42 & 0.5741 & 0.4920 & 0.6029 \\
+No-trace s43 & 0.5807 & 0.5353 & 0.6182 \\
+No-trace s44 & 0.5802 & 0.5355 & 0.6202 \\
+OPENIA & 0.7396 & 0.7717 & 0.7112 \\
+ICT-Eval & 0.6727 & 0.6499 & 0.6611 \\
+ICT-Eval s42 & 0.6682 & 0.6671 & 0.6638 \\
+ICT-Eval s43 & 0.6728 & 0.6404 & 0.6559 \\
+ICT-Eval s44 & 0.6773 & 0.6421 & 0.6636 \\
+Benchmark success rate & 0.4462 & 0.5000 & 0.6119 \\
+Generator success rate by benchmark & 0.6228 & 0.8120 & 0.7295 \\
+prior benchmark model nc & 0.7269 & 0.8678 & 0.7481 \\
+prior benchmark nc & 0.6018 & 0.6505 & 0.6596 \\
+Overall success rate & 0.4945 & 0.5000 & 0.6119 \\
+prior global nc & 0.6344 & 0.6505 & 0.6596 \\
+Generator success rate & 0.6407 & 0.8120 & 0.7295 \\
+Combined rule & 0.7404 & 0.8678 & 0.7481 \\
+RankEF & 0.5826 & 0.4698 & 0.5949 \\
+update alltests b384 s43 & 0.7532 & 0.8627 & 0.7484 \\
+update alltests b384 s44 & 0.7469 & 0.8639 & 0.7478 \\
+update alltests b510 s42 & 0.7418 & 0.8608 & 0.7449 \\
+update codejudge DeepSeek & 0.8266 & 0.8849 & 0.7468 \\
+update codejudge DeepSeek inputs & 0.8284 & 0.8748 & 0.7457 \\
+update codejudge DeepSeek trace & 0.8378 & 0.8898 & 0.7527 \\
+update codejudge Llama & 0.7447 & 0.8210 & 0.7281 \\
+update codejudge Llama inputs & 0.7479 & 0.8309 & 0.7307 \\
+update codejudge Llama trace & 0.7635 & 0.8207 & 0.7278 \\
+update codejudge Qwen & 0.7586 & 0.8266 & 0.7251 \\
+update codejudge Qwen inputs & 0.7611 & 0.8401 & 0.7275 \\
+update codejudge Qwen trace & 0.7812 & 0.8549 & 0.7383 \\
+update diting 1p5b & 0.8405 & 0.8714 & 0.7460 \\
+update diting 7b & 0.8605 & 0.8792 & 0.7451 \\
+update icescore DeepSeek & 0.8043 & 0.8763 & 0.7442 \\
+update icescore DeepSeek inputs & 0.8156 & 0.8734 & 0.7462 \\
+update icescore DeepSeek trace & 0.8146 & 0.8744 & 0.7448 \\
+update icescore Llama & 0.7501 & 0.8308 & 0.7339 \\
+update icescore Llama inputs & 0.7507 & 0.8374 & 0.7356 \\
+update icescore Llama trace & 0.7425 & 0.8060 & 0.7237 \\
+update icescore Qwen & 0.7529 & 0.8485 & 0.7368 \\
+update icescore Qwen inputs & 0.7906 & 0.8487 & 0.7321 \\
+update icescore Qwen trace & 0.7912 & 0.8599 & 0.7410 \\
+update lever noexec s42 & 0.7725 & 0.8677 & 0.7493 \\
+update lever s42 & 0.7727 & 0.8678 & 0.7481 \\
+update notrace s42 & 0.7539 & 0.8671 & 0.7481 \\
+update notrace s43 & 0.7441 & 0.8625 & 0.7466 \\
+update notrace s44 & 0.7564 & 0.8671 & 0.7475 \\
+update openia s42 & 0.8026 & 0.8641 & 0.7475 \\
+update orig mean & 0.7623 & 0.8684 & 0.7494 \\
+update orig s42 & 0.7606 & 0.8693 & 0.7505 \\
+update orig s43 & 0.7615 & 0.8729 & 0.7528 \\
+update orig s44 & 0.7647 & 0.8630 & 0.7451 \\
+update rankef s42 & 0.7569 & 0.8685 & 0.7481 \\
+update vanilla DeepSeek & 0.8310 & 0.8881 & 0.7454 \\
+update vanilla DeepSeek inputs & 0.8403 & 0.8875 & 0.7507 \\
+update vanilla DeepSeek trace & 0.8324 & 0.8877 & 0.7489 \\
+update vanilla Llama & 0.7321 & 0.8307 & 0.7334 \\
+update vanilla Llama inputs & 0.7375 & 0.8414 & 0.7360 \\
+update vanilla Llama trace & 0.7593 & 0.8337 & 0.7341 \\
+update vanilla Qwen & 0.7411 & 0.8593 & 0.7421 \\
+update vanilla Qwen inputs & 0.7460 & 0.8581 & 0.7407 \\
+update vanilla Qwen trace & 0.7519 & 0.8616 & 0.7422 \\
+DeepSeek-R1 Vanilla (static) & 0.7581 & 0.7906 & 0.7136 \\
+DeepSeek-R1 Vanilla (+ inputs) & 0.7724 & 0.7947 & 0.7200 \\
+DeepSeek-R1 Vanilla (+ trace) & 0.7884 & 0.8250 & 0.7294 \\
+Llama Vanilla (static) & 0.5341 & 0.5174 & 0.6152 \\
+Llama Vanilla (+ inputs) & 0.5414 & 0.5239 & 0.6169 \\
+Llama Vanilla (+ trace) & 0.6498 & 0.6132 & 0.6474 \\
+Qwen Vanilla (static) & 0.5561 & 0.5629 & 0.6294 \\
+Qwen Vanilla (+ inputs) & 0.5642 & 0.5625 & 0.6295 \\
+Qwen Vanilla (+ trace) & 0.6340 & 0.6356 & 0.6551 \\
+\hline
+\end{longtable}

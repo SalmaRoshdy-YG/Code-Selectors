@@ -1,0 +1,1047 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "synthetic expected perfect ranking/top1",
+      "passed": true,
+      "detail": "[1.0, 1.0, 1.0]"
+    },
+    {
+      "check": "synthetic reversed ranking",
+      "passed": true,
+      "detail": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "check": "synthetic tied scores",
+      "passed": true,
+      "detail": "[0.5, 0.5, 0.3333333333333333]"
+    },
+    {
+      "check": "all-correct task pair undefined and top1 correct",
+      "passed": true,
+      "detail": "[nan, nan, 1.0]"
+    },
+    {
+      "check": "all-incorrect task pair undefined and top1 incorrect",
+      "passed": true,
+      "detail": "[nan, nan, 0.0]"
+    },
+    {
+      "check": "missing candidate handled using observed candidates only",
+      "passed": true,
+      "detail": "one correct and one incorrect observed candidate; absent record is not imputed"
+    },
+    {
+      "check": "single-candidate task contributes only to top1",
+      "passed": true,
+      "detail": "[nan, nan, 1.0]"
+    },
+    {
+      "check": "independent metric reference agrees with frozen kernel",
+      "passed": true,
+      "detail": "fast=[0.3333333333333333, 0.5, 0.5] slow=[0.33333333333333337, 0.5, 0.5]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/orig_s42/M2",
+      "passed": true,
+      "detail": "reference=[0.09700383874860381, 0.029811924769907943, 0.011695906432748556] saved=[0.0970038387486039, 0.0298119247699079, 0.0116959064327485]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/orig_s42/M3",
+      "passed": true,
+      "detail": "reference=[0.018783039069965996, 0.0, 0.0] saved=[0.0187830390699661, 0.0, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/orig_s43/M2",
+      "passed": true,
+      "detail": "reference=[0.10156720677716713, 0.03321328531412563, 0.011695906432748556] saved=[0.1015672067771671, 0.0332132853141256, 0.0116959064327485]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/orig_s43/M3",
+      "passed": true,
+      "detail": "reference=[0.021240930420896476, 0.0, 0.0] saved=[0.0212409304208964, 0.0, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/orig_s44/M2",
+      "passed": true,
+      "detail": "reference=[0.13210624369028437, 0.023009203681472596, 0.011695906432748556] saved=[0.1321062436902844, 0.0230092036814725, 0.0116959064327485]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/orig_s44/M3",
+      "passed": true,
+      "detail": "reference=[0.054061429421361495, -0.016606642657062798, 0.0] saved=[0.0540614294213615, -0.0166066426570627, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/notrace_s42/M2",
+      "passed": true,
+      "detail": "reference=[0.08410485270247577, -0.009803921568627453, 0.0] saved=[0.0841048527024758, -0.0098039215686274, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/notrace_s42/M3",
+      "passed": true,
+      "detail": "reference=[0.06640720609537809, -0.019607843137254905, -0.00877192982456143] saved=[0.0664072060953781, -0.0196078431372549, -0.0087719298245614]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/notrace_s43/M2",
+      "passed": true,
+      "detail": "reference=[0.09389296833665817, -0.019607843137254905, 0.0] saved=[0.0938929683366582, -0.0196078431372549, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/notrace_s43/M3",
+      "passed": true,
+      "detail": "reference=[0.07440190103970523, -0.023009203681472596, -0.00877192982456143] saved=[0.0744019010397052, -0.0230092036814725, -0.0087719298245614]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/notrace_s44/M2",
+      "passed": true,
+      "detail": "reference=[0.07543680633437282, -0.009803921568627453, 0.0] saved=[0.0754368063343728, -0.0098039215686274, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/notrace_s44/M3",
+      "passed": true,
+      "detail": "reference=[0.05467357576921805, -0.013205282112845143, 0.0] saved=[0.0546735757692181, -0.0132052821128451, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/alltests_b510_s42/M2",
+      "passed": true,
+      "detail": "reference=[0.10782161496932285, 0.0426170468187275, 0.00877192982456143] saved=[0.107821614969323, 0.0426170468187275, 0.0087719298245614]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/alltests_b510_s42/M3",
+      "passed": true,
+      "detail": "reference=[0.023075895786705103, -0.003401360544217691, 0.0] saved=[0.0230758957867051, -0.0034013605442176, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/alltests_b510_s43/M2",
+      "passed": true,
+      "detail": "reference=[0.11265192919805252, 0.04601840736294519, 0.011695906432748556] saved=[0.1126519291980526, 0.0460184073629451, 0.0116959064327485]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/alltests_b510_s43/M3",
+      "passed": true,
+      "detail": "reference=[0.02803906881439418, -0.0004001600640255824, 0.0] saved=[0.0280390688143942, -0.0004001600640255, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/alltests_b510_s44/M2",
+      "passed": true,
+      "detail": "reference=[0.13946431329679773, 0.028586434573829516, -0.010835913312693476] saved=[0.1394643132967978, 0.0285864345738295, -0.0108359133126934]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/alltests_b510_s44/M3",
+      "passed": true,
+      "detail": "reference=[0.05313731944971334, 0.009803921568627453, -0.0029239766081871252] saved=[0.0531373194497133, 0.0098039215686274, -0.0029239766081871]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/lever_s42/M2",
+      "passed": true,
+      "detail": "reference=[0.1318917158948285, 0.02941176470588236, 0.005847953216374287] saved=[0.1318917158948285, 0.0294117647058823, 0.0058479532163742]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/lever_s42/M3",
+      "passed": true,
+      "detail": "reference=[0.04106015832246731, -0.010204081632653036, -0.005847953216374269] saved=[0.0410601583224673, -0.010204081632653, -0.0058479532163742]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/lever_s43/M2",
+      "passed": true,
+      "detail": "reference=[0.12807895324194138, -0.02806122448979594, -0.034227726178190566] saved=[0.1280789532419414, -0.0280612244897959, -0.0342277261781905]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/lever_s43/M3",
+      "passed": true,
+      "detail": "reference=[0.040479443715436846, -0.05487194877951181, -0.040075679394564856] saved=[0.0404794437154369, -0.0548719487795118, -0.0400756793945648]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/lever_s44/M2",
+      "passed": true,
+      "detail": "reference=[0.1379691928101662, -0.020833333333333332, -0.008771929824561394] saved=[0.1379691928101662, -0.0208333333333333, -0.0087719298245613]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/lever_s44/M3",
+      "passed": true,
+      "detail": "reference=[0.04799479030265674, -0.054046618647458966, -0.011695906432748556] saved=[0.0479947903026567, -0.0540466186474589, -0.0116959064327485]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/openia_s42/M2",
+      "passed": true,
+      "detail": "reference=[0.0806960163021283, -0.05582232893157261, -0.0029239766081871252] saved=[0.0806960163021283, -0.0558223289315726, -0.0029239766081871]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/openia_s42/M3",
+      "passed": true,
+      "detail": "reference=[0.07108957371832303, -0.003401360544217691, -0.005847953216374287] saved=[0.071089573718323, -0.0034013605442176, -0.0058479532163742]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/openia_s43/M2",
+      "passed": true,
+      "detail": "reference=[0.08694389083636393, -0.029811924769907978, -0.0029239766081871434] saved=[0.086943890836364, -0.0298119247699079, -0.0029239766081871]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/openia_s43/M3",
+      "passed": true,
+      "detail": "reference=[0.0727659468955451, 0.019607843137254905, 0.0] saved=[0.0727659468955451, 0.0196078431372549, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/openia_s44/M2",
+      "passed": true,
+      "detail": "reference=[0.09340189712402498, -0.02681072428971591, -0.008771929824561394] saved=[0.0934018971240251, -0.0268107242897159, -0.0087719298245613]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/openia_s44/M3",
+      "passed": true,
+      "detail": "reference=[0.07916962703606734, -0.009803921568627453, -0.011695906432748556] saved=[0.0791696270360673, -0.0098039215686274, -0.0116959064327485]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/rankef_s42/M2",
+      "passed": true,
+      "detail": "reference=[0.09068672600534507, -0.013205282112845143, 0.0] saved=[0.0906867260053451, -0.0132052821128451, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/rankef_s42/M3",
+      "passed": true,
+      "detail": "reference=[0.0681931556674058, -0.016606642657062798, 0.0] saved=[0.0681931556674058, -0.0166066426570627, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/rankef_s43/M2",
+      "passed": true,
+      "detail": "reference=[0.06800010733570439, -0.03321328531412567, -0.017543859649122806] saved=[0.0680001073357044, -0.0332132853141256, -0.0175438596491228]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/rankef_s43/M3",
+      "passed": true,
+      "detail": "reference=[0.05289280871510645, -0.013605442176870727, -0.005847953216374269] saved=[0.0528928087151064, -0.0136054421768707, -0.0058479532163742]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/rankef_s44/M2",
+      "passed": true,
+      "detail": "reference=[0.07150565965506535, -0.006402561024409763, 0.0] saved=[0.0715056596550654, -0.0064025610244097, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/rankef_s44/M3",
+      "passed": true,
+      "detail": "reference=[0.05059965440667195, -0.006402561024409763, 0.0] saved=[0.0505996544066719, -0.0064025610244097, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codescore_nl_s42/M2",
+      "passed": true,
+      "detail": "reference=[0.06395268637543672, 0.016206482593037214, 0.00877192982456143] saved=[0.0639526863754368, 0.0162064825930372, 0.0087719298245614]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codescore_nl_s42/M3",
+      "passed": true,
+      "detail": "reference=[0.03944656824028644, 0.0, 0.0] saved=[0.0394465682402863, 0.0, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codescore_nl_s43/M2",
+      "passed": true,
+      "detail": "reference=[0.05452592479728861, 0.016206482593037214, 0.0] saved=[0.0545259247972887, 0.0162064825930372, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codescore_nl_s43/M3",
+      "passed": true,
+      "detail": "reference=[0.030821525484513557, 0.0, 0.0] saved=[0.0308215254845136, 0.0, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codescore_nl_s44/M2",
+      "passed": true,
+      "detail": "reference=[0.0659317433598701, 0.009803921568627453, 0.0] saved=[0.0659317433598701, 0.0098039215686274, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codescore_nl_s44/M3",
+      "passed": true,
+      "detail": "reference=[0.047717075981931645, 0.0, 0.0] saved=[0.0477170759819316, 0.0, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codejudge_DeepSeek_inputs/M2",
+      "passed": true,
+      "detail": "reference=[0.1206456803482836, 0.008578431372549026, 0.011695906432748556] saved=[0.1206456803482836, 0.008578431372549, 0.0116959064327485]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codejudge_DeepSeek_inputs/M3",
+      "passed": true,
+      "detail": "reference=[0.09134037257466802, -0.00762805122048819, 0.0029239766081871434] saved=[0.0913403725746679, -0.0076280512204881, 0.0029239766081871]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codejudge_DeepSeek_trace/M2",
+      "passed": true,
+      "detail": "reference=[0.15663313450891267, 0.08045718287314925, 0.03422772617819061] saved=[0.1566331345089127, 0.0804571828731492, 0.0342277261781906]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codejudge_DeepSeek_trace/M3",
+      "passed": true,
+      "detail": "reference=[0.10099064348215452, 0.04084133653461386, 0.02253181974544205] saved=[0.1009906434821545, 0.0408413365346138, 0.022531819745442]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codejudge_DeepSeek/M2",
+      "passed": true,
+      "detail": "reference=[0.0758104504437271, -0.0004001600640256194, -0.011695906432748537] saved=[0.0758104504437272, -0.0004001600640256, -0.0116959064327485]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codejudge_DeepSeek/M3",
+      "passed": true,
+      "detail": "reference=[0.05842719633381773, -0.003401360544217691, -0.00877192982456143] saved=[0.0584271963338177, -0.0034013605442176, -0.0087719298245614]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codejudge_Llama_inputs/M2",
+      "passed": true,
+      "detail": "reference=[0.02227259721770188, -0.010204081632653073, -0.0029239766081871434] saved=[0.0222725972177019, -0.010204081632653, -0.0029239766081871]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codejudge_Llama_inputs/M3",
+      "passed": true,
+      "detail": "reference=[0.025920629507782882, -0.003401360544217691, -0.0029239766081871252] saved=[0.0259206295077828, -0.0034013605442176, -0.0029239766081871]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codejudge_Llama_trace/M2",
+      "passed": true,
+      "detail": "reference=[0.057451260492007473, -0.017006802721088454, -0.014619883040935663] saved=[0.0574512604920075, -0.0170068027210884, -0.0146198830409356]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codejudge_Llama_trace/M3",
+      "passed": true,
+      "detail": "reference=[0.019745971052988587, -0.026410564225690252, -0.023391812865497092] saved=[0.0197459710529886, -0.0264105642256902, -0.023391812865497]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codejudge_Llama/M2",
+      "passed": true,
+      "detail": "reference=[0.027802787687903747, 0.030637254901960786, 0.016683866529067764] saved=[0.0278027876879037, 0.0306372549019607, 0.0166838665290677]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codejudge_Llama/M3",
+      "passed": true,
+      "detail": "reference=[0.011944736392953681, 0.016606642657062836, 0.0] saved=[0.0119447363929537, 0.0166066426570628, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codejudge_Qwen_inputs/M2",
+      "passed": true,
+      "detail": "reference=[0.03765621905604921, -0.024234693877551023, -0.025455796353629174] saved=[0.0376562190560493, -0.024234693877551, -0.0254557963536291]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codejudge_Qwen_inputs/M3",
+      "passed": true,
+      "detail": "reference=[0.027769726563444713, -0.024234693877551023, -0.025455796353629195] saved=[0.0277697265634447, -0.024234693877551, -0.0254557963536291]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codejudge_Qwen_trace/M2",
+      "passed": true,
+      "detail": "reference=[0.12269143173161283, 0.04384253701480593, 0.016683866529067764] saved=[0.1226914317316128, 0.0438425370148059, 0.0166838665290677]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codejudge_Qwen_trace/M3",
+      "passed": true,
+      "detail": "reference=[0.06237371171242142, 0.010629251700680298, 0.004987960096319207] saved=[0.0623737117124214, 0.0106292517006802, 0.0049879600963192]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codejudge_Qwen/M2",
+      "passed": true,
+      "detail": "reference=[0.04974918432926353, -0.06685174069627849, -0.02046783625730993] saved=[0.0497491843292636, -0.0668517406962784, -0.0204678362573099]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/codejudge_Qwen/M3",
+      "passed": true,
+      "detail": "reference=[0.04853648181661763, -0.053646458583433386, -0.02046783625730995] saved=[0.0485364818166176, -0.0536464585834333, -0.0204678362573099]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/icescore_DeepSeek_inputs/M2",
+      "passed": true,
+      "detail": "reference=[0.13090060207038126, 0.033638455382152856, 0.016683866529067764] saved=[0.1309006020703813, 0.0336384553821528, 0.0166838665290677]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/icescore_DeepSeek_inputs/M3",
+      "passed": true,
+      "detail": "reference=[0.09626856786760578, 0.030637254901960786, 0.019607843137254905] saved=[0.0962685678676058, 0.0306372549019607, 0.0196078431372549]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/icescore_DeepSeek_trace/M2",
+      "passed": true,
+      "detail": "reference=[0.10368366808944056, 0.0123799519807923, 0.0] saved=[0.1036836680894405, 0.0123799519807923, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/icescore_DeepSeek_trace/M3",
+      "passed": true,
+      "detail": "reference=[0.06244573869191868, 0.03743997599039617, 0.019607843137254905] saved=[0.0624457386919187, 0.0374399759903961, 0.0196078431372549]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/icescore_DeepSeek/M2",
+      "passed": true,
+      "detail": "reference=[0.03141251598806768, -0.02886154461784714, -0.025455796353629174] saved=[0.0314125159880678, -0.0288615446178471, -0.0254557963536291]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/icescore_DeepSeek/M3",
+      "passed": true,
+      "detail": "reference=[0.026132206953372705, 0.0030012004801921086, -0.005847953216374269] saved=[0.0261322069533728, 0.0030012004801921, -0.0058479532163742]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/icescore_Llama_inputs/M2",
+      "passed": true,
+      "detail": "reference=[0.035908980128844324, 0.0004001600640255824, 0.004987960096319244] saved=[0.0359089801288443, 0.0004001600640255, 0.0049879600963192]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/icescore_Llama_inputs/M3",
+      "passed": true,
+      "detail": "reference=[0.0275626947619025, -0.012805122048819525, 0.004987960096319226] saved=[0.0275626947619024, -0.0128051220488195, 0.0049879600963192]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/icescore_Llama_trace/M2",
+      "passed": true,
+      "detail": "reference=[0.00853705143292005, -0.14038115246098437, -0.06845545235638113] saved=[0.0085370514329201, -0.1403811524609843, -0.0684554523563811]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/icescore_Llama_trace/M3",
+      "passed": true,
+      "detail": "reference=[-0.03576270194832735, -0.15058523409363744, -0.0713794289645683] saved=[-0.0357627019483272, -0.1505852340936374, -0.0713794289645683]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/icescore_Llama/M2",
+      "passed": true,
+      "detail": "reference=[0.02566453354229244, 0.054046618647458966, 0.025455796353629174] saved=[0.0256645335422924, 0.0540466186474589, 0.0254557963536291]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/icescore_Llama/M3",
+      "passed": true,
+      "detail": "reference=[0.01821610546907663, 0.031037414965986405, 0.016683866529067743] saved=[0.0182161054690766, 0.0310374149659864, 0.0166838665290677]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/icescore_Qwen_inputs/M2",
+      "passed": true,
+      "detail": "reference=[0.0523176561014704, -0.05064525810324131, -0.029239766081871326] saved=[0.0523176561014705, -0.0506452581032413, -0.0292397660818713]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/icescore_Qwen_inputs/M3",
+      "passed": true,
+      "detail": "reference=[0.036251114874770764, -0.04384253701480593, -0.02631578947368422] saved=[0.0362511148747708, -0.0438425370148059, -0.0263157894736842]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/icescore_Qwen_trace/M2",
+      "passed": true,
+      "detail": "reference=[0.08886826880177186, -0.004226690676270499, -0.025455796353629174] saved=[0.0888682688017719, -0.0042266906762704, -0.0254557963536291]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/icescore_Qwen_trace/M3",
+      "passed": true,
+      "detail": "reference=[0.011296153373968868, -0.047243897559023584, -0.03715170278637773] saved=[0.0112961533739689, -0.0472438975590235, -0.0371517027863777]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/icescore_Qwen/M2",
+      "passed": true,
+      "detail": "reference=[-0.02536957468111974, -0.029811924769907978, -0.023391812865497057] saved=[-0.0253695746811196, -0.0298119247699079, -0.023391812865497]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/icescore_Qwen/M3",
+      "passed": true,
+      "detail": "reference=[-0.03176433317463312, -0.023009203681472596, -0.02046783625730995] saved=[-0.031764333174633, -0.0230092036814725, -0.0204678362573099]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/vanilla_DeepSeek_inputs/M2",
+      "passed": true,
+      "detail": "reference=[0.13425178111624061, 0.06467587034813926, 0.03629170966632267] saved=[0.1342517811162406, 0.0646758703481392, 0.0362917096663226]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/vanilla_DeepSeek_inputs/M3",
+      "passed": true,
+      "detail": "reference=[0.11051225584870183, 0.058273309323729504, 0.04213966288269696] saved=[0.1105122558487018, 0.0582733093237295, 0.0421396628826969]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/vanilla_DeepSeek_trace/M2",
+      "passed": true,
+      "detail": "reference=[0.11604739988469466, 0.026410564225690287, 0.005847953216374269] saved=[0.1160473998846947, 0.0264105642256902, 0.0058479532163742]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/vanilla_DeepSeek_trace/M3",
+      "passed": true,
+      "detail": "reference=[0.07845666965870697, 0.009803921568627453, 0.0029239766081871434] saved=[0.078456669658707, 0.0098039215686274, 0.0029239766081871]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/vanilla_DeepSeek/M2",
+      "passed": true,
+      "detail": "reference=[0.10040627853983823, 0.02000800320128049, 0.0029239766081871252] saved=[0.1004062785398382, 0.0200080032012804, 0.0029239766081871]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/vanilla_DeepSeek/M3",
+      "passed": true,
+      "detail": "reference=[0.09561929995008656, 0.038665466186474595, 0.030443756449948383] saved=[0.0956192999500866, 0.0386654661864745, 0.0304437564499483]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/vanilla_Llama_inputs/M2",
+      "passed": true,
+      "detail": "reference=[0.008159297471691343, -0.041666666666666664, -0.0283797729618163] saved=[0.0081592974716913, -0.0416666666666666, -0.0283797729618163]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/vanilla_Llama_inputs/M3",
+      "passed": true,
+      "detail": "reference=[0.005972146039208814, -0.028461384553821523, -0.016683866529067764] saved=[0.0059721460392088, -0.0284613845538215, -0.0166838665290677]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/vanilla_Llama_trace/M2",
+      "passed": true,
+      "detail": "reference=[0.06912831165774003, 0.026410564225690287, 0.0] saved=[0.0691283116577401, 0.0264105642256902, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/vanilla_Llama_trace/M3",
+      "passed": true,
+      "detail": "reference=[0.013852113972091332, -0.006802721088435344, -0.011695906432748556] saved=[0.0138521139720913, -0.0068027210884353, -0.0116959064327485]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/vanilla_Llama/M2",
+      "passed": true,
+      "detail": "reference=[0.010011348447398224, -0.028461384553821523, -0.01668386652906778] saved=[0.0100113484473982, -0.0284613845538215, -0.0166838665290677]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/vanilla_Llama/M3",
+      "passed": true,
+      "detail": "reference=[0.009769475153742232, -0.028461384553821523, -0.016683866529067764] saved=[0.0097694751537423, -0.0284613845538215, -0.0166838665290677]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/vanilla_Qwen_inputs/M2",
+      "passed": true,
+      "detail": "reference=[0.010676649578177563, 0.0, 0.0] saved=[0.0106766495781776, 0.0, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/vanilla_Qwen_inputs/M3",
+      "passed": true,
+      "detail": "reference=[0.004563291672799304, 0.0, 0.0] saved=[0.0045632916727993, 0.0, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/vanilla_Qwen_trace/M2",
+      "passed": true,
+      "detail": "reference=[0.057139977735903034, 0.017006802721088416, 0.005847953216374269] saved=[0.057139977735903, 0.0170068027210884, 0.0058479532163742]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/vanilla_Qwen_trace/M3",
+      "passed": true,
+      "detail": "reference=[0.01575117268863731, 0.003401360544217691, 0.0029239766081871434] saved=[0.0157511726886373, 0.0034013605442176, 0.0029239766081871]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/vanilla_Qwen/M2",
+      "passed": true,
+      "detail": "reference=[0.013183562020573877, 0.003401360544217691, 0.0029239766081871252] saved=[0.0131835620205739, 0.0034013605442176, 0.0029239766081871]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/vanilla_Qwen/M3",
+      "passed": true,
+      "detail": "reference=[0.006683107341002081, 0.003401360544217691, 0.0029239766081871434] saved=[0.0066831073410021, 0.0034013605442176, 0.0029239766081871]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/diting_1p5b/M2",
+      "passed": true,
+      "detail": "reference=[0.057895665318981604, -0.0706532613045218, -0.04385964912280702] saved=[0.0578956653189817, -0.0706532613045218, -0.043859649122807]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/diting_1p5b/M3",
+      "passed": true,
+      "detail": "reference=[0.058953120555271056, -0.037439975990396133, -0.02046783625730995] saved=[0.0589531205552711, -0.0374399759903961, -0.0204678362573099]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/diting_7b/M2",
+      "passed": true,
+      "detail": "reference=[0.1198732068200092, -0.020833333333333332, -0.0283797729618163] saved=[0.1198732068200093, -0.0208333333333333, -0.0283797729618163]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/diting_7b/M3",
+      "passed": true,
+      "detail": "reference=[0.10343448214783812, -0.024234693877551023, -0.022531819745442033] saved=[0.1034344821478381, -0.024234693877551, -0.022531819745442]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/orig_seed_average/M2",
+      "passed": true,
+      "detail": "reference=[0.1310344916145708, 0.026410564225690287, 0.011695906432748556] saved=[0.1310344916145709, 0.0264105642256902, 0.0116959064327485]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/orig_seed_average/M3",
+      "passed": true,
+      "detail": "reference=[0.043411517719950075, -0.003401360544217691, 0.0] saved=[0.0434115177199501, -0.0034013605442176, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/orig_seed_probability_average/M2",
+      "passed": true,
+      "detail": "reference=[0.12797364102287692, 0.026410564225690287, 0.011695906432748556] saved=[0.127973641022877, 0.0264105642256902, 0.0116959064327485]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/orig_seed_probability_average/M3",
+      "passed": true,
+      "detail": "reference=[0.043411517719950075, -0.003401360544217691, 0.0] saved=[0.0434115177199501, -0.0034013605442176, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/notrace_seed_average/M2",
+      "passed": true,
+      "detail": "reference=[0.09898420023038017, -0.009803921568627453, 0.0] saved=[0.0989842002303802, -0.0098039215686274, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/notrace_seed_average/M3",
+      "passed": true,
+      "detail": "reference=[0.07791949891270773, -0.003401360544217691, 0.0] saved=[0.0779194989127077, -0.0034013605442176, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/notrace_seed_probability_average/M2",
+      "passed": true,
+      "detail": "reference=[0.09825667352832042, 0.0, 0.0] saved=[0.0982566735283204, 0.0, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics fixed/notrace_seed_probability_average/M3",
+      "passed": true,
+      "detail": "reference=[0.07791949891270773, -0.003401360544217691, 0.0] saved=[0.0779194989127077, -0.0034013605442176, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics external/alltests_b384_s43/M2",
+      "passed": true,
+      "detail": "reference=[0.0842637558712871, 0.0015243902439024959, -0.006546644844517169] saved=[0.0842637558712871, 0.0015243902439024, -0.0065466448445171]"
+    },
+    {
+      "check": "independent augmentation point metrics external/alltests_b384_s43/M3",
+      "passed": true,
+      "detail": "reference=[0.013754543692465315, -0.0015243902439023849, -0.0016366612111292644] saved=[0.0137545436924653, -0.0015243902439023, -0.0016366612111292]"
+    },
+    {
+      "check": "independent augmentation point metrics external/alltests_b384_s44/M2",
+      "passed": true,
+      "detail": "reference=[0.07455107389125937, -0.0030487804878048808, -0.009819967266775809] saved=[0.0745510738912593, -0.0030487804878048, -0.0098199672667758]"
+    },
+    {
+      "check": "independent augmentation point metrics external/alltests_b384_s44/M3",
+      "passed": true,
+      "detail": "reference=[0.01312260867025472, -0.0030487804878048808, -0.003273322422258529] saved=[0.0131226086702547, -0.0030487804878048, -0.0032733224222585]"
+    },
+    {
+      "check": "independent augmentation point metrics external/alltests_b510_s42/M2",
+      "passed": true,
+      "detail": "reference=[0.08186346486255414, 0.0, -0.004909983633387904] saved=[0.0818634648625541, 0.0, -0.0049099836333879]"
+    },
+    {
+      "check": "independent augmentation point metrics external/alltests_b510_s42/M3",
+      "passed": true,
+      "detail": "reference=[0.01490556819720612, -0.0015243902439023849, -0.0016366612111292644] saved=[0.0149055681972061, -0.0015243902439023, -0.0016366612111292]"
+    },
+    {
+      "check": "independent augmentation point metrics external/codejudge_DeepSeek/M2",
+      "passed": true,
+      "detail": "reference=[0.16203690181906993, 0.0030487804878048808, -0.011456628477905073] saved=[0.1620369018190701, 0.0030487804878048, -0.011456628477905]"
+    },
+    {
+      "check": "independent augmentation point metrics external/codejudge_DeepSeek/M3",
+      "passed": true,
+      "detail": "reference=[0.09456323465765315, -0.021341463414634165, -0.03436988543371522] saved=[0.0945632346576531, -0.0213414634146341, -0.0343698854337152]"
+    },
+    {
+      "check": "independent augmentation point metrics external/codejudge_DeepSeek_inputs/M2",
+      "passed": true,
+      "detail": "reference=[0.17713165224456418, 0.007621951219512257, -0.013093289689034338] saved=[0.1771316522445641, 0.0076219512195122, -0.0130932896890343]"
+    },
+    {
+      "check": "independent augmentation point metrics external/codejudge_DeepSeek_inputs/M3",
+      "passed": true,
+      "detail": "reference=[0.1069583214956148, -0.015243902439024404, -0.032733224222585844] saved=[0.1069583214956149, -0.0152439024390244, -0.0327332242225858]"
+    },
+    {
+      "check": "independent augmentation point metrics external/codejudge_DeepSeek_trace/M2",
+      "passed": true,
+      "detail": "reference=[0.1459451278606343, -0.05335365853658536, -0.0703764320785597] saved=[0.1459451278606345, -0.0533536585365853, -0.0703764320785597]"
+    },
+    {
+      "check": "independent augmentation point metrics external/codejudge_DeepSeek_trace/M3",
+      "passed": true,
+      "detail": "reference=[0.09513011754522438, -0.02896341463414631, -0.04091653027823239] saved=[0.0951301175452244, -0.0289634146341463, -0.0409165302782323]"
+    },
+    {
+      "check": "independent augmentation point metrics external/codejudge_Llama/M2",
+      "passed": true,
+      "detail": "reference=[0.018753601100310435, -0.047256097560975596, -0.04582651391162029] saved=[0.0187536011003104, -0.0472560975609755, -0.0458265139116202]"
+    },
+    {
+      "check": "independent augmentation point metrics external/codejudge_Llama/M3",
+      "passed": true,
+      "detail": "reference=[0.01753686066363791, -0.02286585365853655, -0.02127659574468077] saved=[0.0175368606636379, -0.0228658536585365, -0.0212765957446807]"
+    },
+    {
+      "check": "independent augmentation point metrics external/codejudge_Llama_inputs/M2",
+      "passed": true,
+      "detail": "reference=[0.027753364788474233, -0.06402439024390238, -0.06219312602291327] saved=[0.0277533647884743, -0.0640243902439023, -0.0621931260229132]"
+    },
+    {
+      "check": "independent augmentation point metrics external/codejudge_Llama_inputs/M3",
+      "passed": true,
+      "detail": "reference=[0.023561484887990813, -0.03506097560975607, -0.03436988543371522] saved=[0.0235614848879908, -0.035060975609756, -0.0343698854337152]"
+    },
+    {
+      "check": "independent augmentation point metrics external/codejudge_Llama_trace/M2",
+      "passed": true,
+      "detail": "reference=[-0.005420568688416227, -0.17378048780487798, -0.1211129296235679] saved=[-0.0054205686884162, -0.1737804878048779, -0.1211129296235679]"
+    },
+    {
+      "check": "independent augmentation point metrics external/codejudge_Llama_trace/M3",
+      "passed": true,
+      "detail": "reference=[-0.004045844496191164, -0.125, -0.08674304418985268] saved=[-0.0040458444961911, -0.125, -0.0867430441898526]"
+    },
+    {
+      "check": "independent augmentation point metrics external/codejudge_Qwen/M2",
+      "passed": true,
+      "detail": "reference=[0.06538536088003588, -0.10365853658536583, -0.08837970540098194] saved=[0.0653853608800358, -0.1036585365853658, -0.0883797054009819]"
+    },
+    {
+      "check": "independent augmentation point metrics external/codejudge_Qwen/M3",
+      "passed": true,
+      "detail": "reference=[0.044038303758951236, -0.04878048780487798, -0.04746317512274956] saved=[0.0440383037589512, -0.0487804878048779, -0.0474631751227495]"
+    },
+    {
+      "check": "independent augmentation point metrics external/codejudge_Qwen_inputs/M2",
+      "passed": true,
+      "detail": "reference=[0.05583530923660651, -0.10365853658536583, -0.08346972176759415] saved=[0.0558353092366066, -0.1036585365853658, -0.0834697217675941]"
+    },
+    {
+      "check": "independent augmentation point metrics external/codejudge_Qwen_inputs/M3",
+      "passed": true,
+      "detail": "reference=[0.03465486523587369, -0.0457317073170731, -0.04418985270049092] saved=[0.0346548652358736, -0.0457317073170731, -0.0441898527004909]"
+    },
+    {
+      "check": "independent augmentation point metrics external/codejudge_Qwen_trace/M2",
+      "passed": true,
+      "detail": "reference=[0.10097086991962734, -0.07012195121951215, -0.06382978723404253] saved=[0.1009708699196274, -0.0701219512195121, -0.0638297872340425]"
+    },
+    {
+      "check": "independent augmentation point metrics external/codejudge_Qwen_trace/M3",
+      "passed": true,
+      "detail": "reference=[0.048699488345047115, -0.0457317073170731, -0.04582651391162029] saved=[0.0486994883450471, -0.0457317073170731, -0.0458265139116202]"
+    },
+    {
+      "check": "independent augmentation point metrics external/diting_1p5b/M2",
+      "passed": true,
+      "detail": "reference=[0.13940672453208924, -0.09756097560975607, -0.07364975450081834] saved=[0.1394067245320893, -0.097560975609756, -0.0736497545008183]"
+    },
+    {
+      "check": "independent augmentation point metrics external/diting_1p5b/M3",
+      "passed": true,
+      "detail": "reference=[0.09084796121299654, -0.038109756097560954, -0.03764320785597375] saved=[0.0908479612129965, -0.0381097560975609, -0.0376432078559737]"
+    },
+    {
+      "check": "independent augmentation point metrics external/diting_7b/M2",
+      "passed": true,
+      "detail": "reference=[0.1954272332132302, -0.015243902439024404, -0.026186579378068786] saved=[0.1954272332132303, -0.0152439024390244, -0.0261865793780687]"
+    },
+    {
+      "check": "independent augmentation point metrics external/diting_7b/M3",
+      "passed": true,
+      "detail": "reference=[0.12186986386845133, 0.009146341463414642, -0.004909983633387904] saved=[0.1218698638684512, 0.0091463414634146, -0.0049099836333879]"
+    },
+    {
+      "check": "independent augmentation point metrics external/icescore_DeepSeek/M2",
+      "passed": true,
+      "detail": "reference=[0.139551432341797, -0.021341463414634165, -0.026186579378068786] saved=[0.1395514323417972, -0.0213414634146341, -0.0261865793780687]"
+    },
+    {
+      "check": "independent augmentation point metrics external/icescore_DeepSeek/M3",
+      "passed": true,
+      "detail": "reference=[0.08910615711816394, -0.009146341463414642, -0.013093289689034338] saved=[0.0891061571181638, -0.0091463414634146, -0.0130932896890343]"
+    },
+    {
+      "check": "independent augmentation point metrics external/icescore_DeepSeek_inputs/M2",
+      "passed": true,
+      "detail": "reference=[0.1397691578536513, -0.013719512195121908, -0.02454991816693941] saved=[0.1397691578536513, -0.0137195121951219, -0.0245499181669394]"
+    },
+    {
+      "check": "independent augmentation point metrics external/icescore_DeepSeek_inputs/M3",
+      "passed": true,
+      "detail": "reference=[0.08638790720644884, 0.0030487804878048808, -0.009819967266775698] saved=[0.0863879072064488, 0.0030487804878048, -0.0098199672667756]"
+    },
+    {
+      "check": "independent augmentation point metrics external/icescore_DeepSeek_trace/M2",
+      "passed": true,
+      "detail": "reference=[0.13616075577304498, -0.018292682926829285, -0.02454991816693941] saved=[0.1361607557730451, -0.0182926829268292, -0.0245499181669394]"
+    },
+    {
+      "check": "independent augmentation point metrics external/icescore_DeepSeek_trace/M3",
+      "passed": true,
+      "detail": "reference=[0.08216748402239904, -0.013719512195121908, -0.02127659574468077] saved=[0.0821674840223991, -0.0137195121951219, -0.0212765957446807]"
+    },
+    {
+      "check": "independent augmentation point metrics external/icescore_Llama/M2",
+      "passed": true,
+      "detail": "reference=[-0.011279243589709664, -0.1097560975609756, -0.07692307692307687] saved=[-0.0112792435897095, -0.1097560975609756, -0.0769230769230768]"
+    },
+    {
+      "check": "independent augmentation point metrics external/icescore_Llama/M3",
+      "passed": true,
+      "detail": "reference=[0.0042881305078580345, -0.07317073170731703, -0.05237315875613746] saved=[0.004288130507858, -0.073170731707317, -0.0523731587561374]"
+    },
+    {
+      "check": "independent augmentation point metrics external/icescore_Llama_inputs/M2",
+      "passed": true,
+      "detail": "reference=[0.009547396454260393, -0.10060975609756095, -0.07364975450081834] saved=[0.0095473964542603, -0.1006097560975609, -0.0736497545008183]"
+    },
+    {
+      "check": "independent augmentation point metrics external/icescore_Llama_inputs/M3",
+      "passed": true,
+      "detail": "reference=[0.01791588891750584, -0.06707317073170727, -0.05564648117839599] saved=[0.0179158889175058, -0.0670731707317072, -0.0556464811783959]"
+    },
+    {
+      "check": "independent augmentation point metrics external/icescore_Llama_trace/M2",
+      "passed": true,
+      "detail": "reference=[0.05574436900756985, -0.08841463414634143, -0.057283142389525366] saved=[0.0557443690075699, -0.0884146341463414, -0.0572831423895253]"
+    },
+    {
+      "check": "independent augmentation point metrics external/icescore_Llama_trace/M3",
+      "passed": true,
+      "detail": "reference=[0.031009954304194287, -0.03963414634146334, -0.022913256955810146] saved=[0.0310099543041943, -0.0396341463414633, -0.0229132569558101]"
+    },
+    {
+      "check": "independent augmentation point metrics external/icescore_Qwen/M2",
+      "passed": true,
+      "detail": "reference=[0.09113206645407446, -0.08079268292682928, -0.07855973813420625] saved=[0.0911320664540745, -0.0807926829268292, -0.0785597381342062]"
+    },
+    {
+      "check": "independent augmentation point metrics external/icescore_Qwen/M3",
+      "passed": true,
+      "detail": "reference=[0.052736703476439106, -0.044207317073170715, -0.04582651391162029] saved=[0.0527367034764391, -0.0442073170731707, -0.0458265139116202]"
+    },
+    {
+      "check": "independent augmentation point metrics external/icescore_Qwen_inputs/M2",
+      "passed": true,
+      "detail": "reference=[0.09164916454472793, -0.11280487804878048, -0.09001636661211132] saved=[0.091649164544728, -0.1128048780487804, -0.0900163666121113]"
+    },
+    {
+      "check": "independent augmentation point metrics external/icescore_Qwen_inputs/M3",
+      "passed": true,
+      "detail": "reference=[0.0549849849052495, -0.05182926829268286, -0.04909983633387882] saved=[0.0549849849052495, -0.0518292682926828, -0.0490998363338788]"
+    },
+    {
+      "check": "independent augmentation point metrics external/icescore_Qwen_trace/M2",
+      "passed": true,
+      "detail": "reference=[0.1372248228325026, -0.07469512195121952, -0.0703764320785597] saved=[0.1372248228325027, -0.0746951219512195, -0.0703764320785597]"
+    },
+    {
+      "check": "independent augmentation point metrics external/icescore_Qwen_trace/M3",
+      "passed": true,
+      "detail": "reference=[0.06636313429150253, -0.05640243902439024, -0.057283142389525366] saved=[0.0663631342915025, -0.0564024390243902, -0.0572831423895253]"
+    },
+    {
+      "check": "independent augmentation point metrics external/lever_noexec_s42/M2",
+      "passed": true,
+      "detail": "reference=[0.07531576837191756, -0.009146341463414642, -0.009819967266775809] saved=[0.0753157683719176, -0.0091463414634146, -0.0098199672667758]"
+    },
+    {
+      "check": "independent augmentation point metrics external/lever_noexec_s42/M3",
+      "passed": true,
+      "detail": "reference=[0.04571638331372907, -0.013719512195121908, -0.014729950900163602] saved=[0.0457163833137291, -0.0137195121951219, -0.0147299509001636]"
+    },
+    {
+      "check": "independent augmentation point metrics external/lever_s42/M2",
+      "passed": true,
+      "detail": "reference=[0.1028248557568483, -0.007621951219512146, -0.009819967266775809] saved=[0.1028248557568484, -0.0076219512195121, -0.0098199672667758]"
+    },
+    {
+      "check": "independent augmentation point metrics external/lever_s42/M3",
+      "passed": true,
+      "detail": "reference=[0.03480222823475054, -0.0060975609756097615, -0.006546644844517169] saved=[0.0348022282347505, -0.0060975609756097, -0.0065466448445171]"
+    },
+    {
+      "check": "independent augmentation point metrics external/notrace_s42/M2",
+      "passed": true,
+      "detail": "reference=[0.02837069627025568, 0.0, 0.0] saved=[0.0283706962702557, 0.0, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics external/notrace_s42/M3",
+      "passed": true,
+      "detail": "reference=[0.018908265869401752, 0.0, 0.0] saved=[0.0189082658694018, 0.0, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics external/notrace_s43/M2",
+      "passed": true,
+      "detail": "reference=[0.0381948961953793, 0.0, 0.0] saved=[0.0381948961953795, 0.0, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics external/notrace_s43/M3",
+      "passed": true,
+      "detail": "reference=[0.02499263185005618, 0.0, 0.0] saved=[0.024992631850056, 0.0, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics external/notrace_s44/M2",
+      "passed": true,
+      "detail": "reference=[0.035357826568353845, 0.0, 0.0] saved=[0.0353578265683538, 0.0, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics external/notrace_s44/M3",
+      "passed": true,
+      "detail": "reference=[0.024830665310749955, 0.0, 0.0] saved=[0.02483066531075, 0.0, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics external/openia_s42/M2",
+      "passed": true,
+      "detail": "reference=[0.10625934294688821, -0.14786585365853655, -0.12274959083469716] saved=[0.1062593429468883, -0.1478658536585365, -0.1227495908346971]"
+    },
+    {
+      "check": "independent augmentation point metrics external/openia_s42/M3",
+      "passed": true,
+      "detail": "reference=[0.054753319650258425, -0.08841463414634143, -0.07364975450081834] saved=[0.0547533196502584, -0.0884146341463414, -0.0736497545008183]"
+    },
+    {
+      "check": "independent augmentation point metrics external/orig_s42/M2",
+      "passed": true,
+      "detail": "reference=[0.01446414299786769, -0.007621951219512146, -0.008183306055646433] saved=[0.0144641429978679, -0.0076219512195121, -0.0081833060556464]"
+    },
+    {
+      "check": "independent augmentation point metrics external/orig_s42/M3",
+      "passed": true,
+      "detail": "reference=[0.009223463375648056, -0.004573170731707266, -0.004909983633387904] saved=[0.0092234633756481, -0.0045731707317072, -0.0049099836333879]"
+    },
+    {
+      "check": "independent augmentation point metrics external/orig_s43/M2",
+      "passed": true,
+      "detail": "reference=[0.017140573680171745, -0.004573170731707266, -0.006546644844517169] saved=[0.0171405736801718, -0.0045731707317072, -0.0065466448445171]"
+    },
+    {
+      "check": "independent augmentation point metrics external/orig_s43/M3",
+      "passed": true,
+      "detail": "reference=[0.013759854070803157, -0.0015243902439023849, -0.0016366612111292644] saved=[0.0137598540708032, -0.0015243902439023, -0.0016366612111292]"
+    },
+    {
+      "check": "independent augmentation point metrics external/orig_s44/M2",
+      "passed": true,
+      "detail": "reference=[0.031667113623510046, -0.004573170731707266, -0.006546644844517169] saved=[0.0316671136235101, -0.0045731707317072, -0.0065466448445171]"
+    },
+    {
+      "check": "independent augmentation point metrics external/orig_s44/M3",
+      "passed": true,
+      "detail": "reference=[0.018082502037857662, -0.004573170731707266, -0.004909983633387904] saved=[0.0180825020378576, -0.0045731707317072, -0.0049099836333879]"
+    },
+    {
+      "check": "independent augmentation point metrics external/rankef_s42/M2",
+      "passed": true,
+      "detail": "reference=[0.08702116982324393, -0.0060975609756097615, -0.006546644844517169] saved=[0.087021169823244, -0.0060975609756097, -0.0065466448445171]"
+    },
+    {
+      "check": "independent augmentation point metrics external/rankef_s42/M3",
+      "passed": true,
+      "detail": "reference=[0.05322127549977285, 0.0, 0.0] saved=[0.0532212754997729, 0.0, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics external/vanilla_DeepSeek/M2",
+      "passed": true,
+      "detail": "reference=[0.17287870299319463, -0.03506097560975607, -0.054009819967266726] saved=[0.1728787029931947, -0.035060975609756, -0.0540098199672667]"
+    },
+    {
+      "check": "independent augmentation point metrics external/vanilla_DeepSeek/M3",
+      "passed": true,
+      "detail": "reference=[0.10776815419214536, -0.0060975609756097615, -0.02127659574468077] saved=[0.1077681541921453, -0.0060975609756097, -0.0212765957446807]"
+    },
+    {
+      "check": "independent augmentation point metrics external/vanilla_DeepSeek_inputs/M2",
+      "passed": true,
+      "detail": "reference=[0.17229256998414855, -0.027439024390243927, -0.04909983633387893] saved=[0.1722925699841485, -0.0274390243902439, -0.0490998363338789]"
+    },
+    {
+      "check": "independent augmentation point metrics external/vanilla_DeepSeek_inputs/M3",
+      "passed": true,
+      "detail": "reference=[0.10586040077425318, -0.015243902439024404, -0.02782324058919805] saved=[0.105860400774253, -0.0152439024390244, -0.027823240589198]"
+    },
+    {
+      "check": "independent augmentation point metrics external/vanilla_DeepSeek_trace/M2",
+      "passed": true,
+      "detail": "reference=[0.1732351621391265, -0.030487804878048697, -0.054009819967266726] saved=[0.1732351621391266, -0.0304878048780486, -0.0540098199672667]"
+    },
+    {
+      "check": "independent augmentation point metrics external/vanilla_DeepSeek_trace/M3",
+      "passed": true,
+      "detail": "reference=[0.10217035162670152, -0.013719512195121908, -0.029459901800327315] saved=[0.1021703516267016, -0.0137195121951219, -0.0294599018003273]"
+    },
+    {
+      "check": "independent augmentation point metrics external/vanilla_Llama/M2",
+      "passed": true,
+      "detail": "reference=[0.02162983476757807, -0.05792682926829262, -0.032733224222585955] saved=[0.021629834767578, -0.0579268292682926, -0.0327332242225859]"
+    },
+    {
+      "check": "independent augmentation point metrics external/vanilla_Llama/M3",
+      "passed": true,
+      "detail": "reference=[0.01510669877675419, -0.03506097560975607, -0.02454991816693941] saved=[0.0151066987767543, -0.035060975609756, -0.0245499181669394]"
+    },
+    {
+      "check": "independent augmentation point metrics external/vanilla_Llama_inputs/M2",
+      "passed": true,
+      "detail": "reference=[0.04257197554039738, -0.060975609756097504, -0.039279869067103124] saved=[0.0425719755403973, -0.0609756097560975, -0.0392798690671031]"
+    },
+    {
+      "check": "independent augmentation point metrics external/vanilla_Llama_inputs/M3",
+      "passed": true,
+      "detail": "reference=[0.026867195403336486, -0.02896341463414631, -0.022913256955810146] saved=[0.0268671954033364, -0.0289634146341463, -0.0229132569558101]"
+    },
+    {
+      "check": "independent augmentation point metrics external/vanilla_Llama_trace/M2",
+      "passed": true,
+      "detail": "reference=[0.09065081341720171, -0.10213414634146334, -0.07855973813420625] saved=[0.0906508134172019, -0.1021341463414633, -0.0785597381342062]"
+    },
+    {
+      "check": "independent augmentation point metrics external/vanilla_Llama_trace/M3",
+      "passed": true,
+      "detail": "reference=[0.040663558325212845, -0.07012195121951215, -0.057283142389525366] saved=[0.0406635583252128, -0.0701219512195121, -0.0572831423895253]"
+    },
+    {
+      "check": "independent augmentation point metrics external/vanilla_Qwen/M2",
+      "passed": true,
+      "detail": "reference=[0.043377161655882124, -0.04268292682926822, -0.03109656301145658] saved=[0.0433771616558822, -0.0426829268292682, -0.0310965630114565]"
+    },
+    {
+      "check": "independent augmentation point metrics external/vanilla_Qwen/M3",
+      "passed": true,
+      "detail": "reference=[0.028679362011146403, -0.015243902439024404, -0.014729950900163602] saved=[0.0286793620111464, -0.0152439024390244, -0.0147299509001636]"
+    },
+    {
+      "check": "independent augmentation point metrics external/vanilla_Qwen_inputs/M2",
+      "passed": true,
+      "detail": "reference=[0.038641631773055574, -0.03963414634146334, -0.02782324058919805] saved=[0.0386416317730556, -0.0396341463414633, -0.027823240589198]"
+    },
+    {
+      "check": "independent augmentation point metrics external/vanilla_Qwen_inputs/M3",
+      "passed": true,
+      "detail": "reference=[0.025896723762084406, -0.015243902439024404, -0.013093289689034338] saved=[0.0258967237620844, -0.0152439024390244, -0.0130932896890343]"
+    },
+    {
+      "check": "independent augmentation point metrics external/vanilla_Qwen_trace/M2",
+      "passed": true,
+      "detail": "reference=[0.09108560064361781, -0.03353658536585358, -0.029459901800327315] saved=[0.0910856006436179, -0.0335365853658535, -0.0294599018003273]"
+    },
+    {
+      "check": "independent augmentation point metrics external/vanilla_Qwen_trace/M3",
+      "passed": true,
+      "detail": "reference=[0.02934913347901469, -0.02591463414634143, -0.02454991816693941] saved=[0.0293491334790146, -0.0259146341463414, -0.0245499181669394]"
+    },
+    {
+      "check": "independent augmentation point metrics external/orig_seed_average/M2",
+      "passed": true,
+      "detail": "reference=[0.014515919186662396, -0.010670731707317027, -0.013093289689034338] saved=[0.0145159191866625, -0.010670731707317, -0.0130932896890343]"
+    },
+    {
+      "check": "independent augmentation point metrics external/orig_seed_average/M3",
+      "passed": true,
+      "detail": "reference=[0.01615085191744481, -0.0015243902439023849, -0.0016366612111292644] saved=[0.0161508519174448, -0.0015243902439023, -0.0016366612111292]"
+    },
+    {
+      "check": "independent augmentation point metrics external/orig_seed_probability_average/M2",
+      "passed": true,
+      "detail": "reference=[0.027418810953186323, -0.004573170731707266, -0.006546644844517169] saved=[0.0274188109531864, -0.0045731707317072, -0.0065466448445171]"
+    },
+    {
+      "check": "independent augmentation point metrics external/orig_seed_probability_average/M3",
+      "passed": true,
+      "detail": "reference=[0.01615085191744481, -0.0015243902439023849, -0.0016366612111292644] saved=[0.0161508519174448, -0.0015243902439023, -0.0016366612111292]"
+    },
+    {
+      "check": "independent augmentation point metrics external/notrace_seed_average/M2",
+      "passed": true,
+      "detail": "reference=[0.03552510348599769, 0.0, 0.0] saved=[0.0355251034859979, 0.0, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics external/notrace_seed_average/M3",
+      "passed": true,
+      "detail": "reference=[0.024285023936530314, 0.0, 0.0] saved=[0.0242850239365303, 0.0, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics external/notrace_seed_probability_average/M2",
+      "passed": true,
+      "detail": "reference=[0.036285815182902525, 0.0, 0.0] saved=[0.0362858151829027, 0.0, 0.0]"
+    },
+    {
+      "check": "independent augmentation point metrics external/notrace_seed_probability_average/M3",
+      "passed": true,
+      "detail": "reference=[0.024285023936530314, 0.0, 0.0] saved=[0.0242850239365303, 0.0, 0.0]"
+    }
+  ],
+  "number_of_checks": 208,
+  "scope": "released frozen predictions; no crash-defined filters in crash-independent arms"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "artifact_inputs/candidate_manifest.csv, predictions_oof_all.csv, fixed_meta_score_input.csv",
+  "disputed_records": 20,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 260412,
+  "task_clustered": true,
+  "populations": "OOF plus fixed-test RQ3 fitted augmentation; external LiveCodeBench is unaffected by BCB label substitution",
+  "methods": [
+    "OOF fold-local generator prior, prior+recorded NC gate, metadata/status logistic, ICT-Eval seeds",
+    "fixed validation-fitted M3 and M3+ICT score for each seed"
+  ],
+  "notes": "Equal-benchmark macro; cluster resampling stratified within benchmark. Cheap fixed augmentation models refit under changed validation labels. Exclusion is at disputed-candidate level, not whole-task level."
+}

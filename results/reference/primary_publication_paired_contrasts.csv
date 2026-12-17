@@ -1,0 +1,136 @@
+unit,cohort,contrast,metric,estimate,lo,hi,draws
+oof,full,ICT historical mean − generator prior,auc,0.0320301209809448,0.0008394124423591,0.0619449912200813,10000
+oof,full,ICT historical mean − generator prior,pair,-0.1621531487777238,-0.2029285321018458,-0.1212075579798182,10000
+oof,full,ICT historical mean − generator prior,top1,-0.0684195043703994,-0.0892758909980305,-0.0485256715934253,10000
+oof,full,generator + status logistic − generator prior,auc,0.0870482378927676,0.0722414899733327,0.1028945894217443,10000
+oof,full,generator + status logistic − generator prior,pair,0.0557881387944525,0.0398789558119604,0.0738342241624245,10000
+oof,full,generator + status logistic − generator prior,top1,0.0185488939411606,0.0112290017195442,0.0268777989833903,10000
+oof,full,crash-gated generator prior − generator prior,auc,0.0997189422572527,0.0874042119944758,0.113187773276024,10000
+oof,full,crash-gated generator prior − generator prior,pair,0.0557881387944525,0.0398789558119604,0.0738342241624245,10000
+oof,full,crash-gated generator prior − generator prior,top1,0.0185488939411606,0.0112290017195442,0.0268777989833903,10000
+oof,full,ICT historical mean − generator + status logistic,auc,-0.0550181169118227,-0.0873529743410031,-0.0246067066089702,10000
+oof,full,ICT historical mean − generator + status logistic,pair,-0.2179412875721763,-0.2558117726542625,-0.1801430684803695,10000
+oof,full,ICT historical mean − generator + status logistic,top1,-0.08696839831156,-0.1070237052862299,-0.0673092409588992,10000
+oof,full,odds-updated ICT − generator + status logistic,auc,0.0345002277206036,0.0191796860517518,0.0495234938370557,10000
+oof,full,odds-updated ICT − generator + status logistic,pair,0.0005398161639054,-0.005881663900112,0.0066702586378831,10000
+oof,full,odds-updated ICT − generator + status logistic,top1,0.0013672140746274,-0.002175215572898,0.0050208976549337,10000
+oof,recorded_nc,ICT historical mean − generator prior,auc,-0.0285903016834181,-0.0650949253573202,0.0074562580935919,10000
+oof,recorded_nc,ICT historical mean − generator prior,pair,-0.2507932657858759,-0.3003666473154981,-0.2017148640084963,10000
+oof,recorded_nc,ICT historical mean − generator prior,top1,-0.0717700428992109,-0.0914520975430952,-0.0520369925748192,10000
+oof,recorded_nc,generator + status logistic − generator prior,auc,-0.0160195524854725,-0.0264953031088879,-0.0054231165799869,10000
+oof,recorded_nc,generator + status logistic − generator prior,pair,0.0,0.0,0.0,10000
+oof,recorded_nc,generator + status logistic − generator prior,top1,0.0,0.0,0.0,10000
+oof,recorded_nc,crash-gated generator prior − generator prior,auc,0.0,0.0,0.0,10000
+oof,recorded_nc,crash-gated generator prior − generator prior,pair,0.0,0.0,0.0,10000
+oof,recorded_nc,crash-gated generator prior − generator prior,top1,0.0,0.0,0.0,10000
+oof,recorded_nc,ICT historical mean − generator + status logistic,auc,-0.0125707491979456,-0.0513901968618182,0.0261375690385525,10000
+oof,recorded_nc,ICT historical mean − generator + status logistic,pair,-0.2507932657858759,-0.3003666473154981,-0.2017148640084963,10000
+oof,recorded_nc,ICT historical mean − generator + status logistic,top1,-0.0717700428992109,-0.0914520975430952,-0.0520369925748192,10000
+oof,recorded_nc,odds-updated ICT − generator + status logistic,auc,0.0512291312447099,0.0306001948292119,0.0719527069669721,10000
+oof,recorded_nc,odds-updated ICT − generator + status logistic,pair,0.0009713099155469,-0.0100114924940848,0.0122419184585764,10000
+oof,recorded_nc,odds-updated ICT − generator + status logistic,top1,0.0014117780959572,-0.0023230983504641,0.0053175191205684,10000
+oof,exposed_pass_nc,ICT historical mean − generator prior,auc,0.0812594029842449,-0.0573335224263554,0.2196352448408889,9981
+oof,exposed_pass_nc,ICT historical mean − generator prior,pair,0.2999131944444445,0.1043967515781241,0.4705519490894814,9381
+oof,exposed_pass_nc,ICT historical mean − generator prior,top1,0.0017121448605712,-0.0060351449650966,0.0100543478260869,10000
+oof,exposed_pass_nc,generator + status logistic − generator prior,auc,-0.0282578654768269,-0.0542802023654518,0.0045236008197112,9981
+oof,exposed_pass_nc,generator + status logistic − generator prior,pair,0.0,0.0,0.0,9381
+oof,exposed_pass_nc,generator + status logistic − generator prior,top1,0.0,0.0,0.0,10000
+oof,exposed_pass_nc,crash-gated generator prior − generator prior,auc,0.0,0.0,0.0,9981
+oof,exposed_pass_nc,crash-gated generator prior − generator prior,pair,0.0,0.0,0.0,9381
+oof,exposed_pass_nc,crash-gated generator prior − generator prior,top1,0.0,0.0,0.0,10000
+oof,exposed_pass_nc,ICT historical mean − generator + status logistic,auc,0.1095172684610718,-0.0403182780003912,0.2576494169583701,9981
+oof,exposed_pass_nc,ICT historical mean − generator + status logistic,pair,0.2999131944444445,0.1043967515781241,0.4705519490894814,9381
+oof,exposed_pass_nc,ICT historical mean − generator + status logistic,top1,0.0017121448605712,-0.0060351449650966,0.0100543478260869,10000
+oof,exposed_pass_nc,odds-updated ICT − generator + status logistic,auc,0.1005713320615296,0.0026173402705117,0.1968719965992524,9981
+oof,exposed_pass_nc,odds-updated ICT − generator + status logistic,pair,0.113136574074074,-0.0017094017094017,0.332005291005291,9381
+oof,exposed_pass_nc,odds-updated ICT − generator + status logistic,top1,0.0018435796096975,-0.0007104290991758,0.0049784686056874,10000
+fixed,full,ICT historical mean − generator prior,auc,0.0197946845332243,-0.0567915194642624,0.1013066866293292,9999
+fixed,full,ICT historical mean − generator prior,pair,-0.1788965586234494,-0.2978741820722953,-0.0477259354509644,9999
+fixed,full,ICT historical mean − generator prior,top1,-0.0922485953445705,-0.1651201123724343,-0.0196049764935213,10000
+fixed,full,generator + status logistic − generator prior,auc,0.0929138863609718,0.0626615106710338,0.1268802784623798,9999
+fixed,full,generator + status logistic − generator prior,pair,0.043017206882753,0.0066666666666666,0.0929182692307692,9999
+fixed,full,generator + status logistic − generator prior,top1,0.0116959064327485,0.0,0.0321637426900584,10000
+fixed,full,crash-gated generator prior − generator prior,auc,0.0929138863609718,0.0626615106710338,0.1268802784623798,9999
+fixed,full,crash-gated generator prior − generator prior,pair,0.043017206882753,0.0066666666666666,0.0929182692307692,9999
+fixed,full,crash-gated generator prior − generator prior,top1,0.0116959064327485,0.0,0.0321637426900584,10000
+fixed,full,ICT historical mean − generator + status logistic,auc,-0.0731192018277474,-0.1470576441203984,0.0066751560312444,9999
+fixed,full,ICT historical mean − generator + status logistic,pair,-0.2219137655062024,-0.3330508856098478,-0.1032760835292476,9999
+fixed,full,ICT historical mean − generator + status logistic,top1,-0.103944501777319,-0.1755546955624355,-0.0354890494209379,10000
+fixed,full,odds-updated ICT − generator + status logistic,auc,0.0225726976357045,0.0013525508375228,0.0452398613253989,9999
+fixed,full,odds-updated ICT − generator + status logistic,pair,0.0,-7.401486830834377e-17,3.7007434154171876e-17,9999
+fixed,full,odds-updated ICT − generator + status logistic,top1,3.7007434154171876e-17,-5.551115123125783e-17,7.401486830834377e-17,10000
+fixed,recorded_nc,ICT historical mean − generator prior,auc,-0.034649367869029,-0.1279773584447757,0.0566947689447916,9999
+fixed,recorded_nc,ICT historical mean − generator prior,pair,-0.3159983291562239,-0.4777777777777777,-0.1424514693264695,9998
+fixed,recorded_nc,ICT historical mean − generator prior,top1,-0.1017815200821736,-0.1759234316015362,-0.033083614660412,10000
+fixed,recorded_nc,generator + status logistic − generator prior,auc,0.0,0.0,0.0,9999
+fixed,recorded_nc,generator + status logistic − generator prior,pair,0.0,0.0,0.0,9998
+fixed,recorded_nc,generator + status logistic − generator prior,top1,0.0,0.0,0.0,10000
+fixed,recorded_nc,crash-gated generator prior − generator prior,auc,0.0,0.0,0.0,9999
+fixed,recorded_nc,crash-gated generator prior − generator prior,pair,0.0,0.0,0.0,9998
+fixed,recorded_nc,crash-gated generator prior − generator prior,top1,0.0,0.0,0.0,10000
+fixed,recorded_nc,ICT historical mean − generator + status logistic,auc,-0.034649367869029,-0.1279773584447757,0.0566947689447916,9999
+fixed,recorded_nc,ICT historical mean − generator + status logistic,pair,-0.3159983291562239,-0.4777777777777777,-0.1424514693264695,9998
+fixed,recorded_nc,ICT historical mean − generator + status logistic,top1,-0.1017815200821736,-0.1759234316015362,-0.033083614660412,10000
+fixed,recorded_nc,odds-updated ICT − generator + status logistic,auc,0.0450358921421837,0.0178607303783004,0.0727349728541819,9999
+fixed,recorded_nc,odds-updated ICT − generator + status logistic,pair,0.0,-3.7007434154171876e-17,3.7007434154171876e-17,9998
+fixed,recorded_nc,odds-updated ICT − generator + status logistic,top1,-3.7007434154171876e-17,-7.401486830834377e-17,3.7007434154171876e-17,10000
+fixed,exposed_pass_nc,ICT historical mean − generator prior,auc,0.1205489578647473,0.0437576850403903,0.1999717356563331,4080
+fixed,exposed_pass_nc,ICT historical mean − generator prior,pair,0.1944444444444444,0.0,0.3796296296296296,6422
+fixed,exposed_pass_nc,ICT historical mean − generator prior,top1,0.0079424174733184,-0.0126582278481012,0.030859601224456,10000
+fixed,exposed_pass_nc,generator + status logistic − generator prior,auc,0.0,0.0,0.0,4080
+fixed,exposed_pass_nc,generator + status logistic − generator prior,pair,0.0,0.0,0.0,6422
+fixed,exposed_pass_nc,generator + status logistic − generator prior,top1,0.0,0.0,0.0,10000
+fixed,exposed_pass_nc,crash-gated generator prior − generator prior,auc,0.0,0.0,0.0,4080
+fixed,exposed_pass_nc,crash-gated generator prior − generator prior,pair,0.0,0.0,0.0,6422
+fixed,exposed_pass_nc,crash-gated generator prior − generator prior,top1,0.0,0.0,0.0,10000
+fixed,exposed_pass_nc,ICT historical mean − generator + status logistic,auc,0.1205489578647473,0.0437576850403903,0.1999717356563331,4080
+fixed,exposed_pass_nc,ICT historical mean − generator + status logistic,pair,0.1944444444444444,0.0,0.3796296296296296,6422
+fixed,exposed_pass_nc,ICT historical mean − generator + status logistic,top1,0.0079424174733184,-0.0126582278481012,0.030859601224456,10000
+fixed,exposed_pass_nc,odds-updated ICT − generator + status logistic,auc,0.023750237416904,-0.0111840393484855,0.0579209418963537,4080
+fixed,exposed_pass_nc,odds-updated ICT − generator + status logistic,pair,0.0,-2.775557561562892e-17,2.775557561562892e-17,6422
+fixed,exposed_pass_nc,odds-updated ICT − generator + status logistic,top1,-3.7007434154171876e-17,-7.401486830834377e-17,3.7007434154171876e-17,10000
+external,full,ICT historical mean − generator prior,auc,-0.1175925753830332,-0.1592288138553829,-0.0772693078426573,10000
+external,full,ICT historical mean − generator prior,pair,-0.4034552845528455,-0.4439484126984127,-0.3634861627921845,10000
+external,full,ICT historical mean − generator prior,top1,-0.2853246044735406,-0.3175122749590834,-0.254228041462084,10000
+external,full,generator + status logistic − generator prior,auc,0.0949688148032106,0.082625108529741,0.1075587451462638,10000
+external,full,generator + status logistic − generator prior,pair,0.0091463414634146,0.0015576323987539,0.0181275113916225,10000
+external,full,generator + status logistic − generator prior,top1,0.0016366612111292,0.0,0.0049099836333879,10000
+external,full,crash-gated generator prior − generator prior,auc,0.0949688148032106,0.082625108529741,0.1075587451462638,10000
+external,full,crash-gated generator prior − generator prior,pair,0.0091463414634146,0.0015576323987539,0.0181275113916225,10000
+external,full,crash-gated generator prior − generator prior,top1,0.0016366612111292,0.0,0.0049099836333879,10000
+external,full,ICT historical mean − generator + status logistic,auc,-0.2125613901862438,-0.249325902254906,-0.1758717212713676,10000
+external,full,ICT historical mean − generator + status logistic,pair,-0.4126016260162601,-0.4515804400373564,-0.3746174973397372,10000
+external,full,ICT historical mean − generator + status logistic,top1,-0.2869612656846699,-0.3191489361702127,-0.2558647026732133,10000
+external,full,odds-updated ICT − generator + status logistic,auc,0.0194145219376152,0.0103507909522098,0.028279422073497,10000
+external,full,odds-updated ICT − generator + status logistic,pair,-0.0060975609756096,-0.012366049136123,-0.0014325624232501,10000
+external,full,odds-updated ICT − generator + status logistic,top1,-0.0043644298963448,-0.0092744135297326,-0.0005455537370431,10000
+external,recorded_nc,ICT historical mean − generator prior,auc,-0.1097396156522068,-0.1556568533495622,-0.06429475801063,10000
+external,recorded_nc,ICT historical mean − generator prior,pair,-0.4633620689655172,-0.5111576011157601,-0.4150049180869882,10000
+external,recorded_nc,ICT historical mean − generator prior,top1,-0.2172154823801271,-0.2478336221837088,-0.1883304448295783,10000
+external,recorded_nc,generator + status logistic − generator prior,auc,0.0,0.0,0.0,10000
+external,recorded_nc,generator + status logistic − generator prior,pair,0.0,0.0,0.0,10000
+external,recorded_nc,generator + status logistic − generator prior,top1,0.0,0.0,0.0,10000
+external,recorded_nc,crash-gated generator prior − generator prior,auc,0.0,0.0,0.0,10000
+external,recorded_nc,crash-gated generator prior − generator prior,pair,0.0,0.0,0.0,10000
+external,recorded_nc,crash-gated generator prior − generator prior,top1,0.0,0.0,0.0,10000
+external,recorded_nc,ICT historical mean − generator + status logistic,auc,-0.1097396156522068,-0.1556568533495622,-0.06429475801063,10000
+external,recorded_nc,ICT historical mean − generator + status logistic,pair,-0.4633620689655172,-0.5111576011157601,-0.4150049180869882,10000
+external,recorded_nc,ICT historical mean − generator + status logistic,top1,-0.2172154823801271,-0.2478336221837088,-0.1883304448295783,10000
+external,recorded_nc,odds-updated ICT − generator + status logistic,auc,0.0343727866468599,0.0183376489832823,0.0503680911061802,10000
+external,recorded_nc,odds-updated ICT − generator + status logistic,pair,-0.0107758620689655,-0.0229424951267057,-0.0015360983102918,10000
+external,recorded_nc,odds-updated ICT − generator + status logistic,top1,-0.0046216060080879,-0.0098209127671866,-0.0005777007510109,10000
+external,exposed_pass_nc,ICT historical mean − generator prior,auc,0.0292738478027866,-0.1598246726383242,0.2035473021336615,10000
+external,exposed_pass_nc,ICT historical mean − generator prior,pair,-0.4848484848484848,-0.6666666666666667,-0.2666666666666666,10000
+external,exposed_pass_nc,ICT historical mean − generator prior,top1,-0.0137875101378751,-0.0243309002433091,-0.0048661800486617,10000
+external,exposed_pass_nc,generator + status logistic − generator prior,auc,0.0,0.0,0.0,10000
+external,exposed_pass_nc,generator + status logistic − generator prior,pair,0.0,0.0,0.0,10000
+external,exposed_pass_nc,generator + status logistic − generator prior,top1,0.0,0.0,0.0,10000
+external,exposed_pass_nc,crash-gated generator prior − generator prior,auc,0.0,0.0,0.0,10000
+external,exposed_pass_nc,crash-gated generator prior − generator prior,pair,0.0,0.0,0.0,10000
+external,exposed_pass_nc,crash-gated generator prior − generator prior,top1,0.0,0.0,0.0,10000
+external,exposed_pass_nc,ICT historical mean − generator + status logistic,auc,0.0292738478027866,-0.1598246726383242,0.2035473021336615,10000
+external,exposed_pass_nc,ICT historical mean − generator + status logistic,pair,-0.4848484848484848,-0.6666666666666667,-0.2666666666666666,10000
+external,exposed_pass_nc,ICT historical mean − generator + status logistic,top1,-0.0137875101378751,-0.0243309002433091,-0.0048661800486617,10000
+external,exposed_pass_nc,odds-updated ICT − generator + status logistic,auc,0.0613133517072422,-0.0063725928448319,0.124636543829666,10000
+external,exposed_pass_nc,odds-updated ICT − generator + status logistic,pair,0.0,0.0,0.0,10000
+external,exposed_pass_nc,odds-updated ICT − generator + status logistic,top1,0.0,-1.1102230246251563e-16,1.1102230246251563e-16,10000

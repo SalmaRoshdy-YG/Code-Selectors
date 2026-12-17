@@ -1,0 +1,1921 @@
+unit,aggregation,benchmark,method,metric,estimate,candidates,tasks,mixed_label_tasks
+oof,benchmark,BigCodeBench,Generator prior,auroc,0.5631820207760279,3396,1132,435
+oof,benchmark,BigCodeBench,Generator prior,pair_accuracy,0.7068965517241379,3396,1132,435
+oof,benchmark,BigCodeBench,Generator prior,top1_accuracy,0.4637809187279152,3396,1132,435
+oof,benchmark,BigCodeBench,M2,auroc,0.5626057823478717,3396,1132,435
+oof,benchmark,BigCodeBench,M2,pair_accuracy,0.7068965517241379,3396,1132,435
+oof,benchmark,BigCodeBench,M2,top1_accuracy,0.4637809187279152,3396,1132,435
+oof,benchmark,BigCodeBench,M3,auroc,0.7150755088064662,3396,1132,435
+oof,benchmark,BigCodeBench,M3,pair_accuracy,0.7827586206896552,3396,1132,435
+oof,benchmark,BigCodeBench,M3,top1_accuracy,0.48851590106007065,3396,1132,435
+oof,benchmark,BigCodeBench,orig_s42,auroc,0.7132332643139124,3396,1132,435
+oof,benchmark,BigCodeBench,orig_s42,pair_accuracy,0.6827586206896552,3396,1132,435
+oof,benchmark,BigCodeBench,orig_s42,top1_accuracy,0.4496466431095406,3396,1132,435
+oof,benchmark,BigCodeBench,orig_s43,auroc,0.7110321505210826,3396,1132,435
+oof,benchmark,BigCodeBench,orig_s43,pair_accuracy,0.6666666666666666,3396,1132,435
+oof,benchmark,BigCodeBench,orig_s43,top1_accuracy,0.44787985865724383,3396,1132,435
+oof,benchmark,BigCodeBench,orig_s44,auroc,0.7350875454619579,3396,1132,435
+oof,benchmark,BigCodeBench,orig_s44,pair_accuracy,0.6551724137931034,3396,1132,435
+oof,benchmark,BigCodeBench,orig_s44,top1_accuracy,0.43992932862190814,3396,1132,435
+oof,benchmark,BigCodeBench,notrace_s42,auroc,0.621315008268802,3396,1132,435
+oof,benchmark,BigCodeBench,notrace_s42,pair_accuracy,0.5132183908045977,3396,1132,435
+oof,benchmark,BigCodeBench,notrace_s42,top1_accuracy,0.3872202591283863,3396,1132,435
+oof,benchmark,BigCodeBench,notrace_s43,auroc,0.6051975170558896,3396,1132,435
+oof,benchmark,BigCodeBench,notrace_s43,pair_accuracy,0.5132183908045977,3396,1132,435
+oof,benchmark,BigCodeBench,notrace_s43,top1_accuracy,0.3872202591283863,3396,1132,435
+oof,benchmark,BigCodeBench,notrace_s44,auroc,0.625820710140736,3396,1132,435
+oof,benchmark,BigCodeBench,notrace_s44,pair_accuracy,0.5086206896551724,3396,1132,435
+oof,benchmark,BigCodeBench,notrace_s44,top1_accuracy,0.3916372202591284,3396,1132,435
+oof,benchmark,BigCodeBench,alltests_b510_s42,auroc,0.7284275308878058,3396,1132,435
+oof,benchmark,BigCodeBench,alltests_b510_s42,pair_accuracy,0.6735632183908046,3396,1132,435
+oof,benchmark,BigCodeBench,alltests_b510_s42,top1_accuracy,0.4381625441696113,3396,1132,435
+oof,benchmark,BigCodeBench,alltests_b384_s43,auroc,0.7171799125331493,3396,1132,435
+oof,benchmark,BigCodeBench,alltests_b384_s43,pair_accuracy,0.6689655172413793,3396,1132,435
+oof,benchmark,BigCodeBench,alltests_b384_s43,top1_accuracy,0.43904593639575973,3396,1132,435
+oof,benchmark,BigCodeBench,alltests_b384_s44,auroc,0.7408137320249991,3396,1132,435
+oof,benchmark,BigCodeBench,alltests_b384_s44,pair_accuracy,0.6781609195402298,3396,1132,435
+oof,benchmark,BigCodeBench,alltests_b384_s44,top1_accuracy,0.44787985865724383,3396,1132,435
+oof,benchmark,BigCodeBench,lever_s42,auroc,0.7513891331523935,3396,1132,435
+oof,benchmark,BigCodeBench,lever_s42,pair_accuracy,0.6775862068965517,3396,1132,435
+oof,benchmark,BigCodeBench,lever_s42,top1_accuracy,0.4458186101295642,3396,1132,435
+oof,benchmark,BigCodeBench,openia_s42,auroc,0.6849090980223248,3396,1132,435
+oof,benchmark,BigCodeBench,openia_s42,pair_accuracy,0.6367816091954023,3396,1132,435
+oof,benchmark,BigCodeBench,openia_s42,top1_accuracy,0.4363957597173145,3396,1132,435
+oof,benchmark,BigCodeBench,rankef_s42,auroc,0.6287790509543217,3396,1132,435
+oof,benchmark,BigCodeBench,rankef_s42,pair_accuracy,0.539080459770115,3396,1132,435
+oof,benchmark,BigCodeBench,rankef_s42,top1_accuracy,0.40636042402826855,3396,1132,435
+oof,benchmark,BigCodeBench,lever_noexec_s42,auroc,0.6481943737045147,3396,1132,435
+oof,benchmark,BigCodeBench,lever_noexec_s42,pair_accuracy,0.5195402298850574,3396,1132,435
+oof,benchmark,BigCodeBench,lever_noexec_s42,top1_accuracy,0.39502355712603066,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_DeepSeek_inputs,auroc,0.6328803621526893,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_DeepSeek_inputs,pair_accuracy,0.6425287356321839,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_DeepSeek_inputs,top1_accuracy,0.4359540636042402,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_DeepSeek_trace,auroc,0.7100791267501505,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_DeepSeek_trace,pair_accuracy,0.725287356321839,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_DeepSeek_trace,top1_accuracy,0.46304475853945826,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_DeepSeek,auroc,0.6322101559097895,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_DeepSeek,pair_accuracy,0.6586206896551724,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_DeepSeek,top1_accuracy,0.4399293286219081,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_Llama_inputs,auroc,0.5418577254158076,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_Llama_inputs,pair_accuracy,0.5252873563218391,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_Llama_inputs,top1_accuracy,0.39340400471142517,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_Llama_trace,auroc,0.6373791169877355,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_Llama_trace,pair_accuracy,0.5862068965517241,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_Llama_trace,top1_accuracy,0.4162249705535925,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_Llama,auroc,0.5379951729062636,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_Llama,pair_accuracy,0.5201149425287356,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_Llama,top1_accuracy,0.3931095406360424,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_Qwen_inputs,auroc,0.5414118353376753,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_Qwen_inputs,pair_accuracy,0.5545977011494253,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_Qwen_inputs,top1_accuracy,0.4047408716136631,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_Qwen_trace,auroc,0.6650250330989744,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_Qwen_trace,pair_accuracy,0.646551724137931,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_Qwen_trace,top1_accuracy,0.4363957597173147,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_Qwen,auroc,0.559526965289313,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_Qwen,pair_accuracy,0.5649425287356322,3396,1132,435
+oof,benchmark,BigCodeBench,codejudge_Qwen,top1_accuracy,0.4063604240282685,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_DeepSeek_inputs,auroc,0.6468440891136641,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_DeepSeek_inputs,pair_accuracy,0.6701149425287356,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_DeepSeek_inputs,top1_accuracy,0.44817432273262653,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_DeepSeek_trace,auroc,0.7116208204889325,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_DeepSeek_trace,pair_accuracy,0.7390804597701149,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_DeepSeek_trace,top1_accuracy,0.47099528857479406,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_DeepSeek,auroc,0.6259609305958108,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_DeepSeek,pair_accuracy,0.6431034482758621,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_DeepSeek,top1_accuracy,0.4353651354534746,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_Llama_inputs,auroc,0.5573395627534983,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_Llama_inputs,pair_accuracy,0.5459770114942529,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_Llama_inputs,top1_accuracy,0.4001766784452297,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_Llama_trace,auroc,0.6519395578540091,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_Llama_trace,pair_accuracy,0.6086206896551725,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_Llama_trace,top1_accuracy,0.4222614840989401,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_Llama,auroc,0.5332192678627514,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_Llama,pair_accuracy,0.5264367816091954,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_Llama,top1_accuracy,0.39325677267373366,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_Qwen_inputs,auroc,0.5672304979306971,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_Qwen_inputs,pair_accuracy,0.5568965517241379,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_Qwen_inputs,top1_accuracy,0.4038574793875147,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_Qwen_trace,auroc,0.6896489881640773,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_Qwen_trace,pair_accuracy,0.6580459770114943,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_Qwen_trace,top1_accuracy,0.4441990577149589,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_Qwen,auroc,0.5501047722852717,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_Qwen,pair_accuracy,0.535632183908046,3396,1132,435
+oof,benchmark,BigCodeBench,icescore_Qwen,top1_accuracy,0.39517078916372195,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_DeepSeek_inputs,auroc,0.6475658496829408,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_DeepSeek_inputs,pair_accuracy,0.667816091954023,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_DeepSeek_inputs,top1_accuracy,0.44522968197879853,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_DeepSeek_trace,auroc,0.7134548382272771,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_DeepSeek_trace,pair_accuracy,0.7201149425287356,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_DeepSeek_trace,top1_accuracy,0.4673144876325092,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_DeepSeek,auroc,0.6449261584823869,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_DeepSeek,pair_accuracy,0.6655172413793103,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_DeepSeek,top1_accuracy,0.4430212014134277,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_Llama_inputs,auroc,0.5142598901125017,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_Llama_inputs,pair_accuracy,0.5149425287356322,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_Llama_inputs,top1_accuracy,0.3897232037691401,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_Llama_trace,auroc,0.6588769054533874,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_Llama_trace,pair_accuracy,0.6206896551724138,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_Llama_trace,top1_accuracy,0.42667844522968223,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_Llama,auroc,0.5136227737031984,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_Llama,pair_accuracy,0.5195402298850574,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_Llama,top1_accuracy,0.39222614840989395,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_Qwen_inputs,auroc,0.5303587340158736,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_Qwen_inputs,pair_accuracy,0.5379310344827586,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_Qwen_inputs,top1_accuracy,0.3966431095406359,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_Qwen_trace,auroc,0.6455177535183999,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_Qwen_trace,pair_accuracy,0.6258620689655172,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_Qwen_trace,top1_accuracy,0.42829799764428755,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_Qwen,auroc,0.5264440787296721,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_Qwen,pair_accuracy,0.539080459770115,3396,1132,435
+oof,benchmark,BigCodeBench,vanilla_Qwen,top1_accuracy,0.397379269729093,3396,1132,435
+oof,benchmark,BigCodeBench,diting_1p5b,auroc,0.6561235022279879,3396,1132,435
+oof,benchmark,BigCodeBench,diting_1p5b,pair_accuracy,0.5982758620689655,3396,1132,435
+oof,benchmark,BigCodeBench,diting_1p5b,top1_accuracy,0.4213780918727916,3396,1132,435
+oof,benchmark,BigCodeBench,diting_7b,auroc,0.6847377987180158,3396,1132,435
+oof,benchmark,BigCodeBench,diting_7b,pair_accuracy,0.6695402298850575,3396,1132,435
+oof,benchmark,BigCodeBench,diting_7b,top1_accuracy,0.44213780918727913,3396,1132,435
+oof,benchmark,HumanEvalPlus,Generator prior,auroc,0.7246799677084534,492,164,71
+oof,benchmark,HumanEvalPlus,Generator prior,pair_accuracy,0.9225352112676056,492,164,71
+oof,benchmark,HumanEvalPlus,Generator prior,top1_accuracy,0.9146341463414634,492,164,71
+oof,benchmark,HumanEvalPlus,M2,auroc,0.6999769346096183,492,164,71
+oof,benchmark,HumanEvalPlus,M2,pair_accuracy,0.9225352112676056,492,164,71
+oof,benchmark,HumanEvalPlus,M2,top1_accuracy,0.9146341463414634,492,164,71
+oof,benchmark,HumanEvalPlus,M3,auroc,0.7315534540422096,492,164,71
+oof,benchmark,HumanEvalPlus,M3,pair_accuracy,0.9507042253521126,492,164,71
+oof,benchmark,HumanEvalPlus,M3,top1_accuracy,0.926829268292683,492,164,71
+oof,benchmark,HumanEvalPlus,orig_s42,auroc,0.610079575596817,492,164,71
+oof,benchmark,HumanEvalPlus,orig_s42,pair_accuracy,0.6619718309859155,492,164,71
+oof,benchmark,HumanEvalPlus,orig_s42,top1_accuracy,0.8170731707317073,492,164,71
+oof,benchmark,HumanEvalPlus,orig_s43,auroc,0.6254641909814324,492,164,71
+oof,benchmark,HumanEvalPlus,orig_s43,pair_accuracy,0.5845070422535211,492,164,71
+oof,benchmark,HumanEvalPlus,orig_s43,top1_accuracy,0.7926829268292683,492,164,71
+oof,benchmark,HumanEvalPlus,orig_s44,auroc,0.5937492792065505,492,164,71
+oof,benchmark,HumanEvalPlus,orig_s44,pair_accuracy,0.5845070422535211,492,164,71
+oof,benchmark,HumanEvalPlus,orig_s44,top1_accuracy,0.8048780487804879,492,164,71
+oof,benchmark,HumanEvalPlus,notrace_s42,auroc,0.5111290508591858,492,164,71
+oof,benchmark,HumanEvalPlus,notrace_s42,pair_accuracy,0.4295774647887324,492,164,71
+oof,benchmark,HumanEvalPlus,notrace_s42,top1_accuracy,0.7317073170731708,492,164,71
+oof,benchmark,HumanEvalPlus,notrace_s43,auroc,0.5335947410909929,492,164,71
+oof,benchmark,HumanEvalPlus,notrace_s43,pair_accuracy,0.4859154929577465,492,164,71
+oof,benchmark,HumanEvalPlus,notrace_s43,top1_accuracy,0.7560975609756099,492,164,71
+oof,benchmark,HumanEvalPlus,notrace_s44,auroc,0.5029639026640526,492,164,71
+oof,benchmark,HumanEvalPlus,notrace_s44,pair_accuracy,0.5211267605633803,492,164,71
+oof,benchmark,HumanEvalPlus,notrace_s44,top1_accuracy,0.7682926829268294,492,164,71
+oof,benchmark,HumanEvalPlus,alltests_b510_s42,auroc,0.578549186944989,492,164,71
+oof,benchmark,HumanEvalPlus,alltests_b510_s42,pair_accuracy,0.5704225352112676,492,164,71
+oof,benchmark,HumanEvalPlus,alltests_b510_s42,top1_accuracy,0.774390243902439,492,164,71
+oof,benchmark,HumanEvalPlus,alltests_b384_s43,auroc,0.6293045784799908,492,164,71
+oof,benchmark,HumanEvalPlus,alltests_b384_s43,pair_accuracy,0.6338028169014085,492,164,71
+oof,benchmark,HumanEvalPlus,alltests_b384_s43,top1_accuracy,0.8109756097560976,492,164,71
+oof,benchmark,HumanEvalPlus,alltests_b384_s44,auroc,0.6036443316803137,492,164,71
+oof,benchmark,HumanEvalPlus,alltests_b384_s44,pair_accuracy,0.6619718309859155,492,164,71
+oof,benchmark,HumanEvalPlus,alltests_b384_s44,top1_accuracy,0.8170731707317073,492,164,71
+oof,benchmark,HumanEvalPlus,lever_s42,auroc,0.6649406066197671,492,164,71
+oof,benchmark,HumanEvalPlus,lever_s42,pair_accuracy,0.7007042253521126,492,164,71
+oof,benchmark,HumanEvalPlus,lever_s42,top1_accuracy,0.8404471544715446,492,164,71
+oof,benchmark,HumanEvalPlus,openia_s42,auroc,0.7831622650213355,492,164,71
+oof,benchmark,HumanEvalPlus,openia_s42,pair_accuracy,0.9084507042253521,492,164,71
+oof,benchmark,HumanEvalPlus,openia_s42,top1_accuracy,0.9085365853658537,492,164,71
+oof,benchmark,HumanEvalPlus,rankef_s42,auroc,0.518094798754469,492,164,71
+oof,benchmark,HumanEvalPlus,rankef_s42,pair_accuracy,0.38380281690140844,492,164,71
+oof,benchmark,HumanEvalPlus,rankef_s42,top1_accuracy,0.7073170731707317,492,164,71
+oof,benchmark,HumanEvalPlus,lever_noexec_s42,auroc,0.5864952139314958,492,164,71
+oof,benchmark,HumanEvalPlus,lever_noexec_s42,pair_accuracy,0.5492957746478874,492,164,71
+oof,benchmark,HumanEvalPlus,lever_noexec_s42,top1_accuracy,0.7855691056910568,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_DeepSeek_inputs,auroc,0.8545496482527967,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_DeepSeek_inputs,pair_accuracy,0.9084507042253521,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_DeepSeek_inputs,top1_accuracy,0.9166666666666665,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_DeepSeek_trace,auroc,0.8662668665667166,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_DeepSeek_trace,pair_accuracy,0.9225352112676056,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_DeepSeek_trace,top1_accuracy,0.9207317073170732,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_DeepSeek,auroc,0.8384384730711567,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_DeepSeek,pair_accuracy,0.8908450704225352,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_DeepSeek,top1_accuracy,0.9054878048780488,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_Llama_inputs,auroc,0.5974282089724369,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_Llama_inputs,pair_accuracy,0.5598591549295775,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_Llama_inputs,top1_accuracy,0.7906504065040652,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_Llama_trace,auroc,0.6329489101603044,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_Llama_trace,pair_accuracy,0.5950704225352113,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_Llama_trace,top1_accuracy,0.8028455284552847,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_Llama,auroc,0.5605812478376196,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_Llama,pair_accuracy,0.5211267605633803,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_Llama,top1_accuracy,0.769308943089431,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_Qwen_inputs,auroc,0.6415061699919271,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_Qwen_inputs,pair_accuracy,0.6443661971830986,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_Qwen_inputs,top1_accuracy,0.8119918699186993,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_Qwen_trace,auroc,0.7140122246569023,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_Qwen_trace,pair_accuracy,0.7288732394366197,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_Qwen_trace,top1_accuracy,0.8404471544715447,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_Qwen,auroc,0.6325106677430515,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_Qwen,pair_accuracy,0.6373239436619719,492,164,71
+oof,benchmark,HumanEvalPlus,codejudge_Qwen,top1_accuracy,0.815040650406504,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_DeepSeek_inputs,auroc,0.8240802675585285,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_DeepSeek_inputs,pair_accuracy,0.8767605633802817,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_DeepSeek_inputs,top1_accuracy,0.9115853658536586,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_DeepSeek_trace,auroc,0.8181870603159959,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_DeepSeek_trace,pair_accuracy,0.8591549295774648,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_DeepSeek_trace,top1_accuracy,0.9044715447154472,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_DeepSeek,auroc,0.8057086841194787,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_DeepSeek,pair_accuracy,0.8802816901408451,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_DeepSeek,top1_accuracy,0.9085365853658537,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_Llama_inputs,auroc,0.5823088455772114,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_Llama_inputs,pair_accuracy,0.5246478873239436,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_Llama_inputs,top1_accuracy,0.772357723577236,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_Llama_trace,auroc,0.620585860915696,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_Llama_trace,pair_accuracy,0.5246478873239436,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_Llama_trace,top1_accuracy,0.7733739837398376,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_Llama,auroc,0.5480106100795756,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_Llama,pair_accuracy,0.4964788732394366,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_Llama,top1_accuracy,0.7662601626016263,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_Qwen_inputs,auroc,0.7025256602467996,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_Qwen_inputs,pair_accuracy,0.6654929577464789,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_Qwen_inputs,top1_accuracy,0.8272357723577235,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_Qwen_trace,auroc,0.7314842578710644,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_Qwen_trace,pair_accuracy,0.7288732394366197,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_Qwen_trace,top1_accuracy,0.8414634146341463,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_Qwen,auroc,0.6047284050282551,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_Qwen,pair_accuracy,0.6338028169014085,492,164,71
+oof,benchmark,HumanEvalPlus,icescore_Qwen,top1_accuracy,0.8048780487804879,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_DeepSeek_inputs,auroc,0.8914427401683773,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_DeepSeek_inputs,pair_accuracy,0.9330985915492958,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_DeepSeek_inputs,top1_accuracy,0.9319105691056909,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_DeepSeek_trace,auroc,0.8622188905547227,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_DeepSeek_trace,pair_accuracy,0.9330985915492958,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_DeepSeek_trace,top1_accuracy,0.9237804878048782,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_DeepSeek,auroc,0.884407796101949,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_DeepSeek,pair_accuracy,0.9295774647887324,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_DeepSeek,top1_accuracy,0.9258130081300812,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_Llama_inputs,auroc,0.5262368815592204,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_Llama_inputs,pair_accuracy,0.5,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_Llama_inputs,top1_accuracy,0.7632113821138214,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_Llama_trace,auroc,0.6053857686541345,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_Llama_trace,pair_accuracy,0.573943661971831,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_Llama_trace,top1_accuracy,0.7845528455284556,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_Llama,auroc,0.5148887094914082,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_Llama,pair_accuracy,0.4894366197183099,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_Llama,top1_accuracy,0.759146341463415,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_Qwen_inputs,auroc,0.5876946142313458,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_Qwen_inputs,pair_accuracy,0.5845070422535211,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_Qwen_inputs,top1_accuracy,0.7916666666666669,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_Qwen_trace,auroc,0.6355207011878676,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_Qwen_trace,pair_accuracy,0.6443661971830986,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_Qwen_trace,top1_accuracy,0.8119918699186993,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_Qwen,auroc,0.572955829777419,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_Qwen,pair_accuracy,0.5845070422535211,492,164,71
+oof,benchmark,HumanEvalPlus,vanilla_Qwen,top1_accuracy,0.7906504065040654,492,164,71
+oof,benchmark,HumanEvalPlus,diting_1p5b,auroc,0.8159035866682044,492,164,71
+oof,benchmark,HumanEvalPlus,diting_1p5b,pair_accuracy,0.8133802816901409,492,164,71
+oof,benchmark,HumanEvalPlus,diting_1p5b,top1_accuracy,0.8800813008130082,492,164,71
+oof,benchmark,HumanEvalPlus,diting_7b,auroc,0.9110483219928497,492,164,71
+oof,benchmark,HumanEvalPlus,diting_7b,pair_accuracy,0.897887323943662,492,164,71
+oof,benchmark,HumanEvalPlus,diting_7b,top1_accuracy,0.9024390243902439,492,164,71
+oof,benchmark,MBPP,Generator prior,auroc,0.6342630621644615,1122,374,150
+oof,benchmark,MBPP,Generator prior,pair_accuracy,0.8066666666666666,1122,374,150
+oof,benchmark,MBPP,Generator prior,top1_accuracy,0.8101604278074866,1122,374,150
+oof,benchmark,MBPP,M2,auroc,0.6145964737289876,1122,374,150
+oof,benchmark,MBPP,M2,pair_accuracy,0.8066666666666666,1122,374,150
+oof,benchmark,MBPP,M2,top1_accuracy,0.8101604278074866,1122,374,150
+oof,benchmark,MBPP,M3,auroc,0.7366408014785696,1122,374,150
+oof,benchmark,MBPP,M3,pair_accuracy,0.87,1122,374,150
+oof,benchmark,MBPP,M3,top1_accuracy,0.8288770053475936,1122,374,150
+oof,benchmark,MBPP,orig_s42,auroc,0.6811981107166956,1122,374,150
+oof,benchmark,MBPP,orig_s42,pair_accuracy,0.6566666666666666,1122,374,150
+oof,benchmark,MBPP,orig_s42,top1_accuracy,0.7245989304812834,1122,374,150
+oof,benchmark,MBPP,orig_s43,auroc,0.6817848446621879,1122,374,150
+oof,benchmark,MBPP,orig_s43,pair_accuracy,0.67,1122,374,150
+oof,benchmark,MBPP,orig_s43,top1_accuracy,0.7272727272727273,1122,374,150
+oof,benchmark,MBPP,orig_s44,auroc,0.7030172793146947,1122,374,150
+oof,benchmark,MBPP,orig_s44,pair_accuracy,0.6866666666666666,1122,374,150
+oof,benchmark,MBPP,orig_s44,top1_accuracy,0.7459893048128342,1122,374,150
+oof,benchmark,MBPP,notrace_s42,auroc,0.5899389796696688,1122,374,150
+oof,benchmark,MBPP,notrace_s42,pair_accuracy,0.5333333333333333,1122,374,150
+oof,benchmark,MBPP,notrace_s42,top1_accuracy,0.6898395721925134,1122,374,150
+oof,benchmark,MBPP,notrace_s43,auroc,0.6034448616774724,1122,374,150
+oof,benchmark,MBPP,notrace_s43,pair_accuracy,0.6066666666666667,1122,374,150
+oof,benchmark,MBPP,notrace_s43,top1_accuracy,0.7112299465240641,1122,374,150
+oof,benchmark,MBPP,notrace_s44,auroc,0.611948836799953,1122,374,150
+oof,benchmark,MBPP,notrace_s44,pair_accuracy,0.5766666666666667,1122,374,150
+oof,benchmark,MBPP,notrace_s44,top1_accuracy,0.7005347593582888,1122,374,150
+oof,benchmark,MBPP,alltests_b510_s42,auroc,0.7077038167043155,1122,374,150
+oof,benchmark,MBPP,alltests_b510_s42,pair_accuracy,0.7333333333333333,1122,374,150
+oof,benchmark,MBPP,alltests_b510_s42,top1_accuracy,0.7620320855614974,1122,374,150
+oof,benchmark,MBPP,alltests_b384_s43,auroc,0.7112352216387479,1122,374,150
+oof,benchmark,MBPP,alltests_b384_s43,pair_accuracy,0.76,1122,374,150
+oof,benchmark,MBPP,alltests_b384_s43,top1_accuracy,0.7780748663101604,1122,374,150
+oof,benchmark,MBPP,alltests_b384_s44,auroc,0.7175499457271101,1122,374,150
+oof,benchmark,MBPP,alltests_b384_s44,pair_accuracy,0.7,1122,374,150
+oof,benchmark,MBPP,alltests_b384_s44,top1_accuracy,0.7486631016042781,1122,374,150
+oof,benchmark,MBPP,lever_s42,auroc,0.7415290286619532,1122,374,150
+oof,benchmark,MBPP,lever_s42,pair_accuracy,0.69,1122,374,150
+oof,benchmark,MBPP,lever_s42,top1_accuracy,0.7522281639928698,1122,374,150
+oof,benchmark,MBPP,openia_s42,auroc,0.7506930794731129,1122,374,150
+oof,benchmark,MBPP,openia_s42,pair_accuracy,0.77,1122,374,150
+oof,benchmark,MBPP,openia_s42,top1_accuracy,0.7887700534759359,1122,374,150
+oof,benchmark,MBPP,rankef_s42,auroc,0.6008650658608854,1122,374,150
+oof,benchmark,MBPP,rankef_s42,pair_accuracy,0.4866666666666667,1122,374,150
+oof,benchmark,MBPP,rankef_s42,top1_accuracy,0.6711229946524064,1122,374,150
+oof,benchmark,MBPP,lever_noexec_s42,auroc,0.6571383518643471,1122,374,150
+oof,benchmark,MBPP,lever_noexec_s42,pair_accuracy,0.5583333333333333,1122,374,150
+oof,benchmark,MBPP,lever_noexec_s42,top1_accuracy,0.716131907308378,1122,374,150
+oof,benchmark,MBPP,codejudge_DeepSeek_inputs,auroc,0.7576128729427641,1122,374,150
+oof,benchmark,MBPP,codejudge_DeepSeek_inputs,pair_accuracy,0.7583333333333333,1122,374,150
+oof,benchmark,MBPP,codejudge_DeepSeek_inputs,top1_accuracy,0.7762923351158644,1122,374,150
+oof,benchmark,MBPP,codejudge_DeepSeek_trace,auroc,0.80928213101769,1122,374,150
+oof,benchmark,MBPP,codejudge_DeepSeek_trace,pair_accuracy,0.85,1122,374,150
+oof,benchmark,MBPP,codejudge_DeepSeek_trace,top1_accuracy,0.8065953654188948,1122,374,150
+oof,benchmark,MBPP,codejudge_DeepSeek,auroc,0.7501411828556341,1122,374,150
+oof,benchmark,MBPP,codejudge_DeepSeek,pair_accuracy,0.76,1122,374,150
+oof,benchmark,MBPP,codejudge_DeepSeek,top1_accuracy,0.7727272727272724,1122,374,150
+oof,benchmark,MBPP,codejudge_Llama_inputs,auroc,0.5611890163405404,1122,374,150
+oof,benchmark,MBPP,codejudge_Llama_inputs,pair_accuracy,0.52,1122,374,150
+oof,benchmark,MBPP,codejudge_Llama_inputs,top1_accuracy,0.6889483065953652,1122,374,150
+oof,benchmark,MBPP,codejudge_Llama_trace,auroc,0.6615425235426996,1122,374,150
+oof,benchmark,MBPP,codejudge_Llama_trace,pair_accuracy,0.605,1122,374,150
+oof,benchmark,MBPP,codejudge_Llama_trace,top1_accuracy,0.7156862745098038,1122,374,150
+oof,benchmark,MBPP,codejudge_Llama,auroc,0.5671938715639393,1122,374,150
+oof,benchmark,MBPP,codejudge_Llama,pair_accuracy,0.52,1122,374,150
+oof,benchmark,MBPP,codejudge_Llama,top1_accuracy,0.6867201426024951,1122,374,150
+oof,benchmark,MBPP,codejudge_Qwen_inputs,auroc,0.6793278962654384,1122,374,150
+oof,benchmark,MBPP,codejudge_Qwen_inputs,pair_accuracy,0.6083333333333333,1122,374,150
+oof,benchmark,MBPP,codejudge_Qwen_inputs,top1_accuracy,0.7170231729055258,1122,374,150
+oof,benchmark,MBPP,codejudge_Qwen_trace,auroc,0.7288189045677238,1122,374,150
+oof,benchmark,MBPP,codejudge_Qwen_trace,pair_accuracy,0.69,1122,374,150
+oof,benchmark,MBPP,codejudge_Qwen_trace,top1_accuracy,0.7437611408199644,1122,374,150
+oof,benchmark,MBPP,codejudge_Qwen,auroc,0.6622942764103618,1122,374,150
+oof,benchmark,MBPP,codejudge_Qwen,pair_accuracy,0.5883333333333334,1122,374,150
+oof,benchmark,MBPP,codejudge_Qwen,top1_accuracy,0.7032085561497324,1122,374,150
+oof,benchmark,MBPP,icescore_DeepSeek_inputs,auroc,0.7401190336491917,1122,374,150
+oof,benchmark,MBPP,icescore_DeepSeek_inputs,pair_accuracy,0.7566666666666667,1122,374,150
+oof,benchmark,MBPP,icescore_DeepSeek_inputs,top1_accuracy,0.765151515151515,1122,374,150
+oof,benchmark,MBPP,icescore_DeepSeek_trace,auroc,0.7732951711796286,1122,374,150
+oof,benchmark,MBPP,icescore_DeepSeek_trace,pair_accuracy,0.7666666666666667,1122,374,150
+oof,benchmark,MBPP,icescore_DeepSeek_trace,top1_accuracy,0.780748663101604,1122,374,150
+oof,benchmark,MBPP,icescore_DeepSeek,auroc,0.7258797342095227,1122,374,150
+oof,benchmark,MBPP,icescore_DeepSeek,pair_accuracy,0.7483333333333333,1122,374,150
+oof,benchmark,MBPP,icescore_DeepSeek,top1_accuracy,0.7620320855614974,1122,374,150
+oof,benchmark,MBPP,icescore_Llama_inputs,auroc,0.6175631472408836,1122,374,150
+oof,benchmark,MBPP,icescore_Llama_inputs,pair_accuracy,0.5483333333333333,1122,374,150
+oof,benchmark,MBPP,icescore_Llama_inputs,top1_accuracy,0.6978609625668446,1122,374,150
+oof,benchmark,MBPP,icescore_Llama_trace,auroc,0.6461682606272185,1122,374,150
+oof,benchmark,MBPP,icescore_Llama_trace,pair_accuracy,0.615,1122,374,150
+oof,benchmark,MBPP,icescore_Llama_trace,top1_accuracy,0.7214795008912656,1122,374,150
+oof,benchmark,MBPP,icescore_Llama,auroc,0.6420996274239447,1122,374,150
+oof,benchmark,MBPP,icescore_Llama,pair_accuracy,0.5633333333333334,1122,374,150
+oof,benchmark,MBPP,icescore_Llama,top1_accuracy,0.7014260249554365,1122,374,150
+oof,benchmark,MBPP,icescore_Qwen_inputs,auroc,0.7355626778537272,1122,374,150
+oof,benchmark,MBPP,icescore_Qwen_inputs,pair_accuracy,0.6216666666666667,1122,374,150
+oof,benchmark,MBPP,icescore_Qwen_inputs,top1_accuracy,0.7170231729055258,1122,374,150
+oof,benchmark,MBPP,icescore_Qwen_trace,auroc,0.7824793909701646,1122,374,150
+oof,benchmark,MBPP,icescore_Qwen_trace,pair_accuracy,0.7466666666666667,1122,374,150
+oof,benchmark,MBPP,icescore_Qwen_trace,top1_accuracy,0.7647058823529411,1122,374,150
+oof,benchmark,MBPP,icescore_Qwen,auroc,0.6794654120339132,1122,374,150
+oof,benchmark,MBPP,icescore_Qwen,pair_accuracy,0.5916666666666667,1122,374,150
+oof,benchmark,MBPP,icescore_Qwen,top1_accuracy,0.709893048128342,1122,374,150
+oof,benchmark,MBPP,vanilla_DeepSeek_inputs,auroc,0.7781320591427817,1122,374,150
+oof,benchmark,MBPP,vanilla_DeepSeek_inputs,pair_accuracy,0.7833333333333333,1122,374,150
+oof,benchmark,MBPP,vanilla_DeepSeek_inputs,top1_accuracy,0.7829768270944738,1122,374,150
+oof,benchmark,MBPP,vanilla_DeepSeek_trace,auroc,0.7895825387977822,1122,374,150
+oof,benchmark,MBPP,vanilla_DeepSeek_trace,pair_accuracy,0.8216666666666667,1122,374,150
+oof,benchmark,MBPP,vanilla_DeepSeek_trace,top1_accuracy,0.7972370766488412,1122,374,150
+oof,benchmark,MBPP,vanilla_DeepSeek,auroc,0.7449980931146771,1122,374,150
+oof,benchmark,MBPP,vanilla_DeepSeek,pair_accuracy,0.7766666666666666,1122,374,150
+oof,benchmark,MBPP,vanilla_DeepSeek,top1_accuracy,0.7718360071301246,1122,374,150
+oof,benchmark,MBPP,vanilla_Llama_inputs,auroc,0.5836792618886966,1122,374,150
+oof,benchmark,MBPP,vanilla_Llama_inputs,pair_accuracy,0.5566666666666666,1122,374,150
+oof,benchmark,MBPP,vanilla_Llama_inputs,top1_accuracy,0.6978609625668446,1122,374,150
+oof,benchmark,MBPP,vanilla_Llama_trace,auroc,0.6852392407662745,1122,374,150
+oof,benchmark,MBPP,vanilla_Llama_trace,pair_accuracy,0.645,1122,374,150
+oof,benchmark,MBPP,vanilla_Llama_trace,top1_accuracy,0.7308377896613193,1122,374,150
+oof,benchmark,MBPP,vanilla_Llama,auroc,0.5739064746090885,1122,374,150
+oof,benchmark,MBPP,vanilla_Llama,pair_accuracy,0.5433333333333333,1122,374,150
+oof,benchmark,MBPP,vanilla_Llama,top1_accuracy,0.6942959001782528,1122,374,150
+oof,benchmark,MBPP,vanilla_Qwen_inputs,auroc,0.5744785402059436,1122,374,150
+oof,benchmark,MBPP,vanilla_Qwen_inputs,pair_accuracy,0.565,1122,374,150
+oof,benchmark,MBPP,vanilla_Qwen_inputs,top1_accuracy,0.7000891265597144,1122,374,150
+oof,benchmark,MBPP,vanilla_Qwen_trace,auroc,0.6208268548126852,1122,374,150
+oof,benchmark,MBPP,vanilla_Qwen_trace,pair_accuracy,0.6366666666666667,1122,374,150
+oof,benchmark,MBPP,vanilla_Qwen_trace,top1_accuracy,0.7250445632798571,1122,374,150
+oof,benchmark,MBPP,vanilla_Qwen,auroc,0.5689595740311556,1122,374,150
+oof,benchmark,MBPP,vanilla_Qwen,pair_accuracy,0.565,1122,374,150
+oof,benchmark,MBPP,vanilla_Qwen,top1_accuracy,0.7000891265597144,1122,374,150
+oof,benchmark,MBPP,diting_1p5b,auroc,0.7906716636841025,1122,374,150
+oof,benchmark,MBPP,diting_1p5b,pair_accuracy,0.7566666666666667,1122,374,150
+oof,benchmark,MBPP,diting_1p5b,top1_accuracy,0.7700534759358291,1122,374,150
+oof,benchmark,MBPP,diting_7b,auroc,0.7916984480887141,1122,374,150
+oof,benchmark,MBPP,diting_7b,pair_accuracy,0.775,1122,374,150
+oof,benchmark,MBPP,diting_7b,top1_accuracy,0.7722816399286987,1122,374,150
+oof,equal-benchmark macro,MACRO,Generator prior,auroc,0.6407083502163142,5010,1670,656
+oof,equal-benchmark macro,MACRO,Generator prior,pair_accuracy,0.8120328098861367,5010,1670,656
+oof,equal-benchmark macro,MACRO,Generator prior,top1_accuracy,0.7295251642922884,5010,1670,656
+oof,equal-benchmark macro,MACRO,M2,auroc,0.6257263968954926,5010,1670,656
+oof,equal-benchmark macro,MACRO,M2,pair_accuracy,0.8120328098861367,5010,1670,656
+oof,equal-benchmark macro,MACRO,M2,top1_accuracy,0.7295251642922884,5010,1670,656
+oof,equal-benchmark macro,MACRO,M3,auroc,0.7277565881090818,5010,1670,656
+oof,equal-benchmark macro,MACRO,M3,pair_accuracy,0.8678209486805892,5010,1670,656
+oof,equal-benchmark macro,MACRO,M3,top1_accuracy,0.7480740582334491,5010,1670,656
+oof,equal-benchmark macro,MACRO,orig_s42,auroc,0.6681703168758083,5010,1670,656
+oof,equal-benchmark macro,MACRO,orig_s42,pair_accuracy,0.6671323727807458,5010,1670,656
+oof,equal-benchmark macro,MACRO,orig_s42,top1_accuracy,0.6637729147741771,5010,1670,656
+oof,equal-benchmark macro,MACRO,orig_s43,auroc,0.6727603953882344,5010,1670,656
+oof,equal-benchmark macro,MACRO,orig_s43,pair_accuracy,0.6403912363067293,5010,1670,656
+oof,equal-benchmark macro,MACRO,orig_s43,top1_accuracy,0.6559451709197465,5010,1670,656
+oof,equal-benchmark macro,MACRO,orig_s44,auroc,0.6772847013277344,5010,1670,656
+oof,equal-benchmark macro,MACRO,orig_s44,pair_accuracy,0.6421153742377638,5010,1670,656
+oof,equal-benchmark macro,MACRO,orig_s44,top1_accuracy,0.6635988940717433,5010,1670,656
+oof,equal-benchmark macro,MACRO,notrace_s42,auroc,0.5741276795992188,5010,1670,656
+oof,equal-benchmark macro,MACRO,notrace_s42,pair_accuracy,0.4920430629755545,5010,1670,656
+oof,equal-benchmark macro,MACRO,notrace_s42,top1_accuracy,0.6029223827980235,5010,1670,656
+oof,equal-benchmark macro,MACRO,notrace_s43,auroc,0.5807457066081183,5010,1670,656
+oof,equal-benchmark macro,MACRO,notrace_s43,pair_accuracy,0.5352668501430037,5010,1670,656
+oof,equal-benchmark macro,MACRO,notrace_s43,top1_accuracy,0.6181825888760201,5010,1670,656
+oof,equal-benchmark macro,MACRO,notrace_s44,auroc,0.5802444832015806,5010,1670,656
+oof,equal-benchmark macro,MACRO,notrace_s44,pair_accuracy,0.5354713722950731,5010,1670,656
+oof,equal-benchmark macro,MACRO,notrace_s44,top1_accuracy,0.6201548875147488,5010,1670,656
+oof,equal-benchmark macro,MACRO,alltests_b510_s42,auroc,0.6715601781790367,5010,1670,656
+oof,equal-benchmark macro,MACRO,alltests_b510_s42,pair_accuracy,0.6591063623118019,5010,1670,656
+oof,equal-benchmark macro,MACRO,alltests_b510_s42,top1_accuracy,0.6581949578778493,5010,1670,656
+oof,equal-benchmark macro,MACRO,alltests_b384_s43,auroc,0.6859065708839628,5010,1670,656
+oof,equal-benchmark macro,MACRO,alltests_b384_s43,pair_accuracy,0.6875894447142626,5010,1670,656
+oof,equal-benchmark macro,MACRO,alltests_b384_s43,top1_accuracy,0.6760321374873394,5010,1670,656
+oof,equal-benchmark macro,MACRO,alltests_b384_s44,auroc,0.687336003144141,5010,1670,656
+oof,equal-benchmark macro,MACRO,alltests_b384_s44,pair_accuracy,0.6800442501753817,5010,1670,656
+oof,equal-benchmark macro,MACRO,alltests_b384_s44,top1_accuracy,0.671205376997743,5010,1670,656
+oof,equal-benchmark macro,MACRO,lever_s42,auroc,0.7192862561447045,5010,1670,656
+oof,equal-benchmark macro,MACRO,lever_s42,pair_accuracy,0.689430144082888,5010,1670,656
+oof,equal-benchmark macro,MACRO,lever_s42,top1_accuracy,0.6794979761979928,5010,1670,656
+oof,equal-benchmark macro,MACRO,openia_s42,auroc,0.7395881475055911,5010,1670,656
+oof,equal-benchmark macro,MACRO,openia_s42,pair_accuracy,0.7717441044735848,5010,1670,656
+oof,equal-benchmark macro,MACRO,openia_s42,top1_accuracy,0.7112341328530348,5010,1670,656
+oof,equal-benchmark macro,MACRO,rankef_s42,auroc,0.5825796385232254,5010,1670,656
+oof,equal-benchmark macro,MACRO,rankef_s42,pair_accuracy,0.46984998111272996,5010,1670,656
+oof,equal-benchmark macro,MACRO,rankef_s42,top1_accuracy,0.5949334972838022,5010,1670,656
+oof,equal-benchmark macro,MACRO,lever_noexec_s42,auroc,0.6306093131667859,5010,1670,656
+oof,equal-benchmark macro,MACRO,lever_noexec_s42,pair_accuracy,0.5423897792887594,5010,1670,656
+oof,equal-benchmark macro,MACRO,lever_noexec_s42,top1_accuracy,0.6322415233751552,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_DeepSeek_inputs,auroc,0.7483476277827501,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_DeepSeek_inputs,pair_accuracy,0.7697709243969565,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_DeepSeek_inputs,top1_accuracy,0.7096376884622572,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_DeepSeek_trace,auroc,0.7952093747781857,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_DeepSeek_trace,pair_accuracy,0.8326075225298148,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_DeepSeek_trace,top1_accuracy,0.7301239437584753,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_DeepSeek,auroc,0.7402632706121933,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_DeepSeek,pair_accuracy,0.7698219200259026,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_DeepSeek,top1_accuracy,0.7060481354090764,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_Llama_inputs,auroc,0.5668249835762617,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_Llama_inputs,pair_accuracy,0.5350488370838056,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_Llama_inputs,top1_accuracy,0.6243342392702852,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_Llama_trace,auroc,0.6439568502302465,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_Llama_trace,pair_accuracy,0.5954257730289784,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_Llama_trace,top1_accuracy,0.644918924506227,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_Llama,auroc,0.5552567641026075,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_Llama,pair_accuracy,0.5204139010307053,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_Llama,top1_accuracy,0.6163795421093229,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_Qwen_inputs,auroc,0.6207486338650137,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_Qwen_inputs,pair_accuracy,0.6024324105552857,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_Qwen_inputs,top1_accuracy,0.6445853048126294,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_Qwen_trace,auroc,0.7026187207745336,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_Qwen_trace,pair_accuracy,0.6884749878581836,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_Qwen_trace,top1_accuracy,0.6735346850029412,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_Qwen,auroc,0.6181106364809087,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_Qwen,pair_accuracy,0.5968666019103125,5010,1670,656
+oof,equal-benchmark macro,MACRO,codejudge_Qwen,top1_accuracy,0.6415365435281682,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_DeepSeek_inputs,auroc,0.7370144634404614,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_DeepSeek_inputs,pair_accuracy,0.7678473908585614,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_DeepSeek_inputs,top1_accuracy,0.7083037345792667,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_DeepSeek_trace,auroc,0.7677010173281857,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_DeepSeek_trace,pair_accuracy,0.7883006853380822,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_DeepSeek_trace,top1_accuracy,0.7187384987972818,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_DeepSeek,auroc,0.7191831163082707,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_DeepSeek,pair_accuracy,0.7572394905833469,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_DeepSeek,top1_accuracy,0.7019779354602752,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_Llama_inputs,auroc,0.5857371851905311,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_Llama_inputs,pair_accuracy,0.53965274405051,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_Llama_inputs,top1_accuracy,0.6234651215297701,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_Llama_trace,auroc,0.6395645597989745,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_Llama_trace,pair_accuracy,0.5827561923263721,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_Llama_trace,top1_accuracy,0.6390383229100144,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_Llama,auroc,0.5744431684554239,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_Llama,pair_accuracy,0.5287496627273218,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_Llama,top1_accuracy,0.6203143200769322,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_Qwen_inputs,auroc,0.6684396120104079,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_Qwen_inputs,pair_accuracy,0.6146853920457612,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_Qwen_inputs,top1_accuracy,0.6493721415502547,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_Qwen_trace,auroc,0.7345375456684354,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_Qwen_trace,pair_accuracy,0.7111952943715935,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_Qwen_trace,top1_accuracy,0.6834561182340154,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_Qwen,auroc,0.6114328631158134,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_Qwen,pair_accuracy,0.587033889158707,5010,1670,656
+oof,equal-benchmark macro,MACRO,icescore_Qwen,top1_accuracy,0.6366472953575172,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_DeepSeek_inputs,auroc,0.7723802163313667,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_DeepSeek_inputs,pair_accuracy,0.7947493389455507,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_DeepSeek_inputs,top1_accuracy,0.7200390260596544,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_DeepSeek_trace,auroc,0.7884187558599273,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_DeepSeek_trace,pair_accuracy,0.8249600669148993,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_DeepSeek_trace,top1_accuracy,0.7294440173620762,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_DeepSeek,auroc,0.7581106825663376,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_DeepSeek,pair_accuracy,0.7905871242782364,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_DeepSeek,top1_accuracy,0.7135567388912111,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_Llama_inputs,auroc,0.5413920111868062,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_Llama_inputs,pair_accuracy,0.5238697318007662,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_Llama_inputs,top1_accuracy,0.6169318494832687,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_Llama_trace,auroc,0.6498339716245988,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_Llama_trace,pair_accuracy,0.6132111057147482,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_Llama_trace,top1_accuracy,0.647356360139819,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_Llama,auroc,0.5341393192678984,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_Llama,pair_accuracy,0.5174367276455669,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_Llama,top1_accuracy,0.6152227966838538,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_Qwen_inputs,auroc,0.5641772961510544,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_Qwen_inputs,pair_accuracy,0.5624793589120932,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_Qwen_inputs,top1_accuracy,0.629466300922339,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_Qwen_trace,auroc,0.6339551031729842,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_Qwen_trace,pair_accuracy,0.6356316442717609,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_Qwen_trace,top1_accuracy,0.6551114769476146,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_Qwen,auroc,0.5561198275127489,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_Qwen,pair_accuracy,0.5628625006745454,5010,1670,656
+oof,equal-benchmark macro,MACRO,vanilla_Qwen,top1_accuracy,0.629372934264291,5010,1670,656
+oof,equal-benchmark macro,MACRO,diting_1p5b,auroc,0.7542329175267649,5010,1670,656
+oof,equal-benchmark macro,MACRO,diting_1p5b,pair_accuracy,0.7227742701419243,5010,1670,656
+oof,equal-benchmark macro,MACRO,diting_1p5b,top1_accuracy,0.690504289540543,5010,1670,656
+oof,equal-benchmark macro,MACRO,diting_7b,auroc,0.7958281895998599,5010,1670,656
+oof,equal-benchmark macro,MACRO,diting_7b,pair_accuracy,0.7808091846095732,5010,1670,656
+oof,equal-benchmark macro,MACRO,diting_7b,top1_accuracy,0.7056194911687405,5010,1670,656
+oof,pooled/task-weighted,POOLED,Generator prior,auroc,0.5826501795739709,5010,1670,656
+oof,pooled/task-weighted,POOLED,Generator prior,pair_accuracy,0.7530487804878049,5010,1670,656
+oof,pooled/task-weighted,POOLED,Generator prior,top1_accuracy,0.5856287425149701,5010,1670,656
+oof,pooled/task-weighted,POOLED,M2,auroc,0.6806584453332449,5010,1670,656
+oof,pooled/task-weighted,POOLED,M2,pair_accuracy,0.7530487804878049,5010,1670,656
+oof,pooled/task-weighted,POOLED,M2,top1_accuracy,0.5856287425149701,5010,1670,656
+oof,pooled/task-weighted,POOLED,M3,auroc,0.7836195824905176,5010,1670,656
+oof,pooled/task-weighted,POOLED,M3,pair_accuracy,0.8208841463414634,5010,1670,656
+oof,pooled/task-weighted,POOLED,M3,top1_accuracy,0.6077844311377245,5010,1670,656
+oof,pooled/task-weighted,POOLED,orig_s42,auroc,0.7439720601776864,5010,1670,656
+oof,pooled/task-weighted,POOLED,orig_s42,pair_accuracy,0.6745426829268293,5010,1670,656
+oof,pooled/task-weighted,POOLED,orig_s42,top1_accuracy,0.5473053892215569,5010,1670,656
+oof,pooled/task-weighted,POOLED,orig_s43,auroc,0.7490177954234145,5010,1670,656
+oof,pooled/task-weighted,POOLED,orig_s43,pair_accuracy,0.6585365853658537,5010,1670,656
+oof,pooled/task-weighted,POOLED,orig_s43,top1_accuracy,0.5443113772455089,5010,1670,656
+oof,pooled/task-weighted,POOLED,orig_s44,auroc,0.767252110121697,5010,1670,656
+oof,pooled/task-weighted,POOLED,orig_s44,pair_accuracy,0.6547256097560976,5010,1670,656
+oof,pooled/task-weighted,POOLED,orig_s44,top1_accuracy,0.5443113772455089,5010,1670,656
+oof,pooled/task-weighted,POOLED,notrace_s42,auroc,0.6905028900185951,5010,1670,656
+oof,pooled/task-weighted,POOLED,notrace_s42,pair_accuracy,0.508765243902439,5010,1670,656
+oof,pooled/task-weighted,POOLED,notrace_s42,top1_accuracy,0.48882235528942103,5010,1670,656
+oof,pooled/task-weighted,POOLED,notrace_s43,auroc,0.6775847715405865,5010,1670,656
+oof,pooled/task-weighted,POOLED,notrace_s43,pair_accuracy,0.5316310975609756,5010,1670,656
+oof,pooled/task-weighted,POOLED,notrace_s43,top1_accuracy,0.496007984031936,5010,1670,656
+oof,pooled/task-weighted,POOLED,notrace_s44,auroc,0.6990925169434674,5010,1670,656
+oof,pooled/task-weighted,POOLED,notrace_s44,pair_accuracy,0.5255335365853658,5010,1670,656
+oof,pooled/task-weighted,POOLED,notrace_s44,top1_accuracy,0.49780439121756476,5010,1670,656
+oof,pooled/task-weighted,POOLED,alltests_b510_s42,auroc,0.7617716285879721,5010,1670,656
+oof,pooled/task-weighted,POOLED,alltests_b510_s42,pair_accuracy,0.6760670731707317,5010,1670,656
+oof,pooled/task-weighted,POOLED,alltests_b510_s42,top1_accuracy,0.5437125748502994,5010,1670,656
+oof,pooled/task-weighted,POOLED,alltests_b384_s43,auroc,0.756587912809695,5010,1670,656
+oof,pooled/task-weighted,POOLED,alltests_b384_s43,pair_accuracy,0.6859756097560976,5010,1670,656
+oof,pooled/task-weighted,POOLED,alltests_b384_s43,top1_accuracy,0.551497005988024,5010,1670,656
+oof,pooled/task-weighted,POOLED,alltests_b384_s44,auroc,0.7719232015182163,5010,1670,656
+oof,pooled/task-weighted,POOLED,alltests_b384_s44,pair_accuracy,0.6814024390243902,5010,1670,656
+oof,pooled/task-weighted,POOLED,alltests_b384_s44,top1_accuracy,0.551497005988024,5010,1670,656
+oof,pooled/task-weighted,POOLED,lever_s42,auroc,0.7912655054726698,5010,1670,656
+oof,pooled/task-weighted,POOLED,lever_s42,pair_accuracy,0.6829268292682927,5010,1670,656
+oof,pooled/task-weighted,POOLED,lever_s42,top1_accuracy,0.5531936127744511,5010,1670,656
+oof,pooled/task-weighted,POOLED,openia_s42,auroc,0.7569810497169924,5010,1670,656
+oof,pooled/task-weighted,POOLED,openia_s42,pair_accuracy,0.6966463414634146,5010,1670,656
+oof,pooled/task-weighted,POOLED,openia_s42,top1_accuracy,0.5616766467065868,5010,1670,656
+oof,pooled/task-weighted,POOLED,rankef_s42,auroc,0.697935186295241,5010,1670,656
+oof,pooled/task-weighted,POOLED,rankef_s42,pair_accuracy,0.5102896341463414,5010,1670,656
+oof,pooled/task-weighted,POOLED,rankef_s42,top1_accuracy,0.49520958083832334,5010,1670,656
+oof,pooled/task-weighted,POOLED,lever_noexec_s42,auroc,0.718075641071424,5010,1670,656
+oof,pooled/task-weighted,POOLED,lever_noexec_s42,pair_accuracy,0.5316310975609756,5010,1670,656
+oof,pooled/task-weighted,POOLED,lever_noexec_s42,top1_accuracy,0.5052894211576846,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_DeepSeek_inputs,auroc,0.6659425943592346,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_DeepSeek_inputs,pair_accuracy,0.6977896341463414,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_DeepSeek_inputs,top1_accuracy,0.5593812375249501,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_DeepSeek_trace,auroc,0.7408192329079505,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_DeepSeek_trace,pair_accuracy,0.7751524390243902,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_DeepSeek_trace,top1_accuracy,0.5849301397205589,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_DeepSeek,auroc,0.6645293899331444,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_DeepSeek,pair_accuracy,0.7069359756097561,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_DeepSeek,top1_accuracy,0.5601796407185626,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_Llama_inputs,auroc,0.5474131719038157,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_Llama_inputs,pair_accuracy,0.5278201219512195,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_Llama_inputs,top1_accuracy,0.4986027944111769,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_Llama_trace,auroc,0.6475958067947322,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_Llama_trace,pair_accuracy,0.5914634146341463,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_Llama_trace,top1_accuracy,0.5212574850299398,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_Llama,auroc,0.5446910256377554,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_Llama,pair_accuracy,0.5201981707317073,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_Llama,top1_accuracy,0.49580838323353243,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_Qwen_inputs,auroc,0.549231709090167,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_Qwen_inputs,pair_accuracy,0.5766006097560976,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_Qwen_inputs,top1_accuracy,0.5146706586826343,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_Qwen_trace,auroc,0.6832886842890631,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_Qwen_trace,pair_accuracy,0.6653963414634146,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_Qwen_trace,top1_accuracy,0.5449101796407186,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_Qwen,auroc,0.5754181981894658,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_Qwen,pair_accuracy,0.578125,5010,1670,656
+oof,pooled/task-weighted,POOLED,codejudge_Qwen,top1_accuracy,0.512974051896207,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_DeepSeek_inputs,auroc,0.6701943237790118,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_DeepSeek_inputs,pair_accuracy,0.7122713414634146,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_DeepSeek_inputs,top1_accuracy,0.5646706586826344,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_DeepSeek_trace,auroc,0.7270281942612852,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_DeepSeek_trace,pair_accuracy,0.7583841463414634,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_DeepSeek_trace,top1_accuracy,0.5829341317365269,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_DeepSeek,auroc,0.6518310359428526,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_DeepSeek,pair_accuracy,0.6928353658536586,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_DeepSeek,top1_accuracy,0.5549900199600796,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_Llama_inputs,auroc,0.5491032142210341,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_Llama_inputs,pair_accuracy,0.5442073170731707,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_Llama_inputs,top1_accuracy,0.5033932135728538,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_Llama_trace,auroc,0.6129437217980864,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_Llama_trace,pair_accuracy,0.6009908536585366,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_Llama_trace,top1_accuracy,0.52375249500998,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_Llama,auroc,0.5341679973165935,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_Llama,pair_accuracy,0.5316310975609756,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_Llama,top1_accuracy,0.4989021956087817,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_Qwen_inputs,auroc,0.6398485705503789,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_Qwen_inputs,pair_accuracy,0.5834603658536586,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_Qwen_inputs,top1_accuracy,0.5155688622754485,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_Qwen_trace,auroc,0.7205374497180127,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_Qwen_trace,pair_accuracy,0.6859756097560976,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_Qwen_trace,top1_accuracy,0.5549900199600797,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_Qwen,auroc,0.6035946041082647,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_Qwen,pair_accuracy,0.5590701219512195,5010,1670,656
+oof,pooled/task-weighted,POOLED,icescore_Qwen,top1_accuracy,0.5058882235528936,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_DeepSeek_inputs,auroc,0.6937279358686254,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_DeepSeek_inputs,pair_accuracy,0.7229420731707317,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_DeepSeek_inputs,top1_accuracy,0.5686626746506984,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_DeepSeek_trace,auroc,0.7466406403444555,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_DeepSeek_trace,pair_accuracy,0.7663871951219512,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_DeepSeek_trace,top1_accuracy,0.5860279441117766,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_DeepSeek,auroc,0.685524989223011,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_DeepSeek,pair_accuracy,0.7195121951219512,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_DeepSeek,top1_accuracy,0.5640718562874251,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_Llama_inputs,auroc,0.5191718808587921,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_Llama_inputs,pair_accuracy,0.5228658536585366,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_Llama_inputs,top1_accuracy,0.49540918163672587,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_Llama_trace,auroc,0.6532610594864287,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_Llama_trace,pair_accuracy,0.6211890243902439,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_Llama_trace,top1_accuracy,0.529940119760479,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_Llama,auroc,0.5175271146493079,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_Llama,pair_accuracy,0.5217225609756098,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_Llama,top1_accuracy,0.4959081836327338,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_Qwen_inputs,auroc,0.5402829820502552,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_Qwen_inputs,pair_accuracy,0.5491615853658537,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_Qwen_inputs,top1_accuracy,0.5033932135728535,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_Qwen_trace,auroc,0.6456006290190517,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_Qwen_trace,pair_accuracy,0.6303353658536586,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_Qwen_trace,top1_accuracy,0.5324351297405184,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_Qwen,auroc,0.5348638783386347,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_Qwen,pair_accuracy,0.5499237804878049,5010,1670,656
+oof,pooled/task-weighted,POOLED,vanilla_Qwen,top1_accuracy,0.5037924151696598,5010,1670,656
+oof,pooled/task-weighted,POOLED,diting_1p5b,auroc,0.736385362808292,5010,1670,656
+oof,pooled/task-weighted,POOLED,diting_1p5b,pair_accuracy,0.6577743902439024,5010,1670,656
+oof,pooled/task-weighted,POOLED,diting_1p5b,top1_accuracy,0.5445109780439122,5010,1670,656
+oof,pooled/task-weighted,POOLED,diting_7b,auroc,0.7483417625542357,5010,1670,656
+oof,pooled/task-weighted,POOLED,diting_7b,pair_accuracy,0.7183689024390244,5010,1670,656
+oof,pooled/task-weighted,POOLED,diting_7b,top1_accuracy,0.5612774451097803,5010,1670,656
+fixed,benchmark,BigCodeBench,Generator prior,auroc,0.5924608294930875,342,114,49
+fixed,benchmark,BigCodeBench,Generator prior,pair_accuracy,0.7244897959183674,342,114,49
+fixed,benchmark,BigCodeBench,Generator prior,top1_accuracy,0.4649122807017544,342,114,49
+fixed,benchmark,BigCodeBench,M2,auroc,0.5924608294930875,342,114,49
+fixed,benchmark,BigCodeBench,M2,pair_accuracy,0.7244897959183674,342,114,49
+fixed,benchmark,BigCodeBench,M2,top1_accuracy,0.4649122807017544,342,114,49
+fixed,benchmark,BigCodeBench,M3,auroc,0.7100276497695852,342,114,49
+fixed,benchmark,BigCodeBench,M3,pair_accuracy,0.7653061224489796,342,114,49
+fixed,benchmark,BigCodeBench,M3,top1_accuracy,0.47368421052631576,342,114,49
+fixed,benchmark,BigCodeBench,orig_s42,auroc,0.7567926267281107,342,114,49
+fixed,benchmark,BigCodeBench,orig_s42,pair_accuracy,0.6530612244897959,342,114,49
+fixed,benchmark,BigCodeBench,orig_s42,top1_accuracy,0.42105263157894735,342,114,49
+fixed,benchmark,BigCodeBench,orig_s43,auroc,0.7725345622119816,342,114,49
+fixed,benchmark,BigCodeBench,orig_s43,pair_accuracy,0.5408163265306123,342,114,49
+fixed,benchmark,BigCodeBench,orig_s43,top1_accuracy,0.37719298245614036,342,114,49
+fixed,benchmark,BigCodeBench,orig_s44,auroc,0.743852534562212,342,114,49
+fixed,benchmark,BigCodeBench,orig_s44,pair_accuracy,0.7040816326530612,342,114,49
+fixed,benchmark,BigCodeBench,orig_s44,top1_accuracy,0.4473684210526316,342,114,49
+fixed,benchmark,BigCodeBench,notrace_s42,auroc,0.704479262672811,342,114,49
+fixed,benchmark,BigCodeBench,notrace_s42,pair_accuracy,0.5,342,114,49
+fixed,benchmark,BigCodeBench,notrace_s42,top1_accuracy,0.3625730994152047,342,114,49
+fixed,benchmark,BigCodeBench,notrace_s43,auroc,0.6817327188940092,342,114,49
+fixed,benchmark,BigCodeBench,notrace_s43,pair_accuracy,0.45918367346938777,342,114,49
+fixed,benchmark,BigCodeBench,notrace_s43,top1_accuracy,0.3625730994152047,342,114,49
+fixed,benchmark,BigCodeBench,notrace_s44,auroc,0.6998709677419355,342,114,49
+fixed,benchmark,BigCodeBench,notrace_s44,pair_accuracy,0.5102040816326531,342,114,49
+fixed,benchmark,BigCodeBench,notrace_s44,top1_accuracy,0.3888888888888889,342,114,49
+fixed,benchmark,BigCodeBench,alltests_b510_s42,auroc,0.7864331797235024,342,114,49
+fixed,benchmark,BigCodeBench,alltests_b510_s42,pair_accuracy,0.7244897959183674,342,114,49
+fixed,benchmark,BigCodeBench,alltests_b510_s42,top1_accuracy,0.4473684210526316,342,114,49
+fixed,benchmark,BigCodeBench,alltests_b510_s43,auroc,0.7959078341013824,342,114,49
+fixed,benchmark,BigCodeBench,alltests_b510_s43,pair_accuracy,0.7040816326530612,342,114,49
+fixed,benchmark,BigCodeBench,alltests_b510_s43,top1_accuracy,0.45614035087719296,342,114,49
+fixed,benchmark,BigCodeBench,alltests_b510_s44,auroc,0.7938801843317972,342,114,49
+fixed,benchmark,BigCodeBench,alltests_b510_s44,pair_accuracy,0.7244897959183674,342,114,49
+fixed,benchmark,BigCodeBench,alltests_b510_s44,top1_accuracy,0.45614035087719296,342,114,49
+fixed,benchmark,BigCodeBench,lever_s42,auroc,0.7345253456221198,342,114,49
+fixed,benchmark,BigCodeBench,lever_s42,pair_accuracy,0.6785714285714286,342,114,49
+fixed,benchmark,BigCodeBench,lever_s42,top1_accuracy,0.4502923976608187,342,114,49
+fixed,benchmark,BigCodeBench,lever_s43,auroc,0.7455852534562212,342,114,49
+fixed,benchmark,BigCodeBench,lever_s43,pair_accuracy,0.6326530612244898,342,114,49
+fixed,benchmark,BigCodeBench,lever_s43,top1_accuracy,0.41228070175438597,342,114,49
+fixed,benchmark,BigCodeBench,lever_s44,auroc,0.7428940092165899,342,114,49
+fixed,benchmark,BigCodeBench,lever_s44,pair_accuracy,0.7346938775510204,342,114,49
+fixed,benchmark,BigCodeBench,lever_s44,top1_accuracy,0.4824561403508772,342,114,49
+fixed,benchmark,BigCodeBench,openia_s42,auroc,0.6943410138248848,342,114,49
+fixed,benchmark,BigCodeBench,openia_s42,pair_accuracy,0.7244897959183674,342,114,49
+fixed,benchmark,BigCodeBench,openia_s42,top1_accuracy,0.45614035087719296,342,114,49
+fixed,benchmark,BigCodeBench,openia_s43,auroc,0.7017511520737327,342,114,49
+fixed,benchmark,BigCodeBench,openia_s43,pair_accuracy,0.7040816326530612,342,114,49
+fixed,benchmark,BigCodeBench,openia_s43,top1_accuracy,0.49122807017543857,342,114,49
+fixed,benchmark,BigCodeBench,openia_s44,auroc,0.7002396313364055,342,114,49
+fixed,benchmark,BigCodeBench,openia_s44,pair_accuracy,0.7040816326530612,342,114,49
+fixed,benchmark,BigCodeBench,openia_s44,top1_accuracy,0.43859649122807015,342,114,49
+fixed,benchmark,BigCodeBench,rankef_s42,auroc,0.6650322580645162,342,114,49
+fixed,benchmark,BigCodeBench,rankef_s42,pair_accuracy,0.37755102040816324,342,114,49
+fixed,benchmark,BigCodeBench,rankef_s42,top1_accuracy,0.3333333333333333,342,114,49
+fixed,benchmark,BigCodeBench,rankef_s43,auroc,0.6903963133640553,342,114,49
+fixed,benchmark,BigCodeBench,rankef_s43,pair_accuracy,0.6122448979591837,342,114,49
+fixed,benchmark,BigCodeBench,rankef_s43,top1_accuracy,0.43859649122807015,342,114,49
+fixed,benchmark,BigCodeBench,rankef_s44,auroc,0.6799631336405529,342,114,49
+fixed,benchmark,BigCodeBench,rankef_s44,pair_accuracy,0.47959183673469385,342,114,49
+fixed,benchmark,BigCodeBench,rankef_s44,top1_accuracy,0.3684210526315789,342,114,49
+fixed,benchmark,BigCodeBench,codescore_nl_s42,auroc,0.6980092165898617,342,114,49
+fixed,benchmark,BigCodeBench,codescore_nl_s42,pair_accuracy,0.5918367346938775,342,114,49
+fixed,benchmark,BigCodeBench,codescore_nl_s42,top1_accuracy,0.4166666666666667,342,114,49
+fixed,benchmark,BigCodeBench,codescore_nl_s43,auroc,0.6703225806451613,342,114,49
+fixed,benchmark,BigCodeBench,codescore_nl_s43,pair_accuracy,0.4744897959183674,342,114,49
+fixed,benchmark,BigCodeBench,codescore_nl_s43,top1_accuracy,0.3508771929824561,342,114,49
+fixed,benchmark,BigCodeBench,codescore_nl_s44,auroc,0.6701013824884793,342,114,49
+fixed,benchmark,BigCodeBench,codescore_nl_s44,pair_accuracy,0.5255102040816326,342,114,49
+fixed,benchmark,BigCodeBench,codescore_nl_s44,top1_accuracy,0.39035087719298245,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_DeepSeek_inputs,auroc,0.6397419354838709,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_DeepSeek_inputs,pair_accuracy,0.6275510204081632,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_DeepSeek_inputs,top1_accuracy,0.4137426900584795,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_DeepSeek_trace,auroc,0.6995023041474654,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_DeepSeek_trace,pair_accuracy,0.7346938775510204,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_DeepSeek_trace,top1_accuracy,0.4502923976608187,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_DeepSeek,auroc,0.6283686635944701,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_DeepSeek,pair_accuracy,0.6275510204081632,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_DeepSeek,top1_accuracy,0.4137426900584795,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_Llama_inputs,auroc,0.5418617511520737,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_Llama_inputs,pair_accuracy,0.49489795918367346,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_Llama_inputs,top1_accuracy,0.36403508771929827,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_Llama_trace,auroc,0.6136774193548387,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_Llama_trace,pair_accuracy,0.576530612244898,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_Llama_trace,top1_accuracy,0.391812865497076,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_Llama,auroc,0.5303410138248847,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_Llama,pair_accuracy,0.5102040816326531,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_Llama,top1_accuracy,0.3713450292397661,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_Qwen_inputs,auroc,0.5578617511520737,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_Qwen_inputs,pair_accuracy,0.5459183673469388,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_Qwen_inputs,top1_accuracy,0.38596491228070173,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_Qwen_trace,auroc,0.6299354838709678,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_Qwen_trace,pair_accuracy,0.6173469387755102,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_Qwen_trace,top1_accuracy,0.4064327485380117,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_Qwen,auroc,0.5725529953917051,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_Qwen,pair_accuracy,0.5510204081632653,342,114,49
+fixed,benchmark,BigCodeBench,codejudge_Qwen,top1_accuracy,0.3801169590643274,342,114,49
+fixed,benchmark,BigCodeBench,icescore_DeepSeek_inputs,auroc,0.656036866359447,342,114,49
+fixed,benchmark,BigCodeBench,icescore_DeepSeek_inputs,pair_accuracy,0.6530612244897959,342,114,49
+fixed,benchmark,BigCodeBench,icescore_DeepSeek_inputs,top1_accuracy,0.4137426900584796,342,114,49
+fixed,benchmark,BigCodeBench,icescore_DeepSeek_trace,auroc,0.6869308755760368,342,114,49
+fixed,benchmark,BigCodeBench,icescore_DeepSeek_trace,pair_accuracy,0.7193877551020408,342,114,49
+fixed,benchmark,BigCodeBench,icescore_DeepSeek_trace,top1_accuracy,0.4473684210526315,342,114,49
+fixed,benchmark,BigCodeBench,icescore_DeepSeek,auroc,0.6392442396313364,342,114,49
+fixed,benchmark,BigCodeBench,icescore_DeepSeek,pair_accuracy,0.6173469387755102,342,114,49
+fixed,benchmark,BigCodeBench,icescore_DeepSeek,top1_accuracy,0.40497076023391804,342,114,49
+fixed,benchmark,BigCodeBench,icescore_Llama_inputs,auroc,0.6056221198156682,342,114,49
+fixed,benchmark,BigCodeBench,icescore_Llama_inputs,pair_accuracy,0.5867346938775511,342,114,49
+fixed,benchmark,BigCodeBench,icescore_Llama_inputs,top1_accuracy,0.3961988304093567,342,114,49
+fixed,benchmark,BigCodeBench,icescore_Llama_trace,auroc,0.6173087557603687,342,114,49
+fixed,benchmark,BigCodeBench,icescore_Llama_trace,pair_accuracy,0.5816326530612245,342,114,49
+fixed,benchmark,BigCodeBench,icescore_Llama_trace,top1_accuracy,0.4049707602339181,342,114,49
+fixed,benchmark,BigCodeBench,icescore_Llama,auroc,0.5588571428571428,342,114,49
+fixed,benchmark,BigCodeBench,icescore_Llama,pair_accuracy,0.5612244897959183,342,114,49
+fixed,benchmark,BigCodeBench,icescore_Llama,top1_accuracy,0.3859649122807017,342,114,49
+fixed,benchmark,BigCodeBench,icescore_Qwen_inputs,auroc,0.5904331797235023,342,114,49
+fixed,benchmark,BigCodeBench,icescore_Qwen_inputs,pair_accuracy,0.5612244897959183,342,114,49
+fixed,benchmark,BigCodeBench,icescore_Qwen_inputs,top1_accuracy,0.3874269005847953,342,114,49
+fixed,benchmark,BigCodeBench,icescore_Qwen_trace,auroc,0.6753917050691244,342,114,49
+fixed,benchmark,BigCodeBench,icescore_Qwen_trace,pair_accuracy,0.6428571428571429,342,114,49
+fixed,benchmark,BigCodeBench,icescore_Qwen_trace,top1_accuracy,0.4239766081871344,342,114,49
+fixed,benchmark,BigCodeBench,icescore_Qwen,auroc,0.5192442396313364,342,114,49
+fixed,benchmark,BigCodeBench,icescore_Qwen,pair_accuracy,0.5,342,114,49
+fixed,benchmark,BigCodeBench,icescore_Qwen,top1_accuracy,0.36257309941520466,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_DeepSeek_inputs,auroc,0.6608479262672811,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_DeepSeek_inputs,pair_accuracy,0.673469387755102,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_DeepSeek_inputs,top1_accuracy,0.4312865497076024,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_DeepSeek_trace,auroc,0.6857142857142857,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_DeepSeek_trace,pair_accuracy,0.7040816326530612,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_DeepSeek_trace,top1_accuracy,0.4429824561403508,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_DeepSeek,auroc,0.644110599078341,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_DeepSeek,pair_accuracy,0.6479591836734694,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_DeepSeek,top1_accuracy,0.4210526315789473,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_Llama_inputs,auroc,0.5156497695852534,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_Llama_inputs,pair_accuracy,0.5255102040816326,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_Llama_inputs,top1_accuracy,0.3713450292397661,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_Llama_trace,auroc,0.6391152073732719,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_Llama_trace,pair_accuracy,0.6020408163265306,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_Llama_trace,top1_accuracy,0.40789473684210525,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_Llama,auroc,0.5259539170506913,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_Llama,pair_accuracy,0.5255102040816326,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_Llama,top1_accuracy,0.37280701754385964,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_Qwen_inputs,auroc,0.5554285714285714,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_Qwen_inputs,pair_accuracy,0.5459183673469388,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_Qwen_inputs,top1_accuracy,0.3830409356725146,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_Qwen_trace,auroc,0.6442027649769585,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_Qwen_trace,pair_accuracy,0.6020408163265306,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_Qwen_trace,top1_accuracy,0.40058479532163743,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_Qwen,auroc,0.5559078341013824,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_Qwen,pair_accuracy,0.5459183673469388,342,114,49
+fixed,benchmark,BigCodeBench,vanilla_Qwen,top1_accuracy,0.3815789473684211,342,114,49
+fixed,benchmark,BigCodeBench,diting_1p5b,auroc,0.695963133640553,342,114,49
+fixed,benchmark,BigCodeBench,diting_1p5b,pair_accuracy,0.5357142857142857,342,114,49
+fixed,benchmark,BigCodeBench,diting_1p5b,top1_accuracy,0.37426900584795325,342,114,49
+fixed,benchmark,BigCodeBench,diting_7b,auroc,0.7162764976958526,342,114,49
+fixed,benchmark,BigCodeBench,diting_7b,pair_accuracy,0.6836734693877551,342,114,49
+fixed,benchmark,BigCodeBench,diting_7b,top1_accuracy,0.43859649122807015,342,114,49
+fixed,benchmark,HumanEvalPlus,Generator prior,auroc,0.7064777327935222,51,17,8
+fixed,benchmark,HumanEvalPlus,Generator prior,pair_accuracy,0.875,51,17,8
+fixed,benchmark,HumanEvalPlus,Generator prior,top1_accuracy,0.8823529411764706,51,17,8
+fixed,benchmark,HumanEvalPlus,M2,auroc,0.7064777327935222,51,17,8
+fixed,benchmark,HumanEvalPlus,M2,pair_accuracy,0.875,51,17,8
+fixed,benchmark,HumanEvalPlus,M2,top1_accuracy,0.8823529411764706,51,17,8
+fixed,benchmark,HumanEvalPlus,M3,auroc,0.7155870445344129,51,17,8
+fixed,benchmark,HumanEvalPlus,M3,pair_accuracy,0.875,51,17,8
+fixed,benchmark,HumanEvalPlus,M3,top1_accuracy,0.8823529411764706,51,17,8
+fixed,benchmark,HumanEvalPlus,orig_s42,auroc,0.3643724696356275,51,17,8
+fixed,benchmark,HumanEvalPlus,orig_s42,pair_accuracy,0.6875,51,17,8
+fixed,benchmark,HumanEvalPlus,orig_s42,top1_accuracy,0.8235294117647058,51,17,8
+fixed,benchmark,HumanEvalPlus,orig_s43,auroc,0.2651821862348178,51,17,8
+fixed,benchmark,HumanEvalPlus,orig_s43,pair_accuracy,0.375,51,17,8
+fixed,benchmark,HumanEvalPlus,orig_s43,top1_accuracy,0.7058823529411765,51,17,8
+fixed,benchmark,HumanEvalPlus,orig_s44,auroc,0.5344129554655871,51,17,8
+fixed,benchmark,HumanEvalPlus,orig_s44,pair_accuracy,0.375,51,17,8
+fixed,benchmark,HumanEvalPlus,orig_s44,top1_accuracy,0.6470588235294118,51,17,8
+fixed,benchmark,HumanEvalPlus,notrace_s42,auroc,0.5870445344129555,51,17,8
+fixed,benchmark,HumanEvalPlus,notrace_s42,pair_accuracy,0.25,51,17,8
+fixed,benchmark,HumanEvalPlus,notrace_s42,top1_accuracy,0.6470588235294118,51,17,8
+fixed,benchmark,HumanEvalPlus,notrace_s43,auroc,0.6680161943319838,51,17,8
+fixed,benchmark,HumanEvalPlus,notrace_s43,pair_accuracy,0.875,51,17,8
+fixed,benchmark,HumanEvalPlus,notrace_s43,top1_accuracy,0.9411764705882353,51,17,8
+fixed,benchmark,HumanEvalPlus,notrace_s44,auroc,0.5546558704453441,51,17,8
+fixed,benchmark,HumanEvalPlus,notrace_s44,pair_accuracy,0.5625,51,17,8
+fixed,benchmark,HumanEvalPlus,notrace_s44,top1_accuracy,0.8235294117647058,51,17,8
+fixed,benchmark,HumanEvalPlus,alltests_b510_s42,auroc,0.3866396761133603,51,17,8
+fixed,benchmark,HumanEvalPlus,alltests_b510_s42,pair_accuracy,0.5,51,17,8
+fixed,benchmark,HumanEvalPlus,alltests_b510_s42,top1_accuracy,0.8235294117647058,51,17,8
+fixed,benchmark,HumanEvalPlus,alltests_b510_s43,auroc,0.48785425101214575,51,17,8
+fixed,benchmark,HumanEvalPlus,alltests_b510_s43,pair_accuracy,0.75,51,17,8
+fixed,benchmark,HumanEvalPlus,alltests_b510_s43,top1_accuracy,0.8823529411764706,51,17,8
+fixed,benchmark,HumanEvalPlus,alltests_b510_s44,auroc,0.5748987854251012,51,17,8
+fixed,benchmark,HumanEvalPlus,alltests_b510_s44,pair_accuracy,0.375,51,17,8
+fixed,benchmark,HumanEvalPlus,alltests_b510_s44,top1_accuracy,0.7058823529411765,51,17,8
+fixed,benchmark,HumanEvalPlus,lever_s42,auroc,0.562753036437247,51,17,8
+fixed,benchmark,HumanEvalPlus,lever_s42,pair_accuracy,0.71875,51,17,8
+fixed,benchmark,HumanEvalPlus,lever_s42,top1_accuracy,0.8235294117647058,51,17,8
+fixed,benchmark,HumanEvalPlus,lever_s43,auroc,0.6406882591093117,51,17,8
+fixed,benchmark,HumanEvalPlus,lever_s43,pair_accuracy,0.375,51,17,8
+fixed,benchmark,HumanEvalPlus,lever_s43,top1_accuracy,0.7058823529411765,51,17,8
+fixed,benchmark,HumanEvalPlus,lever_s44,auroc,0.659919028340081,51,17,8
+fixed,benchmark,HumanEvalPlus,lever_s44,pair_accuracy,0.53125,51,17,8
+fixed,benchmark,HumanEvalPlus,lever_s44,top1_accuracy,0.7647058823529411,51,17,8
+fixed,benchmark,HumanEvalPlus,openia_s42,auroc,0.7591093117408907,51,17,8
+fixed,benchmark,HumanEvalPlus,openia_s42,pair_accuracy,0.875,51,17,8
+fixed,benchmark,HumanEvalPlus,openia_s42,top1_accuracy,0.8823529411764706,51,17,8
+fixed,benchmark,HumanEvalPlus,openia_s43,auroc,0.7408906882591093,51,17,8
+fixed,benchmark,HumanEvalPlus,openia_s43,pair_accuracy,0.875,51,17,8
+fixed,benchmark,HumanEvalPlus,openia_s43,top1_accuracy,0.8823529411764706,51,17,8
+fixed,benchmark,HumanEvalPlus,openia_s44,auroc,0.7611336032388664,51,17,8
+fixed,benchmark,HumanEvalPlus,openia_s44,pair_accuracy,0.8125,51,17,8
+fixed,benchmark,HumanEvalPlus,openia_s44,top1_accuracy,0.8235294117647058,51,17,8
+fixed,benchmark,HumanEvalPlus,rankef_s42,auroc,0.6376518218623481,51,17,8
+fixed,benchmark,HumanEvalPlus,rankef_s42,pair_accuracy,0.5625,51,17,8
+fixed,benchmark,HumanEvalPlus,rankef_s42,top1_accuracy,0.7647058823529411,51,17,8
+fixed,benchmark,HumanEvalPlus,rankef_s43,auroc,0.6781376518218624,51,17,8
+fixed,benchmark,HumanEvalPlus,rankef_s43,pair_accuracy,0.75,51,17,8
+fixed,benchmark,HumanEvalPlus,rankef_s43,top1_accuracy,0.8235294117647058,51,17,8
+fixed,benchmark,HumanEvalPlus,rankef_s44,auroc,0.6781376518218624,51,17,8
+fixed,benchmark,HumanEvalPlus,rankef_s44,pair_accuracy,0.5,51,17,8
+fixed,benchmark,HumanEvalPlus,rankef_s44,top1_accuracy,0.7647058823529411,51,17,8
+fixed,benchmark,HumanEvalPlus,codescore_nl_s42,auroc,0.5597165991902834,51,17,8
+fixed,benchmark,HumanEvalPlus,codescore_nl_s42,pair_accuracy,0.625,51,17,8
+fixed,benchmark,HumanEvalPlus,codescore_nl_s42,top1_accuracy,0.8235294117647058,51,17,8
+fixed,benchmark,HumanEvalPlus,codescore_nl_s43,auroc,0.5890688259109311,51,17,8
+fixed,benchmark,HumanEvalPlus,codescore_nl_s43,pair_accuracy,0.5625,51,17,8
+fixed,benchmark,HumanEvalPlus,codescore_nl_s43,top1_accuracy,0.8039215686274509,51,17,8
+fixed,benchmark,HumanEvalPlus,codescore_nl_s44,auroc,0.6002024291497976,51,17,8
+fixed,benchmark,HumanEvalPlus,codescore_nl_s44,pair_accuracy,0.71875,51,17,8
+fixed,benchmark,HumanEvalPlus,codescore_nl_s44,top1_accuracy,0.8627450980392156,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_DeepSeek_inputs,auroc,0.7894736842105263,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_DeepSeek_inputs,pair_accuracy,0.8125,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_DeepSeek_inputs,top1_accuracy,0.8823529411764706,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_DeepSeek_trace,auroc,0.8026315789473685,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_DeepSeek_trace,pair_accuracy,0.875,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_DeepSeek_trace,top1_accuracy,0.8823529411764706,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_DeepSeek,auroc,0.7591093117408907,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_DeepSeek,pair_accuracy,0.78125,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_DeepSeek,top1_accuracy,0.8333333333333334,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_Llama_inputs,auroc,0.6143724696356275,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_Llama_inputs,pair_accuracy,0.59375,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_Llama_inputs,top1_accuracy,0.7647058823529411,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_Llama_trace,auroc,0.6275303643724697,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_Llama_trace,pair_accuracy,0.65625,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_Llama_trace,top1_accuracy,0.803921568627451,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_Llama,auroc,0.5890688259109311,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_Llama,pair_accuracy,0.65625,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_Llama,top1_accuracy,0.7941176470588235,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_Qwen_inputs,auroc,0.5981781376518218,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_Qwen_inputs,pair_accuracy,0.5625,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_Qwen_inputs,top1_accuracy,0.7647058823529411,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_Qwen_trace,auroc,0.7682186234817814,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_Qwen_trace,pair_accuracy,0.75,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_Qwen_trace,top1_accuracy,0.8627450980392157,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_Qwen,auroc,0.6902834008097166,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_Qwen,pair_accuracy,0.6875,51,17,8
+fixed,benchmark,HumanEvalPlus,codejudge_Qwen,top1_accuracy,0.8235294117647058,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_DeepSeek_inputs,auroc,0.8785425101214575,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_DeepSeek_inputs,pair_accuracy,0.875,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_DeepSeek_inputs,top1_accuracy,0.9215686274509803,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_DeepSeek_trace,auroc,0.7692307692307693,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_DeepSeek_trace,pair_accuracy,0.71875,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_DeepSeek_trace,top1_accuracy,0.8137254901960783,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_DeepSeek,auroc,0.6265182186234818,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_DeepSeek,pair_accuracy,0.6875,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_DeepSeek,top1_accuracy,0.8039215686274509,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_Llama_inputs,auroc,0.5931174089068826,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_Llama_inputs,pair_accuracy,0.59375,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_Llama_inputs,top1_accuracy,0.7941176470588235,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_Llama_trace,auroc,0.5030364372469636,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_Llama_trace,pair_accuracy,0.40625,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_Llama_trace,top1_accuracy,0.7156862745098039,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_Llama,auroc,0.5597165991902834,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_Llama,pair_accuracy,0.53125,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_Llama,top1_accuracy,0.7745098039215685,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_Qwen_inputs,auroc,0.6892712550607287,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_Qwen_inputs,pair_accuracy,0.625,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_Qwen_inputs,top1_accuracy,0.7941176470588235,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_Qwen_trace,auroc,0.6376518218623481,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_Qwen_trace,pair_accuracy,0.625,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_Qwen_trace,top1_accuracy,0.7745098039215685,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_Qwen,auroc,0.48785425101214575,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_Qwen,pair_accuracy,0.5625,51,17,8
+fixed,benchmark,HumanEvalPlus,icescore_Qwen,top1_accuracy,0.7647058823529411,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_DeepSeek_inputs,auroc,0.8421052631578947,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_DeepSeek_inputs,pair_accuracy,0.84375,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_DeepSeek_inputs,top1_accuracy,0.9215686274509803,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_DeepSeek_trace,auroc,0.819838056680162,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_DeepSeek_trace,pair_accuracy,0.875,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_DeepSeek_trace,top1_accuracy,0.9019607843137255,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_DeepSeek,auroc,0.8967611336032388,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_DeepSeek,pair_accuracy,0.90625,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_DeepSeek,top1_accuracy,0.9411764705882353,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_Llama_inputs,auroc,0.5253036437246964,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_Llama_inputs,pair_accuracy,0.5,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_Llama_inputs,top1_accuracy,0.7450980392156863,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_Llama_trace,auroc,0.6153846153846154,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_Llama_trace,pair_accuracy,0.65625,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_Llama_trace,top1_accuracy,0.7941176470588235,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_Llama,auroc,0.5253036437246964,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_Llama,pair_accuracy,0.5,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_Llama,top1_accuracy,0.7450980392156863,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_Qwen_inputs,auroc,0.5253036437246964,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_Qwen_inputs,pair_accuracy,0.5625,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_Qwen_inputs,top1_accuracy,0.7647058823529411,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_Qwen_trace,auroc,0.5637651821862348,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_Qwen_trace,pair_accuracy,0.625,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_Qwen_trace,top1_accuracy,0.784313725490196,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_Qwen,auroc,0.5253036437246964,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_Qwen,pair_accuracy,0.5625,51,17,8
+fixed,benchmark,HumanEvalPlus,vanilla_Qwen,top1_accuracy,0.7647058823529411,51,17,8
+fixed,benchmark,HumanEvalPlus,diting_1p5b,auroc,0.631578947368421,51,17,8
+fixed,benchmark,HumanEvalPlus,diting_1p5b,pair_accuracy,0.53125,51,17,8
+fixed,benchmark,HumanEvalPlus,diting_1p5b,top1_accuracy,0.7254901960784315,51,17,8
+fixed,benchmark,HumanEvalPlus,diting_7b,auroc,0.8076923076923077,51,17,8
+fixed,benchmark,HumanEvalPlus,diting_7b,pair_accuracy,0.8125,51,17,8
+fixed,benchmark,HumanEvalPlus,diting_7b,top1_accuracy,0.8529411764705882,51,17,8
+fixed,benchmark,MBPP,Generator prior,auroc,0.6488603988603988,114,38,17
+fixed,benchmark,MBPP,Generator prior,pair_accuracy,0.8235294117647058,114,38,17
+fixed,benchmark,MBPP,Generator prior,top1_accuracy,0.8421052631578947,114,38,17
+fixed,benchmark,MBPP,M2,auroc,0.6488603988603988,114,38,17
+fixed,benchmark,MBPP,M2,pair_accuracy,0.8235294117647058,114,38,17
+fixed,benchmark,MBPP,M2,top1_accuracy,0.8421052631578947,114,38,17
+fixed,benchmark,MBPP,M3,auroc,0.8009259259259259,114,38,17
+fixed,benchmark,MBPP,M3,pair_accuracy,0.9117647058823529,114,38,17
+fixed,benchmark,MBPP,M3,top1_accuracy,0.868421052631579,114,38,17
+fixed,benchmark,MBPP,orig_s42,auroc,0.8511396011396012,114,38,17
+fixed,benchmark,MBPP,orig_s42,pair_accuracy,0.7941176470588235,114,38,17
+fixed,benchmark,MBPP,orig_s42,top1_accuracy,0.7894736842105263,114,38,17
+fixed,benchmark,MBPP,orig_s43,auroc,0.8660968660968661,114,38,17
+fixed,benchmark,MBPP,orig_s43,pair_accuracy,0.7647058823529411,114,38,17
+fixed,benchmark,MBPP,orig_s43,top1_accuracy,0.7631578947368421,114,38,17
+fixed,benchmark,MBPP,orig_s44,auroc,0.8671652421652422,114,38,17
+fixed,benchmark,MBPP,orig_s44,pair_accuracy,0.7647058823529411,114,38,17
+fixed,benchmark,MBPP,orig_s44,top1_accuracy,0.7631578947368421,114,38,17
+fixed,benchmark,MBPP,notrace_s42,auroc,0.7108262108262108,114,38,17
+fixed,benchmark,MBPP,notrace_s42,pair_accuracy,0.4411764705882353,114,38,17
+fixed,benchmark,MBPP,notrace_s42,top1_accuracy,0.631578947368421,114,38,17
+fixed,benchmark,MBPP,notrace_s43,auroc,0.6834045584045584,114,38,17
+fixed,benchmark,MBPP,notrace_s43,pair_accuracy,0.5294117647058824,114,38,17
+fixed,benchmark,MBPP,notrace_s43,top1_accuracy,0.6842105263157895,114,38,17
+fixed,benchmark,MBPP,notrace_s44,auroc,0.6862535612535613,114,38,17
+fixed,benchmark,MBPP,notrace_s44,pair_accuracy,0.5588235294117647,114,38,17
+fixed,benchmark,MBPP,notrace_s44,top1_accuracy,0.6842105263157895,114,38,17
+fixed,benchmark,MBPP,alltests_b510_s42,auroc,0.8725071225071225,114,38,17
+fixed,benchmark,MBPP,alltests_b510_s42,pair_accuracy,0.7352941176470589,114,38,17
+fixed,benchmark,MBPP,alltests_b510_s42,top1_accuracy,0.7368421052631579,114,38,17
+fixed,benchmark,MBPP,alltests_b510_s43,auroc,0.8447293447293447,114,38,17
+fixed,benchmark,MBPP,alltests_b510_s43,pair_accuracy,0.7941176470588235,114,38,17
+fixed,benchmark,MBPP,alltests_b510_s43,top1_accuracy,0.7631578947368421,114,38,17
+fixed,benchmark,MBPP,alltests_b510_s44,auroc,0.8828347578347578,114,38,17
+fixed,benchmark,MBPP,alltests_b510_s44,pair_accuracy,0.8529411764705882,114,38,17
+fixed,benchmark,MBPP,alltests_b510_s44,top1_accuracy,0.7894736842105263,114,38,17
+fixed,benchmark,MBPP,lever_s42,auroc,0.8607549857549858,114,38,17
+fixed,benchmark,MBPP,lever_s42,pair_accuracy,0.8970588235294118,114,38,17
+fixed,benchmark,MBPP,lever_s42,top1_accuracy,0.8421052631578947,114,38,17
+fixed,benchmark,MBPP,lever_s43,auroc,0.8180199430199431,114,38,17
+fixed,benchmark,MBPP,lever_s43,pair_accuracy,0.7647058823529411,114,38,17
+fixed,benchmark,MBPP,lever_s43,top1_accuracy,0.7631578947368421,114,38,17
+fixed,benchmark,MBPP,lever_s44,auroc,0.8238960113960114,114,38,17
+fixed,benchmark,MBPP,lever_s44,pair_accuracy,0.8088235294117647,114,38,17
+fixed,benchmark,MBPP,lever_s44,top1_accuracy,0.8026315789473685,114,38,17
+fixed,benchmark,MBPP,openia_s42,auroc,0.7457264957264957,114,38,17
+fixed,benchmark,MBPP,openia_s42,pair_accuracy,0.7058823529411765,114,38,17
+fixed,benchmark,MBPP,openia_s42,top1_accuracy,0.8157894736842105,114,38,17
+fixed,benchmark,MBPP,openia_s43,auroc,0.7678062678062678,114,38,17
+fixed,benchmark,MBPP,openia_s43,pair_accuracy,0.7352941176470589,114,38,17
+fixed,benchmark,MBPP,openia_s43,top1_accuracy,0.8421052631578947,114,38,17
+fixed,benchmark,MBPP,openia_s44,auroc,0.7478632478632479,114,38,17
+fixed,benchmark,MBPP,openia_s44,pair_accuracy,0.7941176470588235,114,38,17
+fixed,benchmark,MBPP,openia_s44,top1_accuracy,0.8157894736842105,114,38,17
+fixed,benchmark,MBPP,rankef_s42,auroc,0.7186609686609686,114,38,17
+fixed,benchmark,MBPP,rankef_s42,pair_accuracy,0.4117647058823529,114,38,17
+fixed,benchmark,MBPP,rankef_s42,top1_accuracy,0.6578947368421053,114,38,17
+fixed,benchmark,MBPP,rankef_s43,auroc,0.6705840455840456,114,38,17
+fixed,benchmark,MBPP,rankef_s43,pair_accuracy,0.7058823529411765,114,38,17
+fixed,benchmark,MBPP,rankef_s43,top1_accuracy,0.7894736842105263,114,38,17
+fixed,benchmark,MBPP,rankef_s44,auroc,0.6905270655270656,114,38,17
+fixed,benchmark,MBPP,rankef_s44,pair_accuracy,0.7058823529411765,114,38,17
+fixed,benchmark,MBPP,rankef_s44,top1_accuracy,0.7368421052631579,114,38,17
+fixed,benchmark,MBPP,codescore_nl_s42,auroc,0.6889245014245015,114,38,17
+fixed,benchmark,MBPP,codescore_nl_s42,pair_accuracy,0.7352941176470589,114,38,17
+fixed,benchmark,MBPP,codescore_nl_s42,top1_accuracy,0.7631578947368421,114,38,17
+fixed,benchmark,MBPP,codescore_nl_s43,auroc,0.6356837606837606,114,38,17
+fixed,benchmark,MBPP,codescore_nl_s43,pair_accuracy,0.5294117647058824,114,38,17
+fixed,benchmark,MBPP,codescore_nl_s43,top1_accuracy,0.7105263157894737,114,38,17
+fixed,benchmark,MBPP,codescore_nl_s44,auroc,0.6442307692307693,114,38,17
+fixed,benchmark,MBPP,codescore_nl_s44,pair_accuracy,0.6176470588235294,114,38,17
+fixed,benchmark,MBPP,codescore_nl_s44,top1_accuracy,0.7543859649122807,114,38,17
+fixed,benchmark,MBPP,codejudge_DeepSeek_inputs,auroc,0.7768874643874644,114,38,17
+fixed,benchmark,MBPP,codejudge_DeepSeek_inputs,pair_accuracy,0.7058823529411765,114,38,17
+fixed,benchmark,MBPP,codejudge_DeepSeek_inputs,top1_accuracy,0.7894736842105264,114,38,17
+fixed,benchmark,MBPP,codejudge_DeepSeek_trace,auroc,0.8198005698005698,114,38,17
+fixed,benchmark,MBPP,codejudge_DeepSeek_trace,pair_accuracy,0.8676470588235294,114,38,17
+fixed,benchmark,MBPP,codejudge_DeepSeek_trace,top1_accuracy,0.8289473684210528,114,38,17
+fixed,benchmark,MBPP,codejudge_DeepSeek,auroc,0.7035256410256411,114,38,17
+fixed,benchmark,MBPP,codejudge_DeepSeek,pair_accuracy,0.7352941176470589,114,38,17
+fixed,benchmark,MBPP,codejudge_DeepSeek,top1_accuracy,0.7894736842105263,114,38,17
+fixed,benchmark,MBPP,codejudge_Llama_inputs,auroc,0.4946581196581197,114,38,17
+fixed,benchmark,MBPP,codejudge_Llama_inputs,pair_accuracy,0.5147058823529411,114,38,17
+fixed,benchmark,MBPP,codejudge_Llama_inputs,top1_accuracy,0.6929824561403508,114,38,17
+fixed,benchmark,MBPP,codejudge_Llama_trace,auroc,0.6581196581196581,114,38,17
+fixed,benchmark,MBPP,codejudge_Llama_trace,pair_accuracy,0.6617647058823529,114,38,17
+fixed,benchmark,MBPP,codejudge_Llama_trace,top1_accuracy,0.7280701754385965,114,38,17
+fixed,benchmark,MBPP,codejudge_Llama,auroc,0.5416666666666666,114,38,17
+fixed,benchmark,MBPP,codejudge_Llama,pair_accuracy,0.5441176470588235,114,38,17
+fixed,benchmark,MBPP,codejudge_Llama,top1_accuracy,0.6973684210526316,114,38,17
+fixed,benchmark,MBPP,codejudge_Qwen_inputs,auroc,0.6858974358974359,114,38,17
+fixed,benchmark,MBPP,codejudge_Qwen_inputs,pair_accuracy,0.6176470588235294,114,38,17
+fixed,benchmark,MBPP,codejudge_Qwen_inputs,top1_accuracy,0.7368421052631579,114,38,17
+fixed,benchmark,MBPP,codejudge_Qwen_trace,auroc,0.7393162393162394,114,38,17
+fixed,benchmark,MBPP,codejudge_Qwen_trace,pair_accuracy,0.7647058823529411,114,38,17
+fixed,benchmark,MBPP,codejudge_Qwen_trace,top1_accuracy,0.7675438596491229,114,38,17
+fixed,benchmark,MBPP,codejudge_Qwen,auroc,0.5865384615384616,114,38,17
+fixed,benchmark,MBPP,codejudge_Qwen,pair_accuracy,0.5441176470588235,114,38,17
+fixed,benchmark,MBPP,codejudge_Qwen,top1_accuracy,0.7105263157894738,114,38,17
+fixed,benchmark,MBPP,icescore_DeepSeek_inputs,auroc,0.74002849002849,114,38,17
+fixed,benchmark,MBPP,icescore_DeepSeek_inputs,pair_accuracy,0.8088235294117647,114,38,17
+fixed,benchmark,MBPP,icescore_DeepSeek_inputs,top1_accuracy,0.8201754385964913,114,38,17
+fixed,benchmark,MBPP,icescore_DeepSeek_trace,auroc,0.7279202279202279,114,38,17
+fixed,benchmark,MBPP,icescore_DeepSeek_trace,pair_accuracy,0.75,114,38,17
+fixed,benchmark,MBPP,icescore_DeepSeek_trace,top1_accuracy,0.8070175438596493,114,38,17
+fixed,benchmark,MBPP,icescore_DeepSeek,auroc,0.6704059829059829,114,38,17
+fixed,benchmark,MBPP,icescore_DeepSeek,pair_accuracy,0.7352941176470589,114,38,17
+fixed,benchmark,MBPP,icescore_DeepSeek,top1_accuracy,0.7850877192982457,114,38,17
+fixed,benchmark,MBPP,icescore_Llama_inputs,auroc,0.5480769230769231,114,38,17
+fixed,benchmark,MBPP,icescore_Llama_inputs,pair_accuracy,0.5588235294117647,114,38,17
+fixed,benchmark,MBPP,icescore_Llama_inputs,top1_accuracy,0.7105263157894738,114,38,17
+fixed,benchmark,MBPP,icescore_Llama_trace,auroc,0.6750356125356125,114,38,17
+fixed,benchmark,MBPP,icescore_Llama_trace,pair_accuracy,0.6911764705882353,114,38,17
+fixed,benchmark,MBPP,icescore_Llama_trace,top1_accuracy,0.7543859649122807,114,38,17
+fixed,benchmark,MBPP,icescore_Llama,auroc,0.5765669515669516,114,38,17
+fixed,benchmark,MBPP,icescore_Llama,pair_accuracy,0.6029411764705882,114,38,17
+fixed,benchmark,MBPP,icescore_Llama,top1_accuracy,0.7105263157894737,114,38,17
+fixed,benchmark,MBPP,icescore_Qwen_inputs,auroc,0.6518874643874644,114,38,17
+fixed,benchmark,MBPP,icescore_Qwen_inputs,pair_accuracy,0.5588235294117647,114,38,17
+fixed,benchmark,MBPP,icescore_Qwen_inputs,top1_accuracy,0.7017543859649124,114,38,17
+fixed,benchmark,MBPP,icescore_Qwen_trace,auroc,0.7852564102564102,114,38,17
+fixed,benchmark,MBPP,icescore_Qwen_trace,pair_accuracy,0.8382352941176471,114,38,17
+fixed,benchmark,MBPP,icescore_Qwen_trace,top1_accuracy,0.8026315789473685,114,38,17
+fixed,benchmark,MBPP,icescore_Qwen,auroc,0.6310541310541311,114,38,17
+fixed,benchmark,MBPP,icescore_Qwen,pair_accuracy,0.5735294117647058,114,38,17
+fixed,benchmark,MBPP,icescore_Qwen,top1_accuracy,0.7192982456140351,114,38,17
+fixed,benchmark,MBPP,vanilla_DeepSeek_inputs,auroc,0.7364672364672364,114,38,17
+fixed,benchmark,MBPP,vanilla_DeepSeek_inputs,pair_accuracy,0.7205882352941176,114,38,17
+fixed,benchmark,MBPP,vanilla_DeepSeek_inputs,top1_accuracy,0.7894736842105265,114,38,17
+fixed,benchmark,MBPP,vanilla_DeepSeek_trace,auroc,0.7318376068376068,114,38,17
+fixed,benchmark,MBPP,vanilla_DeepSeek_trace,pair_accuracy,0.7794117647058824,114,38,17
+fixed,benchmark,MBPP,vanilla_DeepSeek_trace,top1_accuracy,0.8070175438596493,114,38,17
+fixed,benchmark,MBPP,vanilla_DeepSeek,auroc,0.655982905982906,114,38,17
+fixed,benchmark,MBPP,vanilla_DeepSeek,pair_accuracy,0.6617647058823529,114,38,17
+fixed,benchmark,MBPP,vanilla_DeepSeek,top1_accuracy,0.7543859649122807,114,38,17
+fixed,benchmark,MBPP,vanilla_Llama_inputs,auroc,0.5641025641025641,114,38,17
+fixed,benchmark,MBPP,vanilla_Llama_inputs,pair_accuracy,0.5882352941176471,114,38,17
+fixed,benchmark,MBPP,vanilla_Llama_inputs,top1_accuracy,0.7192982456140351,114,38,17
+fixed,benchmark,MBPP,vanilla_Llama_trace,auroc,0.6688034188034188,114,38,17
+fixed,benchmark,MBPP,vanilla_Llama_trace,pair_accuracy,0.7058823529411765,114,38,17
+fixed,benchmark,MBPP,vanilla_Llama_trace,top1_accuracy,0.7412280701754386,114,38,17
+fixed,benchmark,MBPP,vanilla_Llama,auroc,0.5491452991452992,114,38,17
+fixed,benchmark,MBPP,vanilla_Llama,pair_accuracy,0.5735294117647058,114,38,17
+fixed,benchmark,MBPP,vanilla_Llama,top1_accuracy,0.7061403508771931,114,38,17
+fixed,benchmark,MBPP,vanilla_Qwen_inputs,auroc,0.5277777777777778,114,38,17
+fixed,benchmark,MBPP,vanilla_Qwen_inputs,pair_accuracy,0.5441176470588235,114,38,17
+fixed,benchmark,MBPP,vanilla_Qwen_inputs,top1_accuracy,0.6973684210526315,114,38,17
+fixed,benchmark,MBPP,vanilla_Qwen_trace,auroc,0.5833333333333334,114,38,17
+fixed,benchmark,MBPP,vanilla_Qwen_trace,pair_accuracy,0.5882352941176471,114,38,17
+fixed,benchmark,MBPP,vanilla_Qwen_trace,top1_accuracy,0.7192982456140351,114,38,17
+fixed,benchmark,MBPP,vanilla_Qwen,auroc,0.5277777777777778,114,38,17
+fixed,benchmark,MBPP,vanilla_Qwen,pair_accuracy,0.5441176470588235,114,38,17
+fixed,benchmark,MBPP,vanilla_Qwen,top1_accuracy,0.6973684210526315,114,38,17
+fixed,benchmark,MBPP,diting_1p5b,auroc,0.6908831908831908,114,38,17
+fixed,benchmark,MBPP,diting_1p5b,pair_accuracy,0.6617647058823529,114,38,17
+fixed,benchmark,MBPP,diting_1p5b,top1_accuracy,0.7236842105263158,114,38,17
+fixed,benchmark,MBPP,diting_7b,auroc,0.7202635327635327,114,38,17
+fixed,benchmark,MBPP,diting_7b,pair_accuracy,0.75,114,38,17
+fixed,benchmark,MBPP,diting_7b,top1_accuracy,0.7587719298245614,114,38,17
+fixed,equal-benchmark macro,MACRO,Generator prior,auroc,0.6492663203823362,507,169,74
+fixed,equal-benchmark macro,MACRO,Generator prior,pair_accuracy,0.8076730692276911,507,169,74
+fixed,equal-benchmark macro,MACRO,Generator prior,top1_accuracy,0.7297901616787065,507,169,74
+fixed,equal-benchmark macro,MACRO,M2,auroc,0.6492663203823362,507,169,74
+fixed,equal-benchmark macro,MACRO,M2,pair_accuracy,0.8076730692276911,507,169,74
+fixed,equal-benchmark macro,MACRO,M2,top1_accuracy,0.7297901616787065,507,169,74
+fixed,equal-benchmark macro,MACRO,M3,auroc,0.7421802067433081,507,169,74
+fixed,equal-benchmark macro,MACRO,M3,pair_accuracy,0.8506902761104441,507,169,74
+fixed,equal-benchmark macro,MACRO,M3,top1_accuracy,0.7414860681114551,507,169,74
+fixed,equal-benchmark macro,MACRO,orig_s42,auroc,0.6574348991677798,507,169,74
+fixed,equal-benchmark macro,MACRO,orig_s42,pair_accuracy,0.7115596238495397,507,169,74
+fixed,equal-benchmark macro,MACRO,orig_s42,top1_accuracy,0.6780185758513931,507,169,74
+fixed,equal-benchmark macro,MACRO,orig_s43,auroc,0.6346045381812218,507,169,74
+fixed,equal-benchmark macro,MACRO,orig_s43,pair_accuracy,0.5601740696278511,507,169,74
+fixed,equal-benchmark macro,MACRO,orig_s43,top1_accuracy,0.6154110767113864,507,169,74
+fixed,equal-benchmark macro,MACRO,orig_s44,auroc,0.7151435773976803,507,169,74
+fixed,equal-benchmark macro,MACRO,orig_s44,pair_accuracy,0.6145958383353342,507,169,74
+fixed,equal-benchmark macro,MACRO,orig_s44,top1_accuracy,0.6191950464396285,507,169,74
+fixed,equal-benchmark macro,MACRO,notrace_s42,auroc,0.6674500026373257,507,169,74
+fixed,equal-benchmark macro,MACRO,notrace_s42,pair_accuracy,0.39705882352941174,507,169,74
+fixed,equal-benchmark macro,MACRO,notrace_s42,top1_accuracy,0.5470702901043458,507,169,74
+fixed,equal-benchmark macro,MACRO,notrace_s43,auroc,0.6777178238768505,507,169,74
+fixed,equal-benchmark macro,MACRO,notrace_s43,pair_accuracy,0.6211984793917567,507,169,74
+fixed,equal-benchmark macro,MACRO,notrace_s43,top1_accuracy,0.6626533654397432,507,169,74
+fixed,equal-benchmark macro,MACRO,notrace_s44,auroc,0.6469267998136137,507,169,74
+fixed,equal-benchmark macro,MACRO,notrace_s44,pair_accuracy,0.5438425370148059,507,169,74
+fixed,equal-benchmark macro,MACRO,notrace_s44,top1_accuracy,0.6322096089897947,507,169,74
+fixed,equal-benchmark macro,MACRO,alltests_b510_s42,auroc,0.6818599927813284,507,169,74
+fixed,equal-benchmark macro,MACRO,alltests_b510_s42,pair_accuracy,0.6532613045218087,507,169,74
+fixed,equal-benchmark macro,MACRO,alltests_b510_s42,top1_accuracy,0.6692466460268318,507,169,74
+fixed,equal-benchmark macro,MACRO,alltests_b510_s43,auroc,0.7094971432809576,507,169,74
+fixed,equal-benchmark macro,MACRO,alltests_b510_s43,pair_accuracy,0.7493997599039616,507,169,74
+fixed,equal-benchmark macro,MACRO,alltests_b510_s43,top1_accuracy,0.7005503955968352,507,169,74
+fixed,equal-benchmark macro,MACRO,alltests_b510_s44,auroc,0.7505379091972187,507,169,74
+fixed,equal-benchmark macro,MACRO,alltests_b510_s44,pair_accuracy,0.6508103241296519,507,169,74
+fixed,equal-benchmark macro,MACRO,alltests_b510_s44,top1_accuracy,0.6504987960096319,507,169,74
+fixed,equal-benchmark macro,MACRO,lever_s42,auroc,0.7193444559381175,507,169,74
+fixed,equal-benchmark macro,MACRO,lever_s42,pair_accuracy,0.7647934173669468,507,169,74
+fixed,equal-benchmark macro,MACRO,lever_s42,top1_accuracy,0.7053090241944732,507,169,74
+fixed,equal-benchmark macro,MACRO,lever_s43,auroc,0.7347644851951586,507,169,74
+fixed,equal-benchmark macro,MACRO,lever_s43,pair_accuracy,0.5907863145258103,507,169,74
+fixed,equal-benchmark macro,MACRO,lever_s43,top1_accuracy,0.6271069831441349,507,169,74
+fixed,equal-benchmark macro,MACRO,lever_s44,auroc,0.7422363496508941,507,169,74
+fixed,equal-benchmark macro,MACRO,lever_s44,pair_accuracy,0.6915891356542616,507,169,74
+fixed,equal-benchmark macro,MACRO,lever_s44,top1_accuracy,0.683264533883729,507,169,74
+fixed,equal-benchmark macro,MACRO,openia_s42,auroc,0.733058940430757,507,169,74
+fixed,equal-benchmark macro,MACRO,openia_s42,pair_accuracy,0.7684573829531813,507,169,74
+fixed,equal-benchmark macro,MACRO,openia_s42,top1_accuracy,0.718094255245958,507,169,74
+fixed,equal-benchmark macro,MACRO,openia_s43,auroc,0.7368160360463699,507,169,74
+fixed,equal-benchmark macro,MACRO,openia_s43,pair_accuracy,0.7714585834333733,507,169,74
+fixed,equal-benchmark macro,MACRO,openia_s43,top1_accuracy,0.738562091503268,507,169,74
+fixed,equal-benchmark macro,MACRO,openia_s44,auroc,0.73641216081284,507,169,74
+fixed,equal-benchmark macro,MACRO,openia_s44,pair_accuracy,0.7702330932372949,507,169,74
+fixed,equal-benchmark macro,MACRO,openia_s44,top1_accuracy,0.6926384588923288,507,169,74
+fixed,equal-benchmark macro,MACRO,rankef_s42,auroc,0.673781682862611,507,169,74
+fixed,equal-benchmark macro,MACRO,rankef_s42,pair_accuracy,0.4506052420968387,507,169,74
+fixed,equal-benchmark macro,MACRO,rankef_s42,top1_accuracy,0.5853113175094599,507,169,74
+fixed,equal-benchmark macro,MACRO,rankef_s43,auroc,0.6797060035899878,507,169,74
+fixed,equal-benchmark macro,MACRO,rankef_s43,pair_accuracy,0.68937575030012,507,169,74
+fixed,equal-benchmark macro,MACRO,rankef_s43,top1_accuracy,0.6838665290677675,507,169,74
+fixed,equal-benchmark macro,MACRO,rankef_s44,auroc,0.682875950329827,507,169,74
+fixed,equal-benchmark macro,MACRO,rankef_s44,pair_accuracy,0.5618247298919568,507,169,74
+fixed,equal-benchmark macro,MACRO,rankef_s44,top1_accuracy,0.6233230134158926,507,169,74
+fixed,equal-benchmark macro,MACRO,codescore_nl_s42,auroc,0.6488834390682156,507,169,74
+fixed,equal-benchmark macro,MACRO,codescore_nl_s42,pair_accuracy,0.6507102841136455,507,169,74
+fixed,equal-benchmark macro,MACRO,codescore_nl_s42,top1_accuracy,0.6677846577227382,507,169,74
+fixed,equal-benchmark macro,MACRO,codescore_nl_s43,auroc,0.6316917224132843,507,169,74
+fixed,equal-benchmark macro,MACRO,codescore_nl_s43,pair_accuracy,0.5221338535414165,507,169,74
+fixed,equal-benchmark macro,MACRO,codescore_nl_s43,top1_accuracy,0.6217750257997936,507,169,74
+fixed,equal-benchmark macro,MACRO,codescore_nl_s44,auroc,0.6381781936230153,507,169,74
+fixed,equal-benchmark macro,MACRO,codescore_nl_s44,pair_accuracy,0.6206357543017207,507,169,74
+fixed,equal-benchmark macro,MACRO,codescore_nl_s44,top1_accuracy,0.6691606467148263,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_DeepSeek_inputs,auroc,0.7353676946939539,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_DeepSeek_inputs,pair_accuracy,0.71531112444978,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_DeepSeek_inputs,top1_accuracy,0.6951897718151588,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_DeepSeek_trace,auroc,0.7739781509651346,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_DeepSeek_trace,pair_accuracy,0.8257803121248499,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_DeepSeek_trace,top1_accuracy,0.7205309024194473,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_DeepSeek,auroc,0.6970012054536673,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_DeepSeek,pair_accuracy,0.7146983793517406,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_DeepSeek,top1_accuracy,0.6788499025341131,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_Llama_inputs,auroc,0.5502974468152736,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_Llama_inputs,pair_accuracy,0.5344512805122049,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_Llama_inputs,top1_accuracy,0.6072411420708634,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_Llama_trace,auroc,0.6331091472823221,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_Llama_trace,pair_accuracy,0.6315151060424169,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_Llama_trace,top1_accuracy,0.6412682031877078,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_Llama,auroc,0.5536921688008275,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_Llama,pair_accuracy,0.5701905762304921,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_Llama,top1_accuracy,0.6209436991170737,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_Qwen_inputs,auroc,0.6139791082337772,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_Qwen_inputs,pair_accuracy,0.5753551420568227,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_Qwen_inputs,top1_accuracy,0.6291709666322669,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_Qwen_trace,auroc,0.7124901155563296,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_Qwen_trace,pair_accuracy,0.7106842737094837,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_Qwen_trace,top1_accuracy,0.6789072354087834,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_Qwen,auroc,0.6164582859132944,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_Qwen,pair_accuracy,0.5942126850740296,507,169,74
+fixed,equal-benchmark macro,MACRO,codejudge_Qwen,top1_accuracy,0.638057562206169,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_DeepSeek_inputs,auroc,0.7582026221697982,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_DeepSeek_inputs,pair_accuracy,0.7789615846338535,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_DeepSeek_inputs,top1_accuracy,0.7184955853686504,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_DeepSeek_trace,auroc,0.7280272909090112,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_DeepSeek_trace,pair_accuracy,0.7293792517006802,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_DeepSeek_trace,top1_accuracy,0.6893704850361196,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_DeepSeek,auroc,0.6453894803869337,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_DeepSeek,pair_accuracy,0.680047018807523,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_DeepSeek,top1_accuracy,0.6646600160532049,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_Llama_inputs,auroc,0.5822721505998246,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_Llama_inputs,pair_accuracy,0.5797694077631053,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_Llama_inputs,top1_accuracy,0.6336142644192181,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_Llama_trace,auroc,0.5984602685143149,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_Llama_trace,pair_accuracy,0.5596863745498198,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_Llama_trace,top1_accuracy,0.6250143332186676,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_Llama,auroc,0.5650468978714592,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_Llama,pair_accuracy,0.5651385554221688,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_Llama,top1_accuracy,0.6236670106639146,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_Qwen_inputs,auroc,0.6438639663905651,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_Qwen_inputs,pair_accuracy,0.5816826730692276,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_Qwen_inputs,top1_accuracy,0.6277663112028438,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_Qwen_trace,auroc,0.699433312395961,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_Qwen_trace,pair_accuracy,0.70203081232493,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_Qwen_trace,top1_accuracy,0.6670393303520238,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_Qwen,auroc,0.5460508738992044,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_Qwen,pair_accuracy,0.5453431372549019,507,169,74
+fixed,equal-benchmark macro,MACRO,icescore_Qwen,top1_accuracy,0.615525742460727,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_DeepSeek_inputs,auroc,0.7464734752974707,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_DeepSeek_inputs,pair_accuracy,0.74593587434974,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_DeepSeek_inputs,top1_accuracy,0.7141096204563698,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_DeepSeek_trace,auroc,0.7457966497440182,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_DeepSeek_trace,pair_accuracy,0.7861644657863146,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_DeepSeek_trace,top1_accuracy,0.7173202614379086,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_DeepSeek,auroc,0.7322848795548286,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_DeepSeek,pair_accuracy,0.7386579631852741,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_DeepSeek,top1_accuracy,0.7055383556931544,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_Llama_inputs,auroc,0.5350186591375047,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_Llama_inputs,pair_accuracy,0.5379151660664266,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_Llama_inputs,top1_accuracy,0.6119137713564958,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_Llama_trace,auroc,0.6411010805204352,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_Llama_trace,pair_accuracy,0.6547243897559024,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_Llama_trace,top1_accuracy,0.6477468180254558,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_Llama,auroc,0.5334676199735623,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_Llama,pair_accuracy,0.5330132052821128,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_Llama,top1_accuracy,0.608015135878913,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_Qwen_inputs,auroc,0.5361699976436819,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_Qwen_inputs,pair_accuracy,0.5508453381352542,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_Qwen_inputs,top1_accuracy,0.6150384130260291,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_Qwen_trace,auroc,0.5971004268321756,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_Qwen_trace,pair_accuracy,0.6050920368147259,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_Qwen_trace,top1_accuracy,0.6347322554752896,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_Qwen,auroc,0.5363297518679522,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_Qwen,pair_accuracy,0.5508453381352542,507,169,74
+fixed,equal-benchmark macro,MACRO,vanilla_Qwen,top1_accuracy,0.6145510835913313,507,169,74
+fixed,equal-benchmark macro,MACRO,diting_1p5b,auroc,0.6728084239640549,507,169,74
+fixed,equal-benchmark macro,MACRO,diting_1p5b,pair_accuracy,0.5762429971988795,507,169,74
+fixed,equal-benchmark macro,MACRO,diting_1p5b,top1_accuracy,0.6078144708175669,507,169,74
+fixed,equal-benchmark macro,MACRO,diting_7b,auroc,0.7480774460505643,507,169,74
+fixed,equal-benchmark macro,MACRO,diting_7b,pair_accuracy,0.7487244897959183,507,169,74
+fixed,equal-benchmark macro,MACRO,diting_7b,top1_accuracy,0.68343653250774,507,169,74
+fixed,pooled/task-weighted,POOLED,Generator prior,auroc,0.6028140891648208,507,169,74
+fixed,pooled/task-weighted,POOLED,Generator prior,pair_accuracy,0.7635135135135135,507,169,74
+fixed,pooled/task-weighted,POOLED,Generator prior,top1_accuracy,0.591715976331361,507,169,74
+fixed,pooled/task-weighted,POOLED,M2,auroc,0.7029997192150501,507,169,74
+fixed,pooled/task-weighted,POOLED,M2,pair_accuracy,0.7635135135135135,507,169,74
+fixed,pooled/task-weighted,POOLED,M2,top1_accuracy,0.591715976331361,507,169,74
+fixed,pooled/task-weighted,POOLED,M3,auroc,0.792967896920725,507,169,74
+fixed,pooled/task-weighted,POOLED,M3,pair_accuracy,0.8108108108108109,507,169,74
+fixed,pooled/task-weighted,POOLED,M3,top1_accuracy,0.6035502958579881,507,169,74
+fixed,pooled/task-weighted,POOLED,orig_s42,auroc,0.8021090069572271,507,169,74
+fixed,pooled/task-weighted,POOLED,orig_s42,pair_accuracy,0.6891891891891891,507,169,74
+fixed,pooled/task-weighted,POOLED,orig_s42,top1_accuracy,0.5443786982248521,507,169,74
+fixed,pooled/task-weighted,POOLED,orig_s43,auroc,0.8043552865566406,507,169,74
+fixed,pooled/task-weighted,POOLED,orig_s43,pair_accuracy,0.5743243243243243,507,169,74
+fixed,pooled/task-weighted,POOLED,orig_s43,top1_accuracy,0.4970414201183432,507,169,74
+fixed,pooled/task-weighted,POOLED,orig_s44,auroc,0.8038717124762113,507,169,74
+fixed,pooled/task-weighted,POOLED,orig_s44,pair_accuracy,0.6824324324324325,507,169,74
+fixed,pooled/task-weighted,POOLED,orig_s44,top1_accuracy,0.5384615384615384,507,169,74
+fixed,pooled/task-weighted,POOLED,notrace_s42,auroc,0.7485258790128849,507,169,74
+fixed,pooled/task-weighted,POOLED,notrace_s42,pair_accuracy,0.4594594594594595,507,169,74
+fixed,pooled/task-weighted,POOLED,notrace_s42,top1_accuracy,0.45167652859960555,507,169,74
+fixed,pooled/task-weighted,POOLED,notrace_s43,auroc,0.7519576950675444,507,169,74
+fixed,pooled/task-weighted,POOLED,notrace_s43,pair_accuracy,0.5202702702702703,507,169,74
+fixed,pooled/task-weighted,POOLED,notrace_s43,top1_accuracy,0.49309664694280086,507,169,74
+fixed,pooled/task-weighted,POOLED,notrace_s44,auroc,0.7504445761707172,507,169,74
+fixed,pooled/task-weighted,POOLED,notrace_s44,pair_accuracy,0.527027027027027,507,169,74
+fixed,pooled/task-weighted,POOLED,notrace_s44,top1_accuracy,0.49901380670611445,507,169,74
+fixed,pooled/task-weighted,POOLED,alltests_b510_s42,auroc,0.8220291392381368,507,169,74
+fixed,pooled/task-weighted,POOLED,alltests_b510_s42,pair_accuracy,0.7027027027027027,507,169,74
+fixed,pooled/task-weighted,POOLED,alltests_b510_s42,top1_accuracy,0.5502958579881657,507,169,74
+fixed,pooled/task-weighted,POOLED,alltests_b510_s43,auroc,0.8257105419149534,507,169,74
+fixed,pooled/task-weighted,POOLED,alltests_b510_s43,pair_accuracy,0.7297297297297297,507,169,74
+fixed,pooled/task-weighted,POOLED,alltests_b510_s43,top1_accuracy,0.5680473372781065,507,169,74
+fixed,pooled/task-weighted,POOLED,alltests_b510_s44,auroc,0.8299067169999688,507,169,74
+fixed,pooled/task-weighted,POOLED,alltests_b510_s44,pair_accuracy,0.7162162162162162,507,169,74
+fixed,pooled/task-weighted,POOLED,alltests_b510_s44,top1_accuracy,0.5562130177514792,507,169,74
+fixed,pooled/task-weighted,POOLED,lever_s42,auroc,0.808762050354101,507,169,74
+fixed,pooled/task-weighted,POOLED,lever_s42,pair_accuracy,0.7331081081081081,507,169,74
+fixed,pooled/task-weighted,POOLED,lever_s42,top1_accuracy,0.5759368836291913,507,169,74
+fixed,pooled/task-weighted,POOLED,lever_s43,auroc,0.8039263095498081,507,169,74
+fixed,pooled/task-weighted,POOLED,lever_s43,pair_accuracy,0.6351351351351351,507,169,74
+fixed,pooled/task-weighted,POOLED,lever_s43,top1_accuracy,0.5207100591715976,507,169,74
+fixed,pooled/task-weighted,POOLED,lever_s44,auroc,0.7960565313699186,507,169,74
+fixed,pooled/task-weighted,POOLED,lever_s44,pair_accuracy,0.7297297297297297,507,169,74
+fixed,pooled/task-weighted,POOLED,lever_s44,top1_accuracy,0.5828402366863905,507,169,74
+fixed,pooled/task-weighted,POOLED,openia_s42,auroc,0.7693975602907684,507,169,74
+fixed,pooled/task-weighted,POOLED,openia_s42,pair_accuracy,0.7364864864864865,507,169,74
+fixed,pooled/task-weighted,POOLED,openia_s42,top1_accuracy,0.5798816568047337,507,169,74
+fixed,pooled/task-weighted,POOLED,openia_s43,auroc,0.7743580944061398,507,169,74
+fixed,pooled/task-weighted,POOLED,openia_s43,pair_accuracy,0.7297297297297297,507,169,74
+fixed,pooled/task-weighted,POOLED,openia_s43,top1_accuracy,0.6094674556213018,507,169,74
+fixed,pooled/task-weighted,POOLED,openia_s44,auroc,0.7692883661435747,507,169,74
+fixed,pooled/task-weighted,POOLED,openia_s44,pair_accuracy,0.7364864864864865,507,169,74
+fixed,pooled/task-weighted,POOLED,openia_s44,top1_accuracy,0.5621301775147929,507,169,74
+fixed,pooled/task-weighted,POOLED,rankef_s42,auroc,0.7395095622874613,507,169,74
+fixed,pooled/task-weighted,POOLED,rankef_s42,pair_accuracy,0.40540540540540543,507,169,74
+fixed,pooled/task-weighted,POOLED,rankef_s42,top1_accuracy,0.44970414201183434,507,169,74
+fixed,pooled/task-weighted,POOLED,rankef_s43,auroc,0.7234580226499859,507,169,74
+fixed,pooled/task-weighted,POOLED,rankef_s43,pair_accuracy,0.6486486486486487,507,169,74
+fixed,pooled/task-weighted,POOLED,rankef_s43,top1_accuracy,0.5562130177514792,507,169,74
+fixed,pooled/task-weighted,POOLED,rankef_s44,auroc,0.7413346644619848,507,169,74
+fixed,pooled/task-weighted,POOLED,rankef_s44,pair_accuracy,0.5337837837837838,507,169,74
+fixed,pooled/task-weighted,POOLED,rankef_s44,top1_accuracy,0.4911242603550296,507,169,74
+fixed,pooled/task-weighted,POOLED,codescore_nl_s42,auroc,0.749828409197267,507,169,74
+fixed,pooled/task-weighted,POOLED,codescore_nl_s42,pair_accuracy,0.6283783783783784,507,169,74
+fixed,pooled/task-weighted,POOLED,codescore_nl_s42,top1_accuracy,0.5355029585798816,507,169,74
+fixed,pooled/task-weighted,POOLED,codescore_nl_s43,auroc,0.7267806445574517,507,169,74
+fixed,pooled/task-weighted,POOLED,codescore_nl_s43,pair_accuracy,0.4966216216216216,507,169,74
+fixed,pooled/task-weighted,POOLED,codescore_nl_s43,top1_accuracy,0.4773175542406312,507,169,74
+fixed,pooled/task-weighted,POOLED,codescore_nl_s44,auroc,0.7349156085233831,507,169,74
+fixed,pooled/task-weighted,POOLED,codescore_nl_s44,pair_accuracy,0.5675675675675675,507,169,74
+fixed,pooled/task-weighted,POOLED,codescore_nl_s44,top1_accuracy,0.5197238658777121,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_DeepSeek_inputs,auroc,0.6655695254734346,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_DeepSeek_inputs,pair_accuracy,0.6655405405405406,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_DeepSeek_inputs,top1_accuracy,0.5453648915187377,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_DeepSeek_trace,auroc,0.7285901475680904,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_DeepSeek_trace,pair_accuracy,0.7804054054054054,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_DeepSeek_trace,top1_accuracy,0.5788954635108481,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_DeepSeek,auroc,0.653261785168315,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_DeepSeek,pair_accuracy,0.668918918918919,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_DeepSeek,top1_accuracy,0.5404339250493098,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_Llama_inputs,auroc,0.5453623685770442,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_Llama_inputs,pair_accuracy,0.5101351351351351,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_Llama_inputs,top1_accuracy,0.47830374753451665,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_Llama_trace,auroc,0.6339578198608554,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_Llama_trace,pair_accuracy,0.6047297297297297,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_Llama_trace,top1_accuracy,0.5088757396449705,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_Llama,auroc,0.546142326771285,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_Llama,pair_accuracy,0.5337837837837838,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_Llama,top1_accuracy,0.4871794871794872,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_Qwen_inputs,auroc,0.5559853991826038,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_Qwen_inputs,pair_accuracy,0.5641891891891891,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_Qwen_inputs,top1_accuracy,0.5029585798816569,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_Qwen_trace,auroc,0.6732365145228216,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_Qwen_trace,pair_accuracy,0.6655405405405406,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_Qwen_trace,top1_accuracy,0.5335305719921104,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_Qwen,auroc,0.5845708670015287,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_Qwen,pair_accuracy,0.5641891891891891,507,169,74
+fixed,pooled/task-weighted,POOLED,codejudge_Qwen,top1_accuracy,0.4990138067061144,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_DeepSeek_inputs,auroc,0.6868623841762082,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_DeepSeek_inputs,pair_accuracy,0.7128378378378378,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_DeepSeek_inputs,top1_accuracy,0.5562130177514795,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_DeepSeek_trace,auroc,0.7036080866065579,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_DeepSeek_trace,pair_accuracy,0.7263513513513513,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_DeepSeek_trace,top1_accuracy,0.5650887573964498,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_DeepSeek,auroc,0.64712351417964,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_DeepSeek,pair_accuracy,0.652027027027027,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_DeepSeek,top1_accuracy,0.5305719921104537,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_Llama_inputs,auroc,0.5716547593049013,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_Llama_inputs,pair_accuracy,0.581081081081081,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_Llama_inputs,top1_accuracy,0.5069033530571992,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_Llama_trace,auroc,0.6046235921754594,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_Llama_trace,pair_accuracy,0.5878378378378378,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_Llama_trace,top1_accuracy,0.5147928994082841,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_Llama,auroc,0.545471562724238,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_Llama,pair_accuracy,0.5675675675675675,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_Llama,top1_accuracy,0.49802761341222884,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_Qwen_inputs,auroc,0.6381305962000436,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_Qwen_inputs,pair_accuracy,0.5675675675675675,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_Qwen_inputs,top1_accuracy,0.4990138067061146,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_Qwen_trace,auroc,0.7016425919570711,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_Qwen_trace,pair_accuracy,0.6858108108108109,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_Qwen_trace,top1_accuracy,0.5443786982248521,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_Qwen,auroc,0.5665460331326241,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_Qwen,pair_accuracy,0.5236486486486487,507,169,74
+fixed,pooled/task-weighted,POOLED,icescore_Qwen,top1_accuracy,0.4832347140039448,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_DeepSeek_inputs,auroc,0.6930864505662496,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_DeepSeek_inputs,pair_accuracy,0.7027027027027027,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_DeepSeek_inputs,top1_accuracy,0.5611439842209075,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_DeepSeek_trace,auroc,0.7193242442205098,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_DeepSeek_trace,pair_accuracy,0.7398648648648649,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_DeepSeek_trace,top1_accuracy,0.5710059171597633,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_DeepSeek,auroc,0.6729167316631829,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_DeepSeek,pair_accuracy,0.6790540540540541,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_DeepSeek,top1_accuracy,0.5483234714003945,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_Llama_inputs,auroc,0.5211914641375223,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_Llama_inputs,pair_accuracy,0.5371621621621622,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_Llama_inputs,top1_accuracy,0.48717948717948717,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_Llama_trace,auroc,0.6478410757183415,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_Llama_trace,pair_accuracy,0.6317567567567568,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_Llama_trace,top1_accuracy,0.5216962524654831,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_Llama,auroc,0.527610520076124,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_Llama,pair_accuracy,0.5337837837837838,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_Llama,top1_accuracy,0.48520710059171596,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_Qwen_inputs,auroc,0.5535363304526877,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_Qwen_inputs,pair_accuracy,0.5472972972972973,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_Qwen_inputs,top1_accuracy,0.4921104536489152,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_Qwen_trace,auroc,0.6377328175209809,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_Qwen_trace,pair_accuracy,0.6013513513513513,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_Qwen_trace,top1_accuracy,0.5108481262327417,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_Qwen,auroc,0.5503619006021278,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_Qwen,pair_accuracy,0.5472972972972973,507,169,74
+fixed,pooled/task-weighted,POOLED,vanilla_Qwen,top1_accuracy,0.49112426035502965,507,169,74
+fixed,pooled/task-weighted,POOLED,diting_1p5b,auroc,0.746022213209372,507,169,74
+fixed,pooled/task-weighted,POOLED,diting_1p5b,pair_accuracy,0.5641891891891891,507,169,74
+fixed,pooled/task-weighted,POOLED,diting_1p5b,top1_accuracy,0.4881656804733729,507,169,74
+fixed,pooled/task-weighted,POOLED,diting_7b,auroc,0.7455152403831155,507,169,74
+fixed,pooled/task-weighted,POOLED,diting_7b,pair_accuracy,0.7128378378378378,507,169,74
+fixed,pooled/task-weighted,POOLED,diting_7b,top1_accuracy,0.5522682445759369,507,169,74
+external,benchmark,LiveCodeBench,Generator prior,auroc,0.7482150490811718,1833,611,328
+external,benchmark,LiveCodeBench,Generator prior,pair_accuracy,0.9664634146341463,1833,611,328
+external,benchmark,LiveCodeBench,Generator prior,top1_accuracy,0.6399345335515548,1833,611,328
+external,benchmark,LiveCodeBench,M2,auroc,0.7482150490811718,1833,611,328
+external,benchmark,LiveCodeBench,M2,pair_accuracy,0.9664634146341463,1833,611,328
+external,benchmark,LiveCodeBench,M2,top1_accuracy,0.6399345335515548,1833,611,328
+external,benchmark,LiveCodeBench,M3,auroc,0.8431838638843825,1833,611,328
+external,benchmark,LiveCodeBench,M3,pair_accuracy,0.975609756097561,1833,611,328
+external,benchmark,LiveCodeBench,M3,top1_accuracy,0.6415711947626841,1833,611,328
+external,benchmark,LiveCodeBench,orig_s42,auroc,0.6751814157999687,1833,611,328
+external,benchmark,LiveCodeBench,orig_s42,pair_accuracy,0.5548780487804879,1833,611,328
+external,benchmark,LiveCodeBench,orig_s42,top1_accuracy,0.34206219312602293,1833,611,328
+external,benchmark,LiveCodeBench,orig_s43,auroc,0.6103669205912575,1833,611,328
+external,benchmark,LiveCodeBench,orig_s43,pair_accuracy,0.5685975609756098,1833,611,328
+external,benchmark,LiveCodeBench,orig_s43,top1_accuracy,0.36333878887070375,1833,611,328
+external,benchmark,LiveCodeBench,orig_s44,auroc,0.6063190847031896,1833,611,328
+external,benchmark,LiveCodeBench,orig_s44,pair_accuracy,0.5655487804878049,1833,611,328
+external,benchmark,LiveCodeBench,orig_s44,top1_accuracy,0.35842880523731585,1833,611,328
+external,benchmark,LiveCodeBench,notrace_s42,auroc,0.5593952541148794,1833,611,328
+external,benchmark,LiveCodeBench,notrace_s42,pair_accuracy,0.4603658536585366,1833,611,328
+external,benchmark,LiveCodeBench,notrace_s42,top1_accuracy,0.30551009274413554,1833,611,328
+external,benchmark,LiveCodeBench,notrace_s43,auroc,0.5822856399404176,1833,611,328
+external,benchmark,LiveCodeBench,notrace_s43,pair_accuracy,0.4954268292682927,1833,611,328
+external,benchmark,LiveCodeBench,notrace_s43,top1_accuracy,0.3341516639388982,1833,611,328
+external,benchmark,LiveCodeBench,notrace_s44,auroc,0.5948433571149777,1833,611,328
+external,benchmark,LiveCodeBench,notrace_s44,pair_accuracy,0.47103658536585363,1833,611,328
+external,benchmark,LiveCodeBench,notrace_s44,top1_accuracy,0.3169667212220406,1833,611,328
+external,benchmark,LiveCodeBench,alltests_b510_s42,auroc,0.6764725015333718,1833,611,328
+external,benchmark,LiveCodeBench,alltests_b510_s42,pair_accuracy,0.7339939024390244,1833,611,328
+external,benchmark,LiveCodeBench,alltests_b510_s42,top1_accuracy,0.46890343698854337,1833,611,328
+external,benchmark,LiveCodeBench,alltests_b510_s43,auroc,0.7222546007790325,1833,611,328
+external,benchmark,LiveCodeBench,alltests_b510_s43,pair_accuracy,0.7065548780487805,1833,611,328
+external,benchmark,LiveCodeBench,alltests_b510_s43,top1_accuracy,0.4459901800327332,1833,611,328
+external,benchmark,LiveCodeBench,alltests_b510_s44,auroc,0.6782249263848803,1833,611,328
+external,benchmark,LiveCodeBench,alltests_b510_s44,pair_accuracy,0.7370426829268293,1833,611,328
+external,benchmark,LiveCodeBench,alltests_b510_s44,top1_accuracy,0.47381342062193127,1833,611,328
+external,benchmark,LiveCodeBench,lever_s42,auroc,0.7108684858252726,1833,611,328
+external,benchmark,LiveCodeBench,lever_s42,pair_accuracy,0.6859756097560976,1833,611,328
+external,benchmark,LiveCodeBench,lever_s42,top1_accuracy,0.44080741953082386,1833,611,328
+external,benchmark,LiveCodeBench,lever_s43,auroc,0.7512924133279876,1833,611,328
+external,benchmark,LiveCodeBench,lever_s43,pair_accuracy,0.6775914634146342,1833,611,328
+external,benchmark,LiveCodeBench,lever_s43,top1_accuracy,0.4328968903436989,1833,611,328
+external,benchmark,LiveCodeBench,lever_s44,auroc,0.7004136784725228,1833,611,328
+external,benchmark,LiveCodeBench,lever_s44,pair_accuracy,0.5975609756097561,1833,611,328
+external,benchmark,LiveCodeBench,lever_s44,top1_accuracy,0.39689034369885434,1833,611,328
+external,benchmark,LiveCodeBench,openia_s42,auroc,0.8116793805974707,1833,611,328
+external,benchmark,LiveCodeBench,openia_s42,pair_accuracy,0.7164634146341463,1833,611,328
+external,benchmark,LiveCodeBench,openia_s42,top1_accuracy,0.4353518821603928,1833,611,328
+external,benchmark,LiveCodeBench,openia_s43,auroc,0.8893635777080938,1833,611,328
+external,benchmark,LiveCodeBench,openia_s43,pair_accuracy,0.8871951219512195,1833,611,328
+external,benchmark,LiveCodeBench,openia_s43,top1_accuracy,0.5891980360065466,1833,611,328
+external,benchmark,LiveCodeBench,openia_s44,auroc,0.8237007495599024,1833,611,328
+external,benchmark,LiveCodeBench,openia_s44,pair_accuracy,0.7271341463414634,1833,611,328
+external,benchmark,LiveCodeBench,openia_s44,top1_accuracy,0.4238952536824877,1833,611,328
+external,benchmark,LiveCodeBench,rankef_s42,auroc,0.6389599889544131,1833,611,328
+external,benchmark,LiveCodeBench,rankef_s42,pair_accuracy,0.29115853658536583,1833,611,328
+external,benchmark,LiveCodeBench,rankef_s42,top1_accuracy,0.2160392798690671,1833,611,328
+external,benchmark,LiveCodeBench,rankef_s43,auroc,0.5893617190756756,1833,611,328
+external,benchmark,LiveCodeBench,rankef_s43,pair_accuracy,0.5426829268292683,1833,611,328
+external,benchmark,LiveCodeBench,rankef_s43,top1_accuracy,0.37315875613747956,1833,611,328
+external,benchmark,LiveCodeBench,rankef_s44,auroc,0.5576939416548732,1833,611,328
+external,benchmark,LiveCodeBench,rankef_s44,pair_accuracy,0.4695121951219512,1833,611,328
+external,benchmark,LiveCodeBench,rankef_s44,top1_accuracy,0.32733224222585927,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_DeepSeek_inputs,auroc,0.9000772660048165,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_DeepSeek_inputs,pair_accuracy,0.9016768292682927,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_DeepSeek_inputs,top1_accuracy,0.5736497545008183,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_DeepSeek_trace,auroc,0.8900227284192862,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_DeepSeek_trace,pair_accuracy,0.9100609756097561,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_DeepSeek_trace,top1_accuracy,0.5785597381342062,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_DeepSeek,auroc,0.8899882109600898,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_DeepSeek,pair_accuracy,0.9115853658536586,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_DeepSeek,top1_accuracy,0.5851063829787234,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_Llama_inputs,auroc,0.6007631013671569,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_Llama_inputs,pair_accuracy,0.5266768292682927,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_Llama_inputs,top1_accuracy,0.3527004909983634,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_Llama_trace,auroc,0.6237105737598275,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_Llama_trace,pair_accuracy,0.5487804878048781,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_Llama_trace,top1_accuracy,0.3717948717948721,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_Llama,auroc,0.576685845983097,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_Llama,pair_accuracy,0.506859756097561,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_Llama,top1_accuracy,0.33987997817785076,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_Qwen_inputs,auroc,0.7027548915222465,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_Qwen_inputs,pair_accuracy,0.6120426829268293,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_Qwen_inputs,top1_accuracy,0.39388979814511754,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_Qwen_trace,auroc,0.7587501759062825,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_Qwen_trace,pair_accuracy,0.6707317073170732,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_Qwen_trace,top1_accuracy,0.42498636115657407,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_Qwen,auroc,0.7095143393491069,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_Qwen,pair_accuracy,0.6112804878048781,1833,611,328
+external,benchmark,LiveCodeBench,codejudge_Qwen,top1_accuracy,0.393071467539553,1833,611,328
+external,benchmark,LiveCodeBench,icescore_DeepSeek_inputs,auroc,0.8574455487081177,1833,611,328
+external,benchmark,LiveCodeBench,icescore_DeepSeek_inputs,pair_accuracy,0.8628048780487805,1833,611,328
+external,benchmark,LiveCodeBench,icescore_DeepSeek_inputs,top1_accuracy,0.5553737043098745,1833,611,328
+external,benchmark,LiveCodeBench,icescore_DeepSeek_trace,auroc,0.8547272987964027,1833,611,328
+external,benchmark,LiveCodeBench,icescore_DeepSeek_trace,pair_accuracy,0.8650914634146342,1833,611,328
+external,benchmark,LiveCodeBench,icescore_DeepSeek_trace,top1_accuracy,0.5572831423895253,1833,611,328
+external,benchmark,LiveCodeBench,icescore_DeepSeek,auroc,0.8538537415598174,1833,611,328
+external,benchmark,LiveCodeBench,icescore_DeepSeek,pair_accuracy,0.8574695121951219,1833,611,328
+external,benchmark,LiveCodeBench,icescore_DeepSeek,top1_accuracy,0.557010365521004,1833,611,328
+external,benchmark,LiveCodeBench,icescore_Llama_inputs,auroc,0.6216143019109397,1833,611,328
+external,benchmark,LiveCodeBench,icescore_Llama_inputs,pair_accuracy,0.541920731707317,1833,611,328
+external,benchmark,LiveCodeBench,icescore_Llama_inputs,top1_accuracy,0.35842880523731596,1833,611,328
+external,benchmark,LiveCodeBench,icescore_Llama_trace,auroc,0.6844141723377082,1833,611,328
+external,benchmark,LiveCodeBench,icescore_Llama_trace,pair_accuracy,0.5739329268292683,1833,611,328
+external,benchmark,LiveCodeBench,icescore_Llama_trace,top1_accuracy,0.38134206219312616,1833,611,328
+external,benchmark,LiveCodeBench,icescore_Llama,auroc,0.5933172871401223,1833,611,328
+external,benchmark,LiveCodeBench,icescore_Llama,pair_accuracy,0.5472560975609756,1833,611,328
+external,benchmark,LiveCodeBench,icescore_Llama,top1_accuracy,0.355973813420622,1833,611,328
+external,benchmark,LiveCodeBench,icescore_Qwen_inputs,auroc,0.7611544496987688,1833,611,328
+external,benchmark,LiveCodeBench,icescore_Qwen_inputs,pair_accuracy,0.6570121951219512,1833,611,328
+external,benchmark,LiveCodeBench,icescore_Qwen_inputs,top1_accuracy,0.41134751773049655,1833,611,328
+external,benchmark,LiveCodeBench,icescore_Qwen_trace,auroc,0.8331366280690667,1833,611,328
+external,benchmark,LiveCodeBench,icescore_Qwen_trace,pair_accuracy,0.7446646341463414,1833,611,328
+external,benchmark,LiveCodeBench,icescore_Qwen_trace,top1_accuracy,0.46208401527550463,1833,611,328
+external,benchmark,LiveCodeBench,icescore_Qwen,auroc,0.7627495545920169,1833,611,328
+external,benchmark,LiveCodeBench,icescore_Qwen,pair_accuracy,0.6676829268292683,1833,611,328
+external,benchmark,LiveCodeBench,icescore_Qwen,top1_accuracy,0.41816693944353517,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_DeepSeek_inputs,auroc,0.9176971013299843,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_DeepSeek_inputs,pair_accuracy,0.9283536585365854,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_DeepSeek_inputs,top1_accuracy,0.599836333878887,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_DeepSeek_trace,auroc,0.9176539545059887,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_DeepSeek_trace,pair_accuracy,0.9321646341463414,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_DeepSeek_trace,top1_accuracy,0.5973813420621931,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_DeepSeek,auroc,0.9193034907772004,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_DeepSeek,pair_accuracy,0.9314024390243902,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_DeepSeek,top1_accuracy,0.6012002182214947,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_Llama_inputs,auroc,0.6325231466115804,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_Llama_inputs,pair_accuracy,0.5464939024390244,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_Llama_inputs,top1_accuracy,0.3617021276595745,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_Llama_trace,auroc,0.7223355840486856,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_Llama_trace,pair_accuracy,0.5762195121951219,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_Llama_trace,top1_accuracy,0.38052373158756186,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_Llama,auroc,0.5875156988059614,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_Llama,pair_accuracy,0.53125,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_Llama,top1_accuracy,0.3537915984724498,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_Qwen_inputs,auroc,0.6597262234447894,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_Qwen_inputs,pair_accuracy,0.6227134146341463,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_Qwen_inputs,top1_accuracy,0.39470812875068206,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_Qwen_trace,auroc,0.7523246181174178,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_Qwen_trace,pair_accuracy,0.6928353658536586,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_Qwen_trace,top1_accuracy,0.4372613202400436,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_Qwen,auroc,0.6751342861922197,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_Qwen,pair_accuracy,0.6349085365853658,1833,611,328
+external,benchmark,LiveCodeBench,vanilla_Qwen,top1_accuracy,0.4009819967266777,1833,611,328
+external,benchmark,LiveCodeBench,diting_1p5b,auroc,0.8281833726743861,1833,611,328
+external,benchmark,LiveCodeBench,diting_1p5b,pair_accuracy,0.6875,1833,611,328
+external,benchmark,LiveCodeBench,diting_1p5b,top1_accuracy,0.4424440807419531,1833,611,328
+external,benchmark,LiveCodeBench,diting_7b,auroc,0.9059472254600779,1833,611,328
+external,benchmark,LiveCodeBench,diting_7b,pair_accuracy,0.8635670731707317,1833,611,328
+external,benchmark,LiveCodeBench,diting_7b,top1_accuracy,0.5567375886524821,1833,611,328
+external,equal-benchmark macro,MACRO,Generator prior,auroc,0.7482150490811718,1833,611,328
+external,equal-benchmark macro,MACRO,Generator prior,pair_accuracy,0.9664634146341463,1833,611,328
+external,equal-benchmark macro,MACRO,Generator prior,top1_accuracy,0.6399345335515548,1833,611,328
+external,equal-benchmark macro,MACRO,M2,auroc,0.7482150490811718,1833,611,328
+external,equal-benchmark macro,MACRO,M2,pair_accuracy,0.9664634146341463,1833,611,328
+external,equal-benchmark macro,MACRO,M2,top1_accuracy,0.6399345335515548,1833,611,328
+external,equal-benchmark macro,MACRO,M3,auroc,0.8431838638843825,1833,611,328
+external,equal-benchmark macro,MACRO,M3,pair_accuracy,0.975609756097561,1833,611,328
+external,equal-benchmark macro,MACRO,M3,top1_accuracy,0.6415711947626841,1833,611,328
+external,equal-benchmark macro,MACRO,orig_s42,auroc,0.6751814157999687,1833,611,328
+external,equal-benchmark macro,MACRO,orig_s42,pair_accuracy,0.5548780487804879,1833,611,328
+external,equal-benchmark macro,MACRO,orig_s42,top1_accuracy,0.34206219312602293,1833,611,328
+external,equal-benchmark macro,MACRO,orig_s43,auroc,0.6103669205912575,1833,611,328
+external,equal-benchmark macro,MACRO,orig_s43,pair_accuracy,0.5685975609756098,1833,611,328
+external,equal-benchmark macro,MACRO,orig_s43,top1_accuracy,0.36333878887070375,1833,611,328
+external,equal-benchmark macro,MACRO,orig_s44,auroc,0.6063190847031896,1833,611,328
+external,equal-benchmark macro,MACRO,orig_s44,pair_accuracy,0.5655487804878049,1833,611,328
+external,equal-benchmark macro,MACRO,orig_s44,top1_accuracy,0.35842880523731585,1833,611,328
+external,equal-benchmark macro,MACRO,notrace_s42,auroc,0.5593952541148794,1833,611,328
+external,equal-benchmark macro,MACRO,notrace_s42,pair_accuracy,0.4603658536585366,1833,611,328
+external,equal-benchmark macro,MACRO,notrace_s42,top1_accuracy,0.30551009274413554,1833,611,328
+external,equal-benchmark macro,MACRO,notrace_s43,auroc,0.5822856399404176,1833,611,328
+external,equal-benchmark macro,MACRO,notrace_s43,pair_accuracy,0.4954268292682927,1833,611,328
+external,equal-benchmark macro,MACRO,notrace_s43,top1_accuracy,0.3341516639388982,1833,611,328
+external,equal-benchmark macro,MACRO,notrace_s44,auroc,0.5948433571149777,1833,611,328
+external,equal-benchmark macro,MACRO,notrace_s44,pair_accuracy,0.47103658536585363,1833,611,328
+external,equal-benchmark macro,MACRO,notrace_s44,top1_accuracy,0.3169667212220406,1833,611,328
+external,equal-benchmark macro,MACRO,alltests_b510_s42,auroc,0.6764725015333718,1833,611,328
+external,equal-benchmark macro,MACRO,alltests_b510_s42,pair_accuracy,0.7339939024390244,1833,611,328
+external,equal-benchmark macro,MACRO,alltests_b510_s42,top1_accuracy,0.46890343698854337,1833,611,328
+external,equal-benchmark macro,MACRO,alltests_b510_s43,auroc,0.7222546007790325,1833,611,328
+external,equal-benchmark macro,MACRO,alltests_b510_s43,pair_accuracy,0.7065548780487805,1833,611,328
+external,equal-benchmark macro,MACRO,alltests_b510_s43,top1_accuracy,0.4459901800327332,1833,611,328
+external,equal-benchmark macro,MACRO,alltests_b510_s44,auroc,0.6782249263848803,1833,611,328
+external,equal-benchmark macro,MACRO,alltests_b510_s44,pair_accuracy,0.7370426829268293,1833,611,328
+external,equal-benchmark macro,MACRO,alltests_b510_s44,top1_accuracy,0.47381342062193127,1833,611,328
+external,equal-benchmark macro,MACRO,lever_s42,auroc,0.7108684858252726,1833,611,328
+external,equal-benchmark macro,MACRO,lever_s42,pair_accuracy,0.6859756097560976,1833,611,328
+external,equal-benchmark macro,MACRO,lever_s42,top1_accuracy,0.44080741953082386,1833,611,328
+external,equal-benchmark macro,MACRO,lever_s43,auroc,0.7512924133279876,1833,611,328
+external,equal-benchmark macro,MACRO,lever_s43,pair_accuracy,0.6775914634146342,1833,611,328
+external,equal-benchmark macro,MACRO,lever_s43,top1_accuracy,0.4328968903436989,1833,611,328
+external,equal-benchmark macro,MACRO,lever_s44,auroc,0.7004136784725228,1833,611,328
+external,equal-benchmark macro,MACRO,lever_s44,pair_accuracy,0.5975609756097561,1833,611,328
+external,equal-benchmark macro,MACRO,lever_s44,top1_accuracy,0.39689034369885434,1833,611,328
+external,equal-benchmark macro,MACRO,openia_s42,auroc,0.8116793805974707,1833,611,328
+external,equal-benchmark macro,MACRO,openia_s42,pair_accuracy,0.7164634146341463,1833,611,328
+external,equal-benchmark macro,MACRO,openia_s42,top1_accuracy,0.4353518821603928,1833,611,328
+external,equal-benchmark macro,MACRO,openia_s43,auroc,0.8893635777080938,1833,611,328
+external,equal-benchmark macro,MACRO,openia_s43,pair_accuracy,0.8871951219512195,1833,611,328
+external,equal-benchmark macro,MACRO,openia_s43,top1_accuracy,0.5891980360065466,1833,611,328
+external,equal-benchmark macro,MACRO,openia_s44,auroc,0.8237007495599024,1833,611,328
+external,equal-benchmark macro,MACRO,openia_s44,pair_accuracy,0.7271341463414634,1833,611,328
+external,equal-benchmark macro,MACRO,openia_s44,top1_accuracy,0.4238952536824877,1833,611,328
+external,equal-benchmark macro,MACRO,rankef_s42,auroc,0.6389599889544131,1833,611,328
+external,equal-benchmark macro,MACRO,rankef_s42,pair_accuracy,0.29115853658536583,1833,611,328
+external,equal-benchmark macro,MACRO,rankef_s42,top1_accuracy,0.2160392798690671,1833,611,328
+external,equal-benchmark macro,MACRO,rankef_s43,auroc,0.5893617190756756,1833,611,328
+external,equal-benchmark macro,MACRO,rankef_s43,pair_accuracy,0.5426829268292683,1833,611,328
+external,equal-benchmark macro,MACRO,rankef_s43,top1_accuracy,0.37315875613747956,1833,611,328
+external,equal-benchmark macro,MACRO,rankef_s44,auroc,0.5576939416548732,1833,611,328
+external,equal-benchmark macro,MACRO,rankef_s44,pair_accuracy,0.4695121951219512,1833,611,328
+external,equal-benchmark macro,MACRO,rankef_s44,top1_accuracy,0.32733224222585927,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_DeepSeek_inputs,auroc,0.9000772660048165,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_DeepSeek_inputs,pair_accuracy,0.9016768292682927,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_DeepSeek_inputs,top1_accuracy,0.5736497545008183,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_DeepSeek_trace,auroc,0.8900227284192862,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_DeepSeek_trace,pair_accuracy,0.9100609756097561,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_DeepSeek_trace,top1_accuracy,0.5785597381342062,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_DeepSeek,auroc,0.8899882109600898,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_DeepSeek,pair_accuracy,0.9115853658536586,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_DeepSeek,top1_accuracy,0.5851063829787234,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_Llama_inputs,auroc,0.6007631013671569,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_Llama_inputs,pair_accuracy,0.5266768292682927,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_Llama_inputs,top1_accuracy,0.3527004909983634,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_Llama_trace,auroc,0.6237105737598275,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_Llama_trace,pair_accuracy,0.5487804878048781,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_Llama_trace,top1_accuracy,0.3717948717948721,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_Llama,auroc,0.576685845983097,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_Llama,pair_accuracy,0.506859756097561,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_Llama,top1_accuracy,0.33987997817785076,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_Qwen_inputs,auroc,0.7027548915222465,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_Qwen_inputs,pair_accuracy,0.6120426829268293,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_Qwen_inputs,top1_accuracy,0.39388979814511754,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_Qwen_trace,auroc,0.7587501759062825,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_Qwen_trace,pair_accuracy,0.6707317073170732,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_Qwen_trace,top1_accuracy,0.42498636115657407,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_Qwen,auroc,0.7095143393491069,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_Qwen,pair_accuracy,0.6112804878048781,1833,611,328
+external,equal-benchmark macro,MACRO,codejudge_Qwen,top1_accuracy,0.393071467539553,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_DeepSeek_inputs,auroc,0.8574455487081177,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_DeepSeek_inputs,pair_accuracy,0.8628048780487805,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_DeepSeek_inputs,top1_accuracy,0.5553737043098745,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_DeepSeek_trace,auroc,0.8547272987964027,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_DeepSeek_trace,pair_accuracy,0.8650914634146342,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_DeepSeek_trace,top1_accuracy,0.5572831423895253,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_DeepSeek,auroc,0.8538537415598174,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_DeepSeek,pair_accuracy,0.8574695121951219,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_DeepSeek,top1_accuracy,0.557010365521004,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_Llama_inputs,auroc,0.6216143019109397,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_Llama_inputs,pair_accuracy,0.541920731707317,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_Llama_inputs,top1_accuracy,0.35842880523731596,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_Llama_trace,auroc,0.6844141723377082,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_Llama_trace,pair_accuracy,0.5739329268292683,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_Llama_trace,top1_accuracy,0.38134206219312616,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_Llama,auroc,0.5933172871401223,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_Llama,pair_accuracy,0.5472560975609756,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_Llama,top1_accuracy,0.355973813420622,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_Qwen_inputs,auroc,0.7611544496987688,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_Qwen_inputs,pair_accuracy,0.6570121951219512,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_Qwen_inputs,top1_accuracy,0.41134751773049655,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_Qwen_trace,auroc,0.8331366280690667,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_Qwen_trace,pair_accuracy,0.7446646341463414,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_Qwen_trace,top1_accuracy,0.46208401527550463,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_Qwen,auroc,0.7627495545920169,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_Qwen,pair_accuracy,0.6676829268292683,1833,611,328
+external,equal-benchmark macro,MACRO,icescore_Qwen,top1_accuracy,0.41816693944353517,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_DeepSeek_inputs,auroc,0.9176971013299843,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_DeepSeek_inputs,pair_accuracy,0.9283536585365854,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_DeepSeek_inputs,top1_accuracy,0.599836333878887,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_DeepSeek_trace,auroc,0.9176539545059887,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_DeepSeek_trace,pair_accuracy,0.9321646341463414,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_DeepSeek_trace,top1_accuracy,0.5973813420621931,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_DeepSeek,auroc,0.9193034907772004,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_DeepSeek,pair_accuracy,0.9314024390243902,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_DeepSeek,top1_accuracy,0.6012002182214947,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_Llama_inputs,auroc,0.6325231466115804,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_Llama_inputs,pair_accuracy,0.5464939024390244,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_Llama_inputs,top1_accuracy,0.3617021276595745,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_Llama_trace,auroc,0.7223355840486856,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_Llama_trace,pair_accuracy,0.5762195121951219,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_Llama_trace,top1_accuracy,0.38052373158756186,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_Llama,auroc,0.5875156988059614,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_Llama,pair_accuracy,0.53125,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_Llama,top1_accuracy,0.3537915984724498,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_Qwen_inputs,auroc,0.6597262234447894,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_Qwen_inputs,pair_accuracy,0.6227134146341463,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_Qwen_inputs,top1_accuracy,0.39470812875068206,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_Qwen_trace,auroc,0.7523246181174178,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_Qwen_trace,pair_accuracy,0.6928353658536586,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_Qwen_trace,top1_accuracy,0.4372613202400436,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_Qwen,auroc,0.6751342861922197,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_Qwen,pair_accuracy,0.6349085365853658,1833,611,328
+external,equal-benchmark macro,MACRO,vanilla_Qwen,top1_accuracy,0.4009819967266777,1833,611,328
+external,equal-benchmark macro,MACRO,diting_1p5b,auroc,0.8281833726743861,1833,611,328
+external,equal-benchmark macro,MACRO,diting_1p5b,pair_accuracy,0.6875,1833,611,328
+external,equal-benchmark macro,MACRO,diting_1p5b,top1_accuracy,0.4424440807419531,1833,611,328
+external,equal-benchmark macro,MACRO,diting_7b,auroc,0.9059472254600779,1833,611,328
+external,equal-benchmark macro,MACRO,diting_7b,pair_accuracy,0.8635670731707317,1833,611,328
+external,equal-benchmark macro,MACRO,diting_7b,top1_accuracy,0.5567375886524821,1833,611,328
+external,pooled/task-weighted,POOLED,Generator prior,auroc,0.7482150490811718,1833,611,328
+external,pooled/task-weighted,POOLED,Generator prior,pair_accuracy,0.9664634146341463,1833,611,328
+external,pooled/task-weighted,POOLED,Generator prior,top1_accuracy,0.6399345335515548,1833,611,328
+external,pooled/task-weighted,POOLED,M2,auroc,0.7482150490811718,1833,611,328
+external,pooled/task-weighted,POOLED,M2,pair_accuracy,0.9664634146341463,1833,611,328
+external,pooled/task-weighted,POOLED,M2,top1_accuracy,0.6399345335515548,1833,611,328
+external,pooled/task-weighted,POOLED,M3,auroc,0.8431838638843825,1833,611,328
+external,pooled/task-weighted,POOLED,M3,pair_accuracy,0.975609756097561,1833,611,328
+external,pooled/task-weighted,POOLED,M3,top1_accuracy,0.6415711947626841,1833,611,328
+external,pooled/task-weighted,POOLED,orig_s42,auroc,0.6751814157999687,1833,611,328
+external,pooled/task-weighted,POOLED,orig_s42,pair_accuracy,0.5548780487804879,1833,611,328
+external,pooled/task-weighted,POOLED,orig_s42,top1_accuracy,0.34206219312602293,1833,611,328
+external,pooled/task-weighted,POOLED,orig_s43,auroc,0.6103669205912575,1833,611,328
+external,pooled/task-weighted,POOLED,orig_s43,pair_accuracy,0.5685975609756098,1833,611,328
+external,pooled/task-weighted,POOLED,orig_s43,top1_accuracy,0.36333878887070375,1833,611,328
+external,pooled/task-weighted,POOLED,orig_s44,auroc,0.6063190847031896,1833,611,328
+external,pooled/task-weighted,POOLED,orig_s44,pair_accuracy,0.5655487804878049,1833,611,328
+external,pooled/task-weighted,POOLED,orig_s44,top1_accuracy,0.35842880523731585,1833,611,328
+external,pooled/task-weighted,POOLED,notrace_s42,auroc,0.5593952541148794,1833,611,328
+external,pooled/task-weighted,POOLED,notrace_s42,pair_accuracy,0.4603658536585366,1833,611,328
+external,pooled/task-weighted,POOLED,notrace_s42,top1_accuracy,0.30551009274413554,1833,611,328
+external,pooled/task-weighted,POOLED,notrace_s43,auroc,0.5822856399404176,1833,611,328
+external,pooled/task-weighted,POOLED,notrace_s43,pair_accuracy,0.4954268292682927,1833,611,328
+external,pooled/task-weighted,POOLED,notrace_s43,top1_accuracy,0.3341516639388982,1833,611,328
+external,pooled/task-weighted,POOLED,notrace_s44,auroc,0.5948433571149777,1833,611,328
+external,pooled/task-weighted,POOLED,notrace_s44,pair_accuracy,0.47103658536585363,1833,611,328
+external,pooled/task-weighted,POOLED,notrace_s44,top1_accuracy,0.3169667212220406,1833,611,328
+external,pooled/task-weighted,POOLED,alltests_b510_s42,auroc,0.6764725015333718,1833,611,328
+external,pooled/task-weighted,POOLED,alltests_b510_s42,pair_accuracy,0.7339939024390244,1833,611,328
+external,pooled/task-weighted,POOLED,alltests_b510_s42,top1_accuracy,0.46890343698854337,1833,611,328
+external,pooled/task-weighted,POOLED,alltests_b510_s43,auroc,0.7222546007790325,1833,611,328
+external,pooled/task-weighted,POOLED,alltests_b510_s43,pair_accuracy,0.7065548780487805,1833,611,328
+external,pooled/task-weighted,POOLED,alltests_b510_s43,top1_accuracy,0.4459901800327332,1833,611,328
+external,pooled/task-weighted,POOLED,alltests_b510_s44,auroc,0.6782249263848803,1833,611,328
+external,pooled/task-weighted,POOLED,alltests_b510_s44,pair_accuracy,0.7370426829268293,1833,611,328
+external,pooled/task-weighted,POOLED,alltests_b510_s44,top1_accuracy,0.47381342062193127,1833,611,328
+external,pooled/task-weighted,POOLED,lever_s42,auroc,0.7108684858252726,1833,611,328
+external,pooled/task-weighted,POOLED,lever_s42,pair_accuracy,0.6859756097560976,1833,611,328
+external,pooled/task-weighted,POOLED,lever_s42,top1_accuracy,0.44080741953082386,1833,611,328
+external,pooled/task-weighted,POOLED,lever_s43,auroc,0.7512924133279876,1833,611,328
+external,pooled/task-weighted,POOLED,lever_s43,pair_accuracy,0.6775914634146342,1833,611,328
+external,pooled/task-weighted,POOLED,lever_s43,top1_accuracy,0.4328968903436989,1833,611,328
+external,pooled/task-weighted,POOLED,lever_s44,auroc,0.7004136784725228,1833,611,328
+external,pooled/task-weighted,POOLED,lever_s44,pair_accuracy,0.5975609756097561,1833,611,328
+external,pooled/task-weighted,POOLED,lever_s44,top1_accuracy,0.39689034369885434,1833,611,328
+external,pooled/task-weighted,POOLED,openia_s42,auroc,0.8116793805974707,1833,611,328
+external,pooled/task-weighted,POOLED,openia_s42,pair_accuracy,0.7164634146341463,1833,611,328
+external,pooled/task-weighted,POOLED,openia_s42,top1_accuracy,0.4353518821603928,1833,611,328
+external,pooled/task-weighted,POOLED,openia_s43,auroc,0.8893635777080938,1833,611,328
+external,pooled/task-weighted,POOLED,openia_s43,pair_accuracy,0.8871951219512195,1833,611,328
+external,pooled/task-weighted,POOLED,openia_s43,top1_accuracy,0.5891980360065466,1833,611,328
+external,pooled/task-weighted,POOLED,openia_s44,auroc,0.8237007495599024,1833,611,328
+external,pooled/task-weighted,POOLED,openia_s44,pair_accuracy,0.7271341463414634,1833,611,328
+external,pooled/task-weighted,POOLED,openia_s44,top1_accuracy,0.4238952536824877,1833,611,328
+external,pooled/task-weighted,POOLED,rankef_s42,auroc,0.6389599889544131,1833,611,328
+external,pooled/task-weighted,POOLED,rankef_s42,pair_accuracy,0.29115853658536583,1833,611,328
+external,pooled/task-weighted,POOLED,rankef_s42,top1_accuracy,0.2160392798690671,1833,611,328
+external,pooled/task-weighted,POOLED,rankef_s43,auroc,0.5893617190756756,1833,611,328
+external,pooled/task-weighted,POOLED,rankef_s43,pair_accuracy,0.5426829268292683,1833,611,328
+external,pooled/task-weighted,POOLED,rankef_s43,top1_accuracy,0.37315875613747956,1833,611,328
+external,pooled/task-weighted,POOLED,rankef_s44,auroc,0.5576939416548732,1833,611,328
+external,pooled/task-weighted,POOLED,rankef_s44,pair_accuracy,0.4695121951219512,1833,611,328
+external,pooled/task-weighted,POOLED,rankef_s44,top1_accuracy,0.32733224222585927,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_DeepSeek_inputs,auroc,0.9000772660048165,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_DeepSeek_inputs,pair_accuracy,0.9016768292682927,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_DeepSeek_inputs,top1_accuracy,0.5736497545008183,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_DeepSeek_trace,auroc,0.8900227284192862,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_DeepSeek_trace,pair_accuracy,0.9100609756097561,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_DeepSeek_trace,top1_accuracy,0.5785597381342062,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_DeepSeek,auroc,0.8899882109600898,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_DeepSeek,pair_accuracy,0.9115853658536586,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_DeepSeek,top1_accuracy,0.5851063829787234,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_Llama_inputs,auroc,0.6007631013671569,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_Llama_inputs,pair_accuracy,0.5266768292682927,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_Llama_inputs,top1_accuracy,0.3527004909983634,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_Llama_trace,auroc,0.6237105737598275,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_Llama_trace,pair_accuracy,0.5487804878048781,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_Llama_trace,top1_accuracy,0.3717948717948721,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_Llama,auroc,0.576685845983097,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_Llama,pair_accuracy,0.506859756097561,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_Llama,top1_accuracy,0.33987997817785076,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_Qwen_inputs,auroc,0.7027548915222465,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_Qwen_inputs,pair_accuracy,0.6120426829268293,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_Qwen_inputs,top1_accuracy,0.39388979814511754,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_Qwen_trace,auroc,0.7587501759062825,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_Qwen_trace,pair_accuracy,0.6707317073170732,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_Qwen_trace,top1_accuracy,0.42498636115657407,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_Qwen,auroc,0.7095143393491069,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_Qwen,pair_accuracy,0.6112804878048781,1833,611,328
+external,pooled/task-weighted,POOLED,codejudge_Qwen,top1_accuracy,0.393071467539553,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_DeepSeek_inputs,auroc,0.8574455487081177,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_DeepSeek_inputs,pair_accuracy,0.8628048780487805,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_DeepSeek_inputs,top1_accuracy,0.5553737043098745,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_DeepSeek_trace,auroc,0.8547272987964027,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_DeepSeek_trace,pair_accuracy,0.8650914634146342,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_DeepSeek_trace,top1_accuracy,0.5572831423895253,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_DeepSeek,auroc,0.8538537415598174,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_DeepSeek,pair_accuracy,0.8574695121951219,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_DeepSeek,top1_accuracy,0.557010365521004,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_Llama_inputs,auroc,0.6216143019109397,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_Llama_inputs,pair_accuracy,0.541920731707317,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_Llama_inputs,top1_accuracy,0.35842880523731596,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_Llama_trace,auroc,0.6844141723377082,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_Llama_trace,pair_accuracy,0.5739329268292683,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_Llama_trace,top1_accuracy,0.38134206219312616,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_Llama,auroc,0.5933172871401223,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_Llama,pair_accuracy,0.5472560975609756,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_Llama,top1_accuracy,0.355973813420622,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_Qwen_inputs,auroc,0.7611544496987688,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_Qwen_inputs,pair_accuracy,0.6570121951219512,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_Qwen_inputs,top1_accuracy,0.41134751773049655,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_Qwen_trace,auroc,0.8331366280690667,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_Qwen_trace,pair_accuracy,0.7446646341463414,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_Qwen_trace,top1_accuracy,0.46208401527550463,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_Qwen,auroc,0.7627495545920169,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_Qwen,pair_accuracy,0.6676829268292683,1833,611,328
+external,pooled/task-weighted,POOLED,icescore_Qwen,top1_accuracy,0.41816693944353517,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_DeepSeek_inputs,auroc,0.9176971013299843,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_DeepSeek_inputs,pair_accuracy,0.9283536585365854,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_DeepSeek_inputs,top1_accuracy,0.599836333878887,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_DeepSeek_trace,auroc,0.9176539545059887,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_DeepSeek_trace,pair_accuracy,0.9321646341463414,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_DeepSeek_trace,top1_accuracy,0.5973813420621931,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_DeepSeek,auroc,0.9193034907772004,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_DeepSeek,pair_accuracy,0.9314024390243902,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_DeepSeek,top1_accuracy,0.6012002182214947,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_Llama_inputs,auroc,0.6325231466115804,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_Llama_inputs,pair_accuracy,0.5464939024390244,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_Llama_inputs,top1_accuracy,0.3617021276595745,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_Llama_trace,auroc,0.7223355840486856,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_Llama_trace,pair_accuracy,0.5762195121951219,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_Llama_trace,top1_accuracy,0.38052373158756186,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_Llama,auroc,0.5875156988059614,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_Llama,pair_accuracy,0.53125,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_Llama,top1_accuracy,0.3537915984724498,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_Qwen_inputs,auroc,0.6597262234447894,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_Qwen_inputs,pair_accuracy,0.6227134146341463,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_Qwen_inputs,top1_accuracy,0.39470812875068206,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_Qwen_trace,auroc,0.7523246181174178,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_Qwen_trace,pair_accuracy,0.6928353658536586,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_Qwen_trace,top1_accuracy,0.4372613202400436,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_Qwen,auroc,0.6751342861922197,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_Qwen,pair_accuracy,0.6349085365853658,1833,611,328
+external,pooled/task-weighted,POOLED,vanilla_Qwen,top1_accuracy,0.4009819967266777,1833,611,328
+external,pooled/task-weighted,POOLED,diting_1p5b,auroc,0.8281833726743861,1833,611,328
+external,pooled/task-weighted,POOLED,diting_1p5b,pair_accuracy,0.6875,1833,611,328
+external,pooled/task-weighted,POOLED,diting_1p5b,top1_accuracy,0.4424440807419531,1833,611,328
+external,pooled/task-weighted,POOLED,diting_7b,auroc,0.9059472254600779,1833,611,328
+external,pooled/task-weighted,POOLED,diting_7b,pair_accuracy,0.8635670731707317,1833,611,328
+external,pooled/task-weighted,POOLED,diting_7b,top1_accuracy,0.5567375886524821,1833,611,328

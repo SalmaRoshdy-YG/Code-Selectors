@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "fits": 455,
+  "max_error": 4.826650349065709e-06,
+  "ordering_changes": 0,
+  "families": {
+    "('external', 'augmentation')": 1173,
+    "('external', 'pools')": 3570,
+    "('fixed', 'augmentation')": 1308,
+    "('fixed', 'pools')": 3672,
+    "('oof', 'ICT')": 6,
+    "('oof', 'pools')": 3672,
+    "('external',)": 54,
+    "('fixed',)": 54,
+    "('oof',)": 54,
+    "('external', 'standalone')": 3570,
+    "('fixed', 'standalone')": 3672,
+    "('oof', 'standalone')": 3672
+  },
+  "generators": 189,
+  "judge_rows": 1620
+}

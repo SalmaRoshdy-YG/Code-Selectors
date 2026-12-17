@@ -1,0 +1,16 @@
+{
+  "draws": 10000,
+  "bootstrap_seed_rule": "sha256-derived; same task multiplicities for each paired contrast within benchmark/cohort",
+  "units": [
+    "oof metadata-only",
+    "fixed validation-fitted",
+    "external OOF-source-fitted"
+  ],
+  "archived_base_method_count_fixed": 50,
+  "archived_base_method_count_external": 42,
+  "manuscript_configurations": {
+    "fixed": 47,
+    "external": 42
+  },
+  "oof": "Fixed score update only. Fitted augmentation uses disjoint fixed or external tasks."
+}

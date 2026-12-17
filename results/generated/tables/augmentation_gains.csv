@@ -1,0 +1,11 @@
+Population,Model,Scores,AUROC,Pairwise accuracy,Top-1 accuracy
+external,G,42,41,2,0
+external,M2,42,40,3,0
+external,M3,42,41,2,0
+external,P1,42,42,7,0
+external,P2,42,42,8,0
+fixed,G,47,46,20,13
+fixed,M2,47,46,21,18
+fixed,M3,47,45,14,12
+fixed,P1,47,44,26,16
+fixed,P2,47,43,17,8

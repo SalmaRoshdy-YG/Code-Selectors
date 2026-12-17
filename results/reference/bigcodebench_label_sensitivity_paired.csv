@@ -1,0 +1,136 @@
+population,scenario,contrast,metric,estimate,ci_low,ci_high,candidates,tasks,bootstrap_replicates,paired,seed
+OOF,historical,orig_s42 - generator_prior,auc,0.027461966659494075,-0.007144083705753633,0.061411973320032155,5010,1670,10000,True,
+OOF,historical,orig_s42 - generator_prior,pair,-0.14490043710539094,-0.192028321812596,-0.09750452979619739,5010,1670,10000,True,
+OOF,historical,orig_s42 - generator_prior,top1,-0.06575224951811133,-0.08832849658710495,-0.04374809790878661,5010,1670,10000,True,
+OOF,historical,orig_s43 - generator_prior,auc,0.03205204517192003,-0.0037611769519156537,0.0659329812032483,5010,1670,10000,True,
+OOF,historical,orig_s43 - generator_prior,pair,-0.17164157357940746,-0.21760381230751732,-0.12632839069104787,5010,1670,10000,True,
+OOF,historical,orig_s43 - generator_prior,top1,-0.07357999337254195,-0.09756471066014492,-0.04996314014154863,5010,1670,10000,True,
+OOF,historical,orig_s44 - generator_prior,auc,0.0365763511114201,0.0018970576908767013,0.07116962028247402,5010,1670,10000,True,
+OOF,historical,orig_s44 - generator_prior,pair,-0.169917435648373,-0.21757829295169992,-0.12021924801540834,5010,1670,10000,True,
+OOF,historical,orig_s44 - generator_prior,top1,-0.06592627022054504,-0.09086903753454877,-0.041574210247119395,5010,1670,10000,True,
+OOF,historical,ICT mean-of-seed metrics - generator_prior,auc,0.03203012098094473,0.00047241618259602453,0.06329959679114969,5010,1670,10000,True,mean of 3 metric contrasts
+OOF,historical,ICT mean-of-seed metrics - generator_prior,pair,-0.1621531487777238,-0.2025487568990676,-0.12090574362713521,5010,1670,10000,True,mean of 3 metric contrasts
+OOF,historical,ICT mean-of-seed metrics - generator_prior,top1,-0.06841950437039945,-0.0889086232052491,-0.0476073071975311,5010,1670,10000,True,mean of 3 metric contrasts
+OOF,historical,orig_s42 - generator_prior_nc,auc,-0.07225697559775861,-0.10644506199229191,-0.038652597725865226,5010,1670,10000,True,
+OOF,historical,orig_s42 - generator_prior_nc,pair,-0.20068857589984349,-0.2450331600537197,-0.1569698851104367,5010,1670,10000,True,
+OOF,historical,orig_s42 - generator_prior_nc,top1,-0.08430114345927196,-0.10665546324380117,-0.06249056923781004,5010,1670,10000,True,
+OOF,historical,orig_s43 - generator_prior_nc,auc,-0.06766689708533265,-0.10197263086363183,-0.033821280912613605,5010,1670,10000,True,
+OOF,historical,orig_s43 - generator_prior_nc,pair,-0.22742971237386,-0.2717473172460015,-0.18393724011686913,5010,1670,10000,True,
+OOF,historical,orig_s43 - generator_prior_nc,top1,-0.09212888731370257,-0.11632775357132269,-0.06828939339401897,5010,1670,10000,True,
+OOF,historical,orig_s44 - generator_prior_nc,auc,-0.06314259114583258,-0.09788704841171723,-0.028075603960867574,5010,1670,10000,True,
+OOF,historical,orig_s44 - generator_prior_nc,pair,-0.22570557444282555,-0.27212664188180424,-0.17848699866848433,5010,1670,10000,True,
+OOF,historical,orig_s44 - generator_prior_nc,top1,-0.08447516416170565,-0.10840307411737973,-0.060769430173799495,5010,1670,10000,True,
+OOF,historical,ICT mean-of-seed metrics - generator_prior_nc,auc,-0.06768882127630794,-0.09847853290977031,-0.036587191998674364,5010,1670,10000,True,mean of 3 metric contrasts
+OOF,historical,ICT mean-of-seed metrics - generator_prior_nc,pair,-0.21794128757217632,-0.25615499638409517,-0.17957601461762604,5010,1670,10000,True,mean of 3 metric contrasts
+OOF,historical,ICT mean-of-seed metrics - generator_prior_nc,top1,-0.08696839831156007,-0.10737425304753226,-0.06678569667350466,5010,1670,10000,True,mean of 3 metric contrasts
+OOF,historical,orig_s42 - metadata_status,auc,-0.05958627123327346,-0.09564141819998348,-0.02449211561723714,5010,1670,10000,True,
+OOF,historical,orig_s42 - metadata_status,pair,-0.20068857589984349,-0.2450331600537197,-0.1569698851104367,5010,1670,10000,True,
+OOF,historical,orig_s42 - metadata_status,top1,-0.08430114345927196,-0.10665546324380117,-0.06249056923781004,5010,1670,10000,True,
+OOF,historical,orig_s43 - metadata_status,auc,-0.05499619272084751,-0.0912092929662128,-0.019559882852408412,5010,1670,10000,True,
+OOF,historical,orig_s43 - metadata_status,pair,-0.22742971237386,-0.2717473172460015,-0.18393724011686913,5010,1670,10000,True,
+OOF,historical,orig_s43 - metadata_status,top1,-0.09212888731370257,-0.11632775357132269,-0.06828939339401897,5010,1670,10000,True,
+OOF,historical,orig_s44 - metadata_status,auc,-0.05047188678134743,-0.0866012311000624,-0.014345008951950098,5010,1670,10000,True,
+OOF,historical,orig_s44 - metadata_status,pair,-0.22570557444282555,-0.27212664188180424,-0.17848699866848433,5010,1670,10000,True,
+OOF,historical,orig_s44 - metadata_status,top1,-0.08447516416170565,-0.10840307411737973,-0.060769430173799495,5010,1670,10000,True,
+OOF,historical,ICT mean-of-seed metrics - metadata_status,auc,-0.05501811691182281,-0.08761393206759423,-0.022229560309654846,5010,1670,10000,True,mean of 3 metric contrasts
+OOF,historical,ICT mean-of-seed metrics - metadata_status,pair,-0.21794128757217632,-0.25615499638409517,-0.17957601461762604,5010,1670,10000,True,mean of 3 metric contrasts
+OOF,historical,ICT mean-of-seed metrics - metadata_status,top1,-0.08696839831156007,-0.10737425304753226,-0.06678569667350466,5010,1670,10000,True,mean of 3 metric contrasts
+fixed-test,historical,M3_plus_ict_s42 - M3_validation_refit,auc,0.018783039069966107,-0.007686315230892281,0.04684517091190802,507,169,10000,True,ict_s42
+fixed-test,historical,M3_plus_ict_s42 - M3_validation_refit,pair,0.0,0.0,0.0,507,169,10000,True,ict_s42
+fixed-test,historical,M3_plus_ict_s42 - M3_validation_refit,top1,0.0,0.0,0.0,507,169,10000,True,ict_s42
+fixed-test,historical,M3_plus_ict_s43 - M3_validation_refit,auc,0.021240930420896476,-0.004819841020791835,0.051354357435473126,507,169,10000,True,ict_s43
+fixed-test,historical,M3_plus_ict_s43 - M3_validation_refit,pair,0.0,0.0,0.0,507,169,10000,True,ict_s43
+fixed-test,historical,M3_plus_ict_s43 - M3_validation_refit,top1,0.0,0.0,0.0,507,169,10000,True,ict_s43
+fixed-test,historical,M3_plus_ict_s44 - M3_validation_refit,auc,0.05406142942136153,0.017493236952047495,0.09240537953031237,507,169,10000,True,ict_s44
+fixed-test,historical,M3_plus_ict_s44 - M3_validation_refit,pair,-0.016606642657062798,-0.04138321995464852,0.0,507,169,10000,True,ict_s44
+fixed-test,historical,M3_plus_ict_s44 - M3_validation_refit,top1,0.0,0.0,0.0,507,169,10000,True,ict_s44
+OOF,official_replacement,orig_s42 - generator_prior,auc,0.025424576903433842,-0.009015084267428081,0.05891325507414525,5010,1670,10000,True,
+OOF,official_replacement,orig_s42 - generator_prior,pair,-0.1484823670706409,-0.19623501218473244,-0.10108223898081169,5010,1670,10000,True,
+OOF,official_replacement,orig_s42 - generator_prior,top1,-0.06722456989502534,-0.08982552302611517,-0.04507236050422144,5010,1670,10000,True,
+OOF,official_replacement,orig_s43 - generator_prior,auc,0.029544518378873286,-0.00585918788173696,0.06323055640563328,5010,1670,10000,True,
+OOF,official_replacement,orig_s43 - generator_prior,pair,-0.17683626305637443,-0.22271391422784753,-0.1313666828600962,5010,1670,10000,True,
+OOF,official_replacement,orig_s43 - generator_prior,top1,-0.07534677782483877,-0.09926616533648945,-0.051712767366236784,5010,1670,10000,True,
+OOF,official_replacement,orig_s44 - generator_prior,auc,0.0334716159399557,-0.0009104615448670694,0.0679686030175746,5010,1670,10000,True,
+OOF,official_replacement,orig_s44 - generator_prior,pair,-0.17399388579539252,-0.22174408942901117,-0.12457577558883345,5010,1670,10000,True,
+OOF,official_replacement,orig_s44 - generator_prior,top1,-0.06710412652207626,-0.09178217478023312,-0.04277685902579444,5010,1670,10000,True,
+OOF,official_replacement,ICT mean-of-seed metrics - generator_prior,auc,0.029480237074087604,-0.001801830766683047,0.06043239940595225,5010,1670,10000,True,mean of 3 metric contrasts
+OOF,official_replacement,ICT mean-of-seed metrics - generator_prior,pair,-0.16643750530746929,-0.20725020485978424,-0.12533876115678577,5010,1670,10000,True,mean of 3 metric contrasts
+OOF,official_replacement,ICT mean-of-seed metrics - generator_prior,top1,-0.06989182474731347,-0.09027023726473922,-0.04912621520680543,5010,1670,10000,True,mean of 3 metric contrasts
+OOF,official_replacement,orig_s42 - generator_prior_nc,auc,-0.07396046533351845,-0.10769871479687351,-0.040363405650426044,5010,1670,10000,True,
+OOF,official_replacement,orig_s42 - generator_prior_nc,pair,-0.20340175419441717,-0.2476899215976442,-0.15943731921011675,5010,1670,10000,True,
+OOF,official_replacement,orig_s42 - generator_prior_nc,top1,-0.08577346383618599,-0.10794692172701664,-0.06410785757816947,5010,1670,10000,True,
+OOF,official_replacement,orig_s43 - generator_prior_nc,auc,-0.069840523858079,-0.1041783757305456,-0.03633096208656694,5010,1670,10000,True,
+OOF,official_replacement,orig_s43 - generator_prior_nc,pair,-0.23175565018015065,-0.2758892341828587,-0.18812363932791137,5010,1670,10000,True,
+OOF,official_replacement,orig_s43 - generator_prior_nc,top1,-0.0938956717659994,-0.11821274036633529,-0.07009750440255862,5010,1670,10000,True,
+OOF,official_replacement,orig_s44 - generator_prior_nc,auc,-0.06591342629699659,-0.10036187328357686,-0.03107624313350178,5010,1670,10000,True,
+OOF,official_replacement,orig_s44 - generator_prior_nc,pair,-0.22891327291916874,-0.2753529541605662,-0.18188454889815414,5010,1670,10000,True,
+OOF,official_replacement,orig_s44 - generator_prior_nc,top1,-0.0856530204632369,-0.10953271658337793,-0.06192649021405279,5010,1670,10000,True,
+OOF,official_replacement,ICT mean-of-seed metrics - generator_prior_nc,auc,-0.06990480516286468,-0.10045679060789499,-0.03912484898241534,5010,1670,10000,True,mean of 3 metric contrasts
+OOF,official_replacement,ICT mean-of-seed metrics - generator_prior_nc,pair,-0.22135689243124554,-0.2598401894013894,-0.1826803647567417,5010,1670,10000,True,mean of 3 metric contrasts
+OOF,official_replacement,ICT mean-of-seed metrics - generator_prior_nc,top1,-0.0884407186884741,-0.1090007273074469,-0.06817748782776847,5010,1670,10000,True,mean of 3 metric contrasts
+OOF,official_replacement,orig_s42 - metadata_status,auc,-0.06147730017178277,-0.09708137682429754,-0.026632985965315242,5010,1670,10000,True,
+OOF,official_replacement,orig_s42 - metadata_status,pair,-0.20340175419441717,-0.2476899215976442,-0.15943731921011675,5010,1670,10000,True,
+OOF,official_replacement,orig_s42 - metadata_status,top1,-0.08577346383618599,-0.10794692172701664,-0.06410785757816947,5010,1670,10000,True,
+OOF,official_replacement,orig_s43 - metadata_status,auc,-0.05735735869634332,-0.09333801483067325,-0.022007194606206933,5010,1670,10000,True,
+OOF,official_replacement,orig_s43 - metadata_status,pair,-0.23175565018015065,-0.2758892341828587,-0.18812363932791137,5010,1670,10000,True,
+OOF,official_replacement,orig_s43 - metadata_status,top1,-0.0938956717659994,-0.11821274036633529,-0.07009750440255862,5010,1670,10000,True,
+OOF,official_replacement,orig_s44 - metadata_status,auc,-0.05343026113526091,-0.08922744522132679,-0.01771408472595795,5010,1670,10000,True,
+OOF,official_replacement,orig_s44 - metadata_status,pair,-0.22891327291916874,-0.2753529541605662,-0.18188454889815414,5010,1670,10000,True,
+OOF,official_replacement,orig_s44 - metadata_status,top1,-0.0856530204632369,-0.10953271658337793,-0.06192649021405279,5010,1670,10000,True,
+OOF,official_replacement,ICT mean-of-seed metrics - metadata_status,auc,-0.057421640001129,-0.08963903777528306,-0.024863432668426607,5010,1670,10000,True,mean of 3 metric contrasts
+OOF,official_replacement,ICT mean-of-seed metrics - metadata_status,pair,-0.22135689243124554,-0.2598401894013894,-0.1826803647567417,5010,1670,10000,True,mean of 3 metric contrasts
+OOF,official_replacement,ICT mean-of-seed metrics - metadata_status,top1,-0.0884407186884741,-0.1090007273074469,-0.06817748782776847,5010,1670,10000,True,mean of 3 metric contrasts
+fixed-test,official_replacement,M3_plus_ict_s42 - M3_validation_refit,auc,0.014917853919060605,-0.012479945715910958,0.04371693926010567,507,169,10000,True,ict_s42
+fixed-test,official_replacement,M3_plus_ict_s42 - M3_validation_refit,pair,0.0,0.0,0.0,507,169,10000,True,ict_s42
+fixed-test,official_replacement,M3_plus_ict_s42 - M3_validation_refit,top1,0.0,0.0,0.0,507,169,10000,True,ict_s42
+fixed-test,official_replacement,M3_plus_ict_s43 - M3_validation_refit,auc,0.016619857516866787,-0.010136297371549828,0.04724046748442503,507,169,10000,True,ict_s43
+fixed-test,official_replacement,M3_plus_ict_s43 - M3_validation_refit,pair,0.0,0.0,0.0,507,169,10000,True,ict_s43
+fixed-test,official_replacement,M3_plus_ict_s43 - M3_validation_refit,top1,0.0,0.0,0.0,507,169,10000,True,ict_s43
+fixed-test,official_replacement,M3_plus_ict_s44 - M3_validation_refit,auc,0.04822115286080949,0.011103915342520483,0.08738295876808402,507,169,10000,True,ict_s44
+fixed-test,official_replacement,M3_plus_ict_s44 - M3_validation_refit,pair,-0.016606642657062836,-0.041364296081277195,0.0,507,169,10000,True,ict_s44
+fixed-test,official_replacement,M3_plus_ict_s44 - M3_validation_refit,top1,0.0,0.0,0.0,507,169,10000,True,ict_s44
+OOF,exclude_disputed,orig_s42 - generator_prior,auc,0.02695938933087727,-0.007436568342631604,0.06134517166667813,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s42 - generator_prior,pair,-0.14814729498486245,-0.19554605569088984,-0.10144941585123615,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s42 - generator_prior,top1,-0.06723551457747319,-0.0895819713302192,-0.045702565644510335,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s43 - generator_prior,auc,0.03129935687889666,-0.0034725211793054747,0.06476165216024377,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s43 - generator_prior,pair,-0.17653379257894197,-0.2227940046300886,-0.1303687548807868,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s43 - generator_prior,top1,-0.07565427128408808,-0.09972445407337044,-0.05214132619474415,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s44 - generator_prior,auc,0.0355442838846682,0.0013454578610622903,0.06905369240327482,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s44 - generator_prior,pair,-0.17370409372120574,-0.22093241159479188,-0.12621216677679245,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s44 - generator_prior,top1,-0.06741526820880817,-0.09122993498166489,-0.04347935478372815,4990,1668,10000,True,
+OOF,exclude_disputed,ICT mean-of-seed metrics - generator_prior,auc,0.031267676698147374,3.882691881555789e-06,0.061691320605135894,4990,1668,10000,True,mean of 3 metric contrasts
+OOF,exclude_disputed,ICT mean-of-seed metrics - generator_prior,pair,-0.16612839376167007,-0.2071942888198328,-0.12513614826044905,4990,1668,10000,True,mean of 3 metric contrasts
+OOF,exclude_disputed,ICT mean-of-seed metrics - generator_prior,top1,-0.07010168469012316,-0.09071776810652965,-0.049701658315740777,4990,1668,10000,True,mean of 3 metric contrasts
+OOF,exclude_disputed,orig_s42 - generator_prior_nc,auc,-0.0728323460521169,-0.10672674345401334,-0.03948120791287769,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s42 - generator_prior_nc,pair,-0.20395960393722667,-0.24888491058391574,-0.1598882062003856,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s42 - generator_prior_nc,top1,-0.0857990014285643,-0.10783738288793138,-0.06459298710752476,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s43 - generator_prior_nc,auc,-0.0684923785040975,-0.10295712025430061,-0.03507735201939613,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s43 - generator_prior_nc,pair,-0.2323461015313062,-0.2760113059754453,-0.188754252138597,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s43 - generator_prior_nc,top1,-0.09421775813517919,-0.1182557838000887,-0.07082553644262489,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s44 - generator_prior_nc,auc,-0.06424745149832596,-0.09877617000218705,-0.029792014662091755,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s44 - generator_prior_nc,pair,-0.22951640267356996,-0.27527037938348164,-0.18382651518318469,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s44 - generator_prior_nc,top1,-0.08597875505989927,-0.10914590285224227,-0.06313232581653819,4990,1668,10000,True,
+OOF,exclude_disputed,ICT mean-of-seed metrics - generator_prior_nc,auc,-0.06852405868484679,-0.09926198130361619,-0.03791811533527034,4990,1668,10000,True,mean of 3 metric contrasts
+OOF,exclude_disputed,ICT mean-of-seed metrics - generator_prior_nc,pair,-0.22194070271403424,-0.2602840107408356,-0.18449953028132246,4990,1668,10000,True,mean of 3 metric contrasts
+OOF,exclude_disputed,ICT mean-of-seed metrics - generator_prior_nc,top1,-0.08866517154121427,-0.10884294517014075,-0.06897915205430984,4990,1668,10000,True,mean of 3 metric contrasts
+OOF,exclude_disputed,orig_s42 - metadata_status,auc,-0.05987191428219422,-0.09462886634159832,-0.025128251136650067,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s42 - metadata_status,pair,-0.20395960393722667,-0.24888491058391574,-0.1598882062003856,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s42 - metadata_status,top1,-0.0857990014285643,-0.10783738288793138,-0.06459298710752476,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s43 - metadata_status,auc,-0.05553194673417483,-0.09162251897254076,-0.020359308590894725,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s43 - metadata_status,pair,-0.2323461015313062,-0.2760113059754453,-0.188754252138597,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s43 - metadata_status,top1,-0.09421775813517919,-0.1182557838000887,-0.07082553644262489,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s44 - metadata_status,auc,-0.05128701972840329,-0.08687401841369904,-0.016277809043334923,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s44 - metadata_status,pair,-0.22951640267356996,-0.27527037938348164,-0.18382651518318469,4990,1668,10000,True,
+OOF,exclude_disputed,orig_s44 - metadata_status,top1,-0.08597875505989927,-0.10914590285224227,-0.06313232581653819,4990,1668,10000,True,
+OOF,exclude_disputed,ICT mean-of-seed metrics - metadata_status,auc,-0.055563626914924114,-0.08825586789497859,-0.0234048280997572,4990,1668,10000,True,mean of 3 metric contrasts
+OOF,exclude_disputed,ICT mean-of-seed metrics - metadata_status,pair,-0.22194070271403424,-0.2602840107408356,-0.18449953028132246,4990,1668,10000,True,mean of 3 metric contrasts
+OOF,exclude_disputed,ICT mean-of-seed metrics - metadata_status,top1,-0.08866517154121427,-0.10884294517014075,-0.06897915205430984,4990,1668,10000,True,mean of 3 metric contrasts
+fixed-test,exclude_disputed,M3_plus_ict_s42 - M3_validation_refit,auc,0.017139098044656336,-0.009618583535182324,0.045276585854888696,504,169,10000,True,ict_s42
+fixed-test,exclude_disputed,M3_plus_ict_s42 - M3_validation_refit,pair,0.0,0.0,0.0,504,169,10000,True,ict_s42
+fixed-test,exclude_disputed,M3_plus_ict_s42 - M3_validation_refit,top1,0.0,0.0,0.0,504,169,10000,True,ict_s42
+fixed-test,exclude_disputed,M3_plus_ict_s43 - M3_validation_refit,auc,0.019429642615738724,-0.006739090764907862,0.04983022636097214,504,169,10000,True,ict_s43
+fixed-test,exclude_disputed,M3_plus_ict_s43 - M3_validation_refit,pair,0.0,0.0,0.0,504,169,10000,True,ict_s43
+fixed-test,exclude_disputed,M3_plus_ict_s43 - M3_validation_refit,top1,0.0,0.0,0.0,504,169,10000,True,ict_s43
+fixed-test,exclude_disputed,M3_plus_ict_s44 - M3_validation_refit,auc,0.05163399212144907,0.014650856237616403,0.09026116873691979,504,169,10000,True,ict_s44
+fixed-test,exclude_disputed,M3_plus_ict_s44 - M3_validation_refit,pair,-0.016748366013071874,-0.041666666666666664,0.0,504,169,10000,True,ict_s44
+fixed-test,exclude_disputed,M3_plus_ict_s44 - M3_validation_refit,top1,0.0,0.0,0.0,504,169,10000,True,ict_s44

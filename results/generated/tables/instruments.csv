@@ -1,0 +1,17 @@
+Instrument,Information
+ICT-Eval / AllExposed,"Specification, code, execution evidence"
+No-trace,"Specification, code"
+LEVER (verifier),"Specification, code, observed results/errors"
+RankEF,"Specification, code"
+OPENIA,Generator hidden states
+Code-DiTing,"Specification, code"
+LLM judges,"Specification, code, optional inputs or traces"
+Crash detector,Execution status
+Generator success rate,Generator identity
+Combined rule,Generator identity and execution status
+Other success rates,"Overall, by benchmark, or by generator within benchmark"
+Logistic M2,Generator and benchmark identity
+Logistic M3,"Generator and benchmark identity, execution status"
+Logistic G,Generator identity
+Pairwise logistic P1,Generator identity
+Pairwise logistic P2,Generator identity and execution status

@@ -1,0 +1,9 @@
+item,earlier_full_value,corrected_value,reported_confused_cohort_value,confused_minus_full,explanation
+OOF full generator prior macro_pair,0.8120328098861367,0.8120328098861367,0.3862847222222221,-0.4257480876639146,Earlier assessment selected exposed_pass_nc row; full prior computation unchanged.
+OOF full generator prior top1,0.7295251642922884,0.7295251642922884,0.9085676783520448,0.17904251405975635,Earlier assessment selected exposed_pass_nc row; full prior computation unchanged.
+OOF ICT mean minus generator prior auc bootstrap CI low,0.0002861915853276,0.0008394124423591,,0.0005532208570314999,"Point contrast unchanged; endpoint shift is from the protocol seed used for the independent 10,000-draw rerun."
+OOF ICT mean minus generator prior auc bootstrap CI high,0.062812738390123,0.0619449912200813,,-0.000867747170041698,"Point contrast unchanged; endpoint shift is from the protocol seed used for the independent 10,000-draw rerun."
+OOF ICT mean minus generator prior pair bootstrap CI low,-0.2033122360687104,-0.2029285321018458,,0.0003837039668646014,"Point contrast unchanged; endpoint shift is from the protocol seed used for the independent 10,000-draw rerun."
+OOF ICT mean minus generator prior pair bootstrap CI high,-0.1212304403698423,-0.1212075579798182,,2.2882390024098198e-05,"Point contrast unchanged; endpoint shift is from the protocol seed used for the independent 10,000-draw rerun."
+OOF ICT mean minus generator prior top1 bootstrap CI low,-0.0892686833429528,-0.0892758909980305,,-7.207655077695607e-06,"Point contrast unchanged; endpoint shift is from the protocol seed used for the independent 10,000-draw rerun."
+OOF ICT mean minus generator prior top1 bootstrap CI high,-0.0479350817133007,-0.0485256715934253,,-0.0005905898801246007,"Point contrast unchanged; endpoint shift is from the protocol seed used for the independent 10,000-draw rerun."

@@ -1,0 +1,50 @@
+\begin{table*}[t]
+\centering
+\caption{Paired OOF effect relative to Logistic M3. Whole tasks are resampled within benchmark; confidence intervals are descriptive.}
+\label{tab:rep-rq1-paired}
+\begin{tabular}{lrrr}
+\hline
+Method & Metric & Difference & 95\% CI \\
+\hline
+Overall success rate & auroc & -0.233 & [-0.268, -0.201] \\
+Overall success rate & pair & -0.368 & [-0.389, -0.345] \\
+Overall success rate & top1 & -0.136 & [-0.153, -0.120] \\
+Benchmark success rate & auroc & -0.282 & [-0.312, -0.251] \\
+Benchmark success rate & pair & -0.368 & [-0.389, -0.345] \\
+Benchmark success rate & top1 & -0.136 & [-0.153, -0.120] \\
+Generator success rate & auroc & -0.087 & [-0.103, -0.072] \\
+Generator success rate & pair & -0.056 & [-0.074, -0.040] \\
+Generator success rate & top1 & -0.019 & [-0.027, -0.011] \\
+Generator success rate by benchmark & auroc & -0.105 & [-0.119, -0.091] \\
+Generator success rate by benchmark & pair & -0.056 & [-0.074, -0.040] \\
+Generator success rate by benchmark & top1 & -0.019 & [-0.027, -0.011] \\
+Crash detector & auroc & -0.084 & [-0.102, -0.067] \\
+Crash detector & pair & -0.217 & [-0.242, -0.192] \\
+Crash detector & top1 & -0.088 & [-0.104, -0.074] \\
+Combined rule & auroc & 0.013 & [0.004, 0.021] \\
+Combined rule & pair & 0.000 & [0.000, 0.000] \\
+Combined rule & top1 & 0.000 & [0.000, 0.000] \\
+Logistic M2 & auroc & -0.102 & [-0.117, -0.088] \\
+Logistic M2 & pair & -0.056 & [-0.074, -0.040] \\
+Logistic M2 & top1 & -0.019 & [-0.027, -0.011] \\
+ICT-Eval & auroc & -0.055 & [-0.087, -0.025] \\
+ICT-Eval & pair & -0.218 & [-0.256, -0.180] \\
+ICT-Eval & top1 & -0.087 & [-0.107, -0.067] \\
+LEVER (verifier) & auroc & -0.008 & [-0.042, 0.024] \\
+LEVER (verifier) & pair & -0.178 & [-0.223, -0.134] \\
+LEVER (verifier) & top1 & -0.069 & [-0.091, -0.047] \\
+OPENIA & auroc & 0.012 & [-0.013, 0.036] \\
+OPENIA & pair & -0.096 & [-0.126, -0.067] \\
+OPENIA & top1 & -0.037 & [-0.054, -0.020] \\
+RankEF & auroc & -0.145 & [-0.180, -0.111] \\
+RankEF & pair & -0.398 & [-0.447, -0.348] \\
+RankEF & top1 & -0.153 & [-0.181, -0.125] \\
+Code-DiTing 1.5B & auroc & 0.026 & [-0.004, 0.057] \\
+Code-DiTing 1.5B & pair & -0.145 & [-0.182, -0.109] \\
+Code-DiTing 1.5B & top1 & -0.058 & [-0.075, -0.040] \\
+Code-DiTing 7B & auroc & 0.068 & [0.042, 0.093] \\
+Code-DiTing 7B & pair & -0.087 & [-0.118, -0.057] \\
+Code-DiTing 7B & top1 & -0.042 & [-0.057, -0.028] \\
+\hline
+\end{tabular}
+\end{table*}

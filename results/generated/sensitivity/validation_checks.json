@@ -1,0 +1,656 @@
+[
+  {
+    "unit": "oof",
+    "check": "recomputed generator prior equals frozen prior_model",
+    "passed": true,
+    "detail": "training labels only"
+  },
+  {
+    "unit": "oof",
+    "check": "recomputed M2 equals frozen lr_identity",
+    "passed": true,
+    "detail": "training labels only; model+benchmark categories"
+  },
+  {
+    "unit": "oof",
+    "check": "crash-independent RQ1 population unfiltered by crash",
+    "passed": true,
+    "detail": "5010 rows; no crash column in predictor design"
+  },
+  {
+    "unit": "fixed",
+    "check": "recomputed generator prior equals frozen prior_model",
+    "passed": true,
+    "detail": "training labels only"
+  },
+  {
+    "unit": "fixed",
+    "check": "recomputed M2 equals frozen lr_identity",
+    "passed": true,
+    "detail": "training labels only; model+benchmark categories"
+  },
+  {
+    "unit": "fixed",
+    "check": "crash-independent RQ1 population unfiltered by crash",
+    "passed": true,
+    "detail": "507 rows; no crash column in predictor design"
+  },
+  {
+    "unit": "external",
+    "check": "recomputed generator prior equals frozen prior_model",
+    "passed": true,
+    "detail": "training labels only"
+  },
+  {
+    "unit": "external",
+    "check": "recomputed M2 equals frozen lr_identity",
+    "passed": true,
+    "detail": "training labels only; model+benchmark categories"
+  },
+  {
+    "unit": "external",
+    "check": "crash-independent RQ1 population unfiltered by crash",
+    "passed": true,
+    "detail": "1833 rows; no crash column in predictor design"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for orig_s42",
+    "passed": true,
+    "detail": "M3+orig_s42"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for orig_s43",
+    "passed": true,
+    "detail": "M3+orig_s43"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for orig_s44",
+    "passed": true,
+    "detail": "M3+orig_s44"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for notrace_s42",
+    "passed": true,
+    "detail": "M3+notrace_s42"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for notrace_s43",
+    "passed": true,
+    "detail": "M3+notrace_s43"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for notrace_s44",
+    "passed": true,
+    "detail": "M3+notrace_s44"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for alltests_b510_s42",
+    "passed": true,
+    "detail": "M3+alltests_b510_s42"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for alltests_b510_s43",
+    "passed": true,
+    "detail": "M3+alltests_b510_s43"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for alltests_b510_s44",
+    "passed": true,
+    "detail": "M3+alltests_b510_s44"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for lever_s42",
+    "passed": true,
+    "detail": "M3+lever_s42"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for lever_s43",
+    "passed": true,
+    "detail": "M3+lever_s43"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for lever_s44",
+    "passed": true,
+    "detail": "M3+lever_s44"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for openia_s42",
+    "passed": true,
+    "detail": "M3+openia_s42"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for openia_s43",
+    "passed": true,
+    "detail": "M3+openia_s43"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for openia_s44",
+    "passed": true,
+    "detail": "M3+openia_s44"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for rankef_s42",
+    "passed": true,
+    "detail": "M3+rankef_s42"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for rankef_s43",
+    "passed": true,
+    "detail": "M3+rankef_s43"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for rankef_s44",
+    "passed": true,
+    "detail": "M3+rankef_s44"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for codescore_nl_s42",
+    "passed": true,
+    "detail": "M3+codescore_nl_s42"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for codescore_nl_s43",
+    "passed": true,
+    "detail": "M3+codescore_nl_s43"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for codescore_nl_s44",
+    "passed": true,
+    "detail": "M3+codescore_nl_s44"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for codejudge_DeepSeek_inputs",
+    "passed": true,
+    "detail": "M3+codejudge_DeepSeek_inputs"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for codejudge_DeepSeek_trace",
+    "passed": true,
+    "detail": "M3+codejudge_DeepSeek_trace"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for codejudge_DeepSeek",
+    "passed": true,
+    "detail": "M3+codejudge_DeepSeek"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for codejudge_Llama_inputs",
+    "passed": true,
+    "detail": "M3+codejudge_Llama_inputs"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for codejudge_Llama_trace",
+    "passed": true,
+    "detail": "M3+codejudge_Llama_trace"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for codejudge_Llama",
+    "passed": true,
+    "detail": "M3+codejudge_Llama"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for codejudge_Qwen_inputs",
+    "passed": true,
+    "detail": "M3+codejudge_Qwen_inputs"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for codejudge_Qwen_trace",
+    "passed": true,
+    "detail": "M3+codejudge_Qwen_trace"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for codejudge_Qwen",
+    "passed": true,
+    "detail": "M3+codejudge_Qwen"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for icescore_DeepSeek_inputs",
+    "passed": true,
+    "detail": "M3+icescore_DeepSeek_inputs"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for icescore_DeepSeek_trace",
+    "passed": true,
+    "detail": "M3+icescore_DeepSeek_trace"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for icescore_DeepSeek",
+    "passed": true,
+    "detail": "M3+icescore_DeepSeek"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for icescore_Llama_inputs",
+    "passed": true,
+    "detail": "M3+icescore_Llama_inputs"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for icescore_Llama_trace",
+    "passed": true,
+    "detail": "M3+icescore_Llama_trace"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for icescore_Llama",
+    "passed": true,
+    "detail": "M3+icescore_Llama"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for icescore_Qwen_inputs",
+    "passed": true,
+    "detail": "M3+icescore_Qwen_inputs"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for icescore_Qwen_trace",
+    "passed": true,
+    "detail": "M3+icescore_Qwen_trace"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for icescore_Qwen",
+    "passed": true,
+    "detail": "M3+icescore_Qwen"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for vanilla_DeepSeek_inputs",
+    "passed": true,
+    "detail": "M3+vanilla_DeepSeek_inputs"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for vanilla_DeepSeek_trace",
+    "passed": true,
+    "detail": "M3+vanilla_DeepSeek_trace"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for vanilla_DeepSeek",
+    "passed": true,
+    "detail": "M3+vanilla_DeepSeek"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for vanilla_Llama_inputs",
+    "passed": true,
+    "detail": "M3+vanilla_Llama_inputs"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for vanilla_Llama_trace",
+    "passed": true,
+    "detail": "M3+vanilla_Llama_trace"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for vanilla_Llama",
+    "passed": true,
+    "detail": "M3+vanilla_Llama"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for vanilla_Qwen_inputs",
+    "passed": true,
+    "detail": "M3+vanilla_Qwen_inputs"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for vanilla_Qwen_trace",
+    "passed": true,
+    "detail": "M3+vanilla_Qwen_trace"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for vanilla_Qwen",
+    "passed": true,
+    "detail": "M3+vanilla_Qwen"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for diting_1p5b",
+    "passed": true,
+    "detail": "M3+diting_1p5b"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for diting_7b",
+    "passed": true,
+    "detail": "M3+diting_7b"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for orig_seed_average",
+    "passed": true,
+    "detail": "M5_seed_average"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for orig_seed_probability_average",
+    "passed": true,
+    "detail": "M5_seed_average"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for notrace_seed_average",
+    "passed": true,
+    "detail": "M4_seed_average"
+  },
+  {
+    "unit": "fixed",
+    "check": "M3 augmentation available for notrace_seed_probability_average",
+    "passed": true,
+    "detail": "M4_seed_average"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for alltests_b384_s43",
+    "passed": true,
+    "detail": "M3+alltests_b384_s43"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for alltests_b384_s44",
+    "passed": true,
+    "detail": "M3+alltests_b384_s44"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for alltests_b510_s42",
+    "passed": true,
+    "detail": "M3+alltests_b510_s42"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for codejudge_DeepSeek",
+    "passed": true,
+    "detail": "M3+codejudge_DeepSeek"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for codejudge_DeepSeek_inputs",
+    "passed": true,
+    "detail": "M3+codejudge_DeepSeek_inputs"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for codejudge_DeepSeek_trace",
+    "passed": true,
+    "detail": "M3+codejudge_DeepSeek_trace"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for codejudge_Llama",
+    "passed": true,
+    "detail": "M3+codejudge_Llama"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for codejudge_Llama_inputs",
+    "passed": true,
+    "detail": "M3+codejudge_Llama_inputs"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for codejudge_Llama_trace",
+    "passed": true,
+    "detail": "M3+codejudge_Llama_trace"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for codejudge_Qwen",
+    "passed": true,
+    "detail": "M3+codejudge_Qwen"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for codejudge_Qwen_inputs",
+    "passed": true,
+    "detail": "M3+codejudge_Qwen_inputs"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for codejudge_Qwen_trace",
+    "passed": true,
+    "detail": "M3+codejudge_Qwen_trace"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for diting_1p5b",
+    "passed": true,
+    "detail": "M3+diting_1p5b"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for diting_7b",
+    "passed": true,
+    "detail": "M3+diting_7b"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for icescore_DeepSeek",
+    "passed": true,
+    "detail": "M3+icescore_DeepSeek"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for icescore_DeepSeek_inputs",
+    "passed": true,
+    "detail": "M3+icescore_DeepSeek_inputs"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for icescore_DeepSeek_trace",
+    "passed": true,
+    "detail": "M3+icescore_DeepSeek_trace"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for icescore_Llama",
+    "passed": true,
+    "detail": "M3+icescore_Llama"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for icescore_Llama_inputs",
+    "passed": true,
+    "detail": "M3+icescore_Llama_inputs"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for icescore_Llama_trace",
+    "passed": true,
+    "detail": "M3+icescore_Llama_trace"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for icescore_Qwen",
+    "passed": true,
+    "detail": "M3+icescore_Qwen"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for icescore_Qwen_inputs",
+    "passed": true,
+    "detail": "M3+icescore_Qwen_inputs"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for icescore_Qwen_trace",
+    "passed": true,
+    "detail": "M3+icescore_Qwen_trace"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for lever_noexec_s42",
+    "passed": true,
+    "detail": "M3+lever_noexec_s42"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for lever_s42",
+    "passed": true,
+    "detail": "M3+lever_s42"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for notrace_s42",
+    "passed": true,
+    "detail": "M3+notrace_s42"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for notrace_s43",
+    "passed": true,
+    "detail": "M3+notrace_s43"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for notrace_s44",
+    "passed": true,
+    "detail": "M3+notrace_s44"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for openia_s42",
+    "passed": true,
+    "detail": "M3+openia_s42"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for orig_s42",
+    "passed": true,
+    "detail": "M3+orig_s42"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for orig_s43",
+    "passed": true,
+    "detail": "M3+orig_s43"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for orig_s44",
+    "passed": true,
+    "detail": "M3+orig_s44"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for rankef_s42",
+    "passed": true,
+    "detail": "M3+rankef_s42"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for vanilla_DeepSeek",
+    "passed": true,
+    "detail": "M3+vanilla_DeepSeek"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for vanilla_DeepSeek_inputs",
+    "passed": true,
+    "detail": "M3+vanilla_DeepSeek_inputs"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for vanilla_DeepSeek_trace",
+    "passed": true,
+    "detail": "M3+vanilla_DeepSeek_trace"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for vanilla_Llama",
+    "passed": true,
+    "detail": "M3+vanilla_Llama"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for vanilla_Llama_inputs",
+    "passed": true,
+    "detail": "M3+vanilla_Llama_inputs"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for vanilla_Llama_trace",
+    "passed": true,
+    "detail": "M3+vanilla_Llama_trace"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for vanilla_Qwen",
+    "passed": true,
+    "detail": "M3+vanilla_Qwen"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for vanilla_Qwen_inputs",
+    "passed": true,
+    "detail": "M3+vanilla_Qwen_inputs"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for vanilla_Qwen_trace",
+    "passed": true,
+    "detail": "M3+vanilla_Qwen_trace"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for orig_seed_average",
+    "passed": true,
+    "detail": "M5_seed_average"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for orig_seed_probability_average",
+    "passed": true,
+    "detail": "M5_seed_average"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for notrace_seed_average",
+    "passed": true,
+    "detail": "M4_seed_average"
+  },
+  {
+    "unit": "external",
+    "check": "M3 augmentation available for notrace_seed_probability_average",
+    "passed": true,
+    "detail": "M4_seed_average"
+  }
+]

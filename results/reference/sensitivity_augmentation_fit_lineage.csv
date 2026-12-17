@@ -1,0 +1,3 @@
+unit,fit_source,fit_candidates,fit_tasks,evaluation_candidates,evaluation_tasks,task_disjoint,fit_candidate_id_sha256,evaluation_candidate_id_sha256,fit_features,feature_transform,crash_used_as_feature
+fixed,saved validation predictions,498,166,507,169,True,903161224f2907dcf299efb2c555206121a9938b5d24dd8268be8652c55f399f,56e79cfaa9856ce8eede08d8add4dd6d425dce10f89e07916fff3c81bd1004df,"model,benchmark,logit(clipped score)","logit(clip(x,1e-06,0.999999))",False
+external,saved in-distribution OOF predictions,5010,1670,1833,611,True,ff0225cc577e78a02c4b7a4e864fbca2c7767a2b2e5d2b5ff857cc9c0ec43403,d5f2cd3338d4b76753118f9b494a61fdb83a2a292eb86866b0522861f9dcf524,"model,benchmark,logit(clipped score)","logit(clip(x,1e-06,0.999999))",False

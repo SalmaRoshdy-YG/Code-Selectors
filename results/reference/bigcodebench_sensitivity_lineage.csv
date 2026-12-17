@@ -1,0 +1,16 @@
+population,scenario,fold,train_tasks,eval_tasks,eval_candidates,task_disjoint,label_policy
+OOF,historical,0,1202,335,1005,True,historical
+OOF,historical,1,1202,335,1005,True,historical
+OOF,historical,2,1203,334,1002,True,historical
+OOF,historical,3,1203,334,1002,True,historical
+OOF,historical,4,1205,332,996,True,historical
+OOF,official_replacement,0,1202,335,1005,True,official_replacement
+OOF,official_replacement,1,1202,335,1005,True,official_replacement
+OOF,official_replacement,2,1203,334,1002,True,official_replacement
+OOF,official_replacement,3,1203,334,1002,True,official_replacement
+OOF,official_replacement,4,1205,332,996,True,official_replacement
+OOF,exclude_disputed,0,1201,334,1000,True,exclude_disputed
+OOF,exclude_disputed,1,1200,335,1000,True,exclude_disputed
+OOF,exclude_disputed,2,1202,334,999,True,exclude_disputed
+OOF,exclude_disputed,3,1201,334,1000,True,exclude_disputed
+OOF,exclude_disputed,4,1204,331,991,True,exclude_disputed

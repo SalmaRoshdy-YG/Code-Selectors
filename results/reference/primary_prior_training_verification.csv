@@ -1,0 +1,8 @@
+unit,partition,train_rows,train_tasks,eval_rows,eval_tasks,max_abs_error
+oof,cv0,3606,1202,1005,335,0.0
+oof,cv1,3606,1202,1005,335,0.0
+oof,cv2,3609,1203,1002,334,0.0
+oof,cv3,3609,1203,1002,334,0.0
+oof,cv4,3615,1205,996,332,0.0
+fixed,fixed train,4005,1335,507,169,0.0
+external,in-distribution train,4005,1335,1833,611,0.0

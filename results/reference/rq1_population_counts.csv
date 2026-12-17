@@ -1,0 +1,10 @@
+unit,cohort,candidates,tasks,mixed_label_tasks,correct,incorrect,correctness_prevalence,excluded_candidates,excluded_tasks,definition
+oof,full,5010,1670,656,2456,2554,0.4902195608782435,0,0,all rows
+oof,recorded_nc,4098,1560,489,2456,1642,0.5993167398731089,912,110,recorded crashed==0 (not verified normal termination)
+oof,recorded_nc_exposed_pass,2858,1273,135,2455,403,0.8589923023093072,2152,397,recorded crashed==0 and exposed_pass_frac==1
+fixed,full,507,169,74,241,266,0.4753451676528599,0,0,all rows
+fixed,recorded_nc,419,162,54,241,178,0.5751789976133651,88,7,recorded crashed==0 (not verified normal termination)
+fixed,recorded_nc_exposed_pass,280,131,13,241,39,0.8607142857142858,227,38,recorded crashed==0 and exposed_pass_frac==1
+external,full,1833,611,328,622,1211,0.3393344244408074,0,0,all rows
+external,recorded_nc,1306,577,232,622,684,0.4762633996937213,527,34,recorded crashed==0 (not verified normal termination)
+external,recorded_nc_exposed_pass,650,411,11,622,28,0.9569230769230768,1183,200,recorded crashed==0 and exposed_pass_frac==1

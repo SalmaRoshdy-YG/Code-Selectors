@@ -1,0 +1,120 @@
+\begin{tabular}{lrrrr}
+\hline
+Population & Method & AUROC & Pairwise accuracy & Top-1 accuracy \\
+\hline
+OOF & Generator success rate & 0.641 & 0.812 & 0.730 \\
+OOF & Combined rule & 0.740 & 0.868 & 0.748 \\
+OOF & Crash detector & 0.644 & 0.651 & 0.660 \\
+OOF & LEVER (verifier) & 0.719 & 0.689 & 0.679 \\
+OOF & OPENIA & 0.740 & 0.772 & 0.711 \\
+OOF & RankEF & 0.583 & 0.470 & 0.595 \\
+OOF & DeepSeek-R1 CodeJudge (+ inputs) & 0.748 & 0.770 & 0.710 \\
+OOF & DeepSeek-R1 CodeJudge (+ trace) & 0.795 & 0.833 & 0.730 \\
+OOF & DeepSeek-R1 CodeJudge (static) & 0.740 & 0.770 & 0.706 \\
+OOF & Llama CodeJudge (+ inputs) & 0.567 & 0.535 & 0.624 \\
+OOF & Llama CodeJudge (+ trace) & 0.644 & 0.595 & 0.645 \\
+OOF & Llama CodeJudge (static) & 0.555 & 0.520 & 0.616 \\
+OOF & Qwen CodeJudge (+ inputs) & 0.621 & 0.602 & 0.645 \\
+OOF & Qwen CodeJudge (+ trace) & 0.703 & 0.688 & 0.674 \\
+OOF & Qwen CodeJudge (static) & 0.618 & 0.597 & 0.642 \\
+OOF & DeepSeek-R1 ICE-Score (+ inputs) & 0.737 & 0.768 & 0.708 \\
+OOF & DeepSeek-R1 ICE-Score (+ trace) & 0.768 & 0.788 & 0.719 \\
+OOF & DeepSeek-R1 ICE-Score (static) & 0.719 & 0.757 & 0.702 \\
+OOF & Llama ICE-Score (+ inputs) & 0.586 & 0.540 & 0.623 \\
+OOF & Llama ICE-Score (+ trace) & 0.640 & 0.583 & 0.639 \\
+OOF & Llama ICE-Score (static) & 0.574 & 0.529 & 0.620 \\
+OOF & Qwen ICE-Score (+ inputs) & 0.668 & 0.615 & 0.649 \\
+OOF & Qwen ICE-Score (+ trace) & 0.735 & 0.711 & 0.683 \\
+OOF & Qwen ICE-Score (static) & 0.611 & 0.587 & 0.637 \\
+OOF & DeepSeek-R1 Vanilla (+ inputs) & 0.772 & 0.795 & 0.720 \\
+OOF & DeepSeek-R1 Vanilla (+ trace) & 0.788 & 0.825 & 0.729 \\
+OOF & DeepSeek-R1 Vanilla (static) & 0.758 & 0.791 & 0.714 \\
+OOF & Llama Vanilla (+ inputs) & 0.541 & 0.524 & 0.617 \\
+OOF & Llama Vanilla (+ trace) & 0.650 & 0.613 & 0.647 \\
+OOF & Llama Vanilla (static) & 0.534 & 0.517 & 0.615 \\
+OOF & Qwen Vanilla (+ inputs) & 0.564 & 0.562 & 0.629 \\
+OOF & Qwen Vanilla (+ trace) & 0.634 & 0.636 & 0.655 \\
+OOF & Qwen Vanilla (static) & 0.556 & 0.563 & 0.629 \\
+OOF & Code-DiTing 1.5B & 0.754 & 0.723 & 0.691 \\
+OOF & Code-DiTing 7B & 0.796 & 0.781 & 0.706 \\
+OOF & Logistic M2 & 0.626 & 0.812 & 0.730 \\
+OOF & Logistic M3 & 0.728 & 0.868 & 0.748 \\
+OOF & ICT-Eval & 0.673 & 0.650 & 0.661 \\
+Fixed test & Generator success rate & 0.649 & 0.808 & 0.730 \\
+Fixed test & Combined rule & 0.742 & 0.851 & 0.741 \\
+Fixed test & Crash detector & 0.638 & 0.665 & 0.655 \\
+Fixed test & LEVER (verifier) & 0.719 & 0.765 & 0.705 \\
+Fixed test & OPENIA & 0.733 & 0.768 & 0.718 \\
+Fixed test & RankEF & 0.674 & 0.451 & 0.585 \\
+Fixed test & DeepSeek-R1 CodeJudge (+ inputs) & 0.735 & 0.715 & 0.695 \\
+Fixed test & DeepSeek-R1 CodeJudge (+ trace) & 0.774 & 0.826 & 0.721 \\
+Fixed test & DeepSeek-R1 CodeJudge (static) & 0.697 & 0.715 & 0.679 \\
+Fixed test & Llama CodeJudge (+ inputs) & 0.550 & 0.534 & 0.607 \\
+Fixed test & Llama CodeJudge (+ trace) & 0.633 & 0.632 & 0.641 \\
+Fixed test & Llama CodeJudge (static) & 0.554 & 0.570 & 0.621 \\
+Fixed test & Qwen CodeJudge (+ inputs) & 0.614 & 0.575 & 0.629 \\
+Fixed test & Qwen CodeJudge (+ trace) & 0.712 & 0.711 & 0.679 \\
+Fixed test & Qwen CodeJudge (static) & 0.616 & 0.594 & 0.638 \\
+Fixed test & DeepSeek-R1 ICE-Score (+ inputs) & 0.758 & 0.779 & 0.718 \\
+Fixed test & DeepSeek-R1 ICE-Score (+ trace) & 0.728 & 0.729 & 0.689 \\
+Fixed test & DeepSeek-R1 ICE-Score (static) & 0.645 & 0.680 & 0.665 \\
+Fixed test & Llama ICE-Score (+ inputs) & 0.582 & 0.580 & 0.634 \\
+Fixed test & Llama ICE-Score (+ trace) & 0.598 & 0.560 & 0.625 \\
+Fixed test & Llama ICE-Score (static) & 0.565 & 0.565 & 0.624 \\
+Fixed test & Qwen ICE-Score (+ inputs) & 0.644 & 0.582 & 0.628 \\
+Fixed test & Qwen ICE-Score (+ trace) & 0.699 & 0.702 & 0.667 \\
+Fixed test & Qwen ICE-Score (static) & 0.546 & 0.545 & 0.616 \\
+Fixed test & DeepSeek-R1 Vanilla (+ inputs) & 0.746 & 0.746 & 0.714 \\
+Fixed test & DeepSeek-R1 Vanilla (+ trace) & 0.746 & 0.786 & 0.717 \\
+Fixed test & DeepSeek-R1 Vanilla (static) & 0.732 & 0.739 & 0.706 \\
+Fixed test & Llama Vanilla (+ inputs) & 0.535 & 0.538 & 0.612 \\
+Fixed test & Llama Vanilla (+ trace) & 0.641 & 0.655 & 0.648 \\
+Fixed test & Llama Vanilla (static) & 0.533 & 0.533 & 0.608 \\
+Fixed test & Qwen Vanilla (+ inputs) & 0.536 & 0.551 & 0.615 \\
+Fixed test & Qwen Vanilla (+ trace) & 0.597 & 0.605 & 0.635 \\
+Fixed test & Qwen Vanilla (static) & 0.536 & 0.551 & 0.615 \\
+Fixed test & Code-DiTing 1.5B & 0.673 & 0.576 & 0.608 \\
+Fixed test & Code-DiTing 7B & 0.748 & 0.749 & 0.683 \\
+Fixed test & Logistic M2 & 0.649 & 0.808 & 0.730 \\
+Fixed test & Logistic M3 & 0.742 & 0.851 & 0.741 \\
+Fixed test & ICT-Eval & 0.669 & 0.629 & 0.638 \\
+LiveCodeBench & Generator success rate & 0.748 & 0.966 & 0.640 \\
+LiveCodeBench & Combined rule & 0.843 & 0.976 & 0.642 \\
+LiveCodeBench & Crash detector & 0.718 & 0.700 & 0.448 \\
+LiveCodeBench & LEVER (verifier) & 0.711 & 0.686 & 0.441 \\
+LiveCodeBench & OPENIA & 0.812 & 0.716 & 0.435 \\
+LiveCodeBench & RankEF & 0.639 & 0.291 & 0.216 \\
+LiveCodeBench & DeepSeek-R1 CodeJudge (+ inputs) & 0.900 & 0.902 & 0.574 \\
+LiveCodeBench & DeepSeek-R1 CodeJudge (+ trace) & 0.890 & 0.910 & 0.579 \\
+LiveCodeBench & DeepSeek-R1 CodeJudge (static) & 0.890 & 0.912 & 0.585 \\
+LiveCodeBench & Llama CodeJudge (+ inputs) & 0.601 & 0.527 & 0.353 \\
+LiveCodeBench & Llama CodeJudge (+ trace) & 0.624 & 0.549 & 0.372 \\
+LiveCodeBench & Llama CodeJudge (static) & 0.577 & 0.507 & 0.340 \\
+LiveCodeBench & Qwen CodeJudge (+ inputs) & 0.703 & 0.612 & 0.394 \\
+LiveCodeBench & Qwen CodeJudge (+ trace) & 0.759 & 0.671 & 0.425 \\
+LiveCodeBench & Qwen CodeJudge (static) & 0.710 & 0.611 & 0.393 \\
+LiveCodeBench & DeepSeek-R1 ICE-Score (+ inputs) & 0.857 & 0.863 & 0.555 \\
+LiveCodeBench & DeepSeek-R1 ICE-Score (+ trace) & 0.855 & 0.865 & 0.557 \\
+LiveCodeBench & DeepSeek-R1 ICE-Score (static) & 0.854 & 0.857 & 0.557 \\
+LiveCodeBench & Llama ICE-Score (+ inputs) & 0.622 & 0.542 & 0.358 \\
+LiveCodeBench & Llama ICE-Score (+ trace) & 0.684 & 0.574 & 0.381 \\
+LiveCodeBench & Llama ICE-Score (static) & 0.593 & 0.547 & 0.356 \\
+LiveCodeBench & Qwen ICE-Score (+ inputs) & 0.761 & 0.657 & 0.411 \\
+LiveCodeBench & Qwen ICE-Score (+ trace) & 0.833 & 0.745 & 0.462 \\
+LiveCodeBench & Qwen ICE-Score (static) & 0.763 & 0.668 & 0.418 \\
+LiveCodeBench & DeepSeek-R1 Vanilla (+ inputs) & 0.918 & 0.928 & 0.600 \\
+LiveCodeBench & DeepSeek-R1 Vanilla (+ trace) & 0.918 & 0.932 & 0.597 \\
+LiveCodeBench & DeepSeek-R1 Vanilla (static) & 0.919 & 0.931 & 0.601 \\
+LiveCodeBench & Llama Vanilla (+ inputs) & 0.633 & 0.546 & 0.362 \\
+LiveCodeBench & Llama Vanilla (+ trace) & 0.722 & 0.576 & 0.381 \\
+LiveCodeBench & Llama Vanilla (static) & 0.588 & 0.531 & 0.354 \\
+LiveCodeBench & Qwen Vanilla (+ inputs) & 0.660 & 0.623 & 0.395 \\
+LiveCodeBench & Qwen Vanilla (+ trace) & 0.752 & 0.693 & 0.437 \\
+LiveCodeBench & Qwen Vanilla (static) & 0.675 & 0.635 & 0.401 \\
+LiveCodeBench & Code-DiTing 1.5B & 0.828 & 0.688 & 0.442 \\
+LiveCodeBench & Code-DiTing 7B & 0.906 & 0.864 & 0.557 \\
+LiveCodeBench & Logistic M2 & 0.748 & 0.966 & 0.640 \\
+LiveCodeBench & Logistic M3 & 0.843 & 0.976 & 0.642 \\
+LiveCodeBench & ICT-Eval & 0.631 & 0.563 & 0.355 \\
+\hline
+\end{tabular}

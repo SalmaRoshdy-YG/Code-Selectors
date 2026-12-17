@@ -1,0 +1,34 @@
+{
+  "figure_content": {
+    "rq1_benchmarks.pdf": "efaa4e595e8026543b978be81fe9eb17fdd1843597227e85f5f3ee57c5d84aff",
+    "rq2_agreement.pdf": "4a2132508cc1b7ffb8b647e7ce148c15abe9e89a43ca23f34d40ef291d6a1e71",
+    "rq3_histograms.pdf": "833b93fecdfaaaddd1188bba12dae1c3afb7931ebb9f5d7d4e0af3d92e1d293a"
+  },
+  "ranking": {
+    "augmentation_summary.csv": "875174764cb5fe04118ac0e896d0418b47d7478e11eafd2b7ff874d9c258c7eb",
+    "contrasts.csv": "3552beb7e56978742c3fbf07adb12fcf882a2c610d4ff65b9ef46edb6726d382",
+    "detector_only.csv": "2994e9ab82470b5cca538cdf6bc39378e34f6a9706ecbfc64f71bbcc9e6c3edb",
+    "dominance.csv": "99c66c409a1c88d01fad3e89e2dda41decf0e82593f07861afb9aaf658bf07b0",
+    "execution_availability.csv": "5cbd21ad336c51487d5d1db03389d903ca26646b62185024b19cf154c5cf2e89",
+    "fits_external.csv": "c5dcd762d4fa5dfc2b27d27ebdd8cd0a291330055c37c570a2a024dc706cdf1b",
+    "fits_fixed.csv": "c6d8cf28587e2970c24681fd232f2c57b7f5d108b27655010f63b10b8de8bde7",
+    "generator.csv": "2b81e9e30e4a22861eb4d695537d4d25a398610664c894d815606c4c9ada33e8",
+    "generator_summary.csv": "a97a501c0db53d20ce8ad4bc622359a73bd72c4b22d4f5c94659c71f73cf6405",
+    "holm.csv": "e4f5badaf6b181e43bd0a1533ff31da47f8df379a649e1d63c25e1ededb37bc6",
+    "independent_fits.csv": "c27abadac70af854f502413378ac8487b02e57004ea8b0bb4ec7b61d1e084c8a",
+    "judge_cells.csv": "37e8ca38e9d1f4035e4644c7e2238a8d88c7ca239ed6b637dff86fd752469dd9",
+    "judge_contrasts.csv": "b8e2f27a47a62f9b175112340e683462d9c65317e20e86376c4438028579190f",
+    "judge_summary.csv": "c6675e59e01a5bb83684b26af22fbab8aaa61daba251fbfe961dec86086c5de9",
+    "lineage_external.csv": "32f363f80eb17e71752d65117e325534795e244825c8a7421f1b78f7ddba32b8",
+    "lineage_fixed.csv": "f9dbc8278e680b72e5051bbf1e5f5aa5523f653acfba468ae30c39685c01d965",
+    "performance.csv": "eb6b2502a89fe0f233be89f7029ce892c0ff45a46a2582767d9a6a49399b26c0",
+    "pool_summary.csv": "1ba3f041a4373e05649b5b38453af548b26dd2c25bf26e1f1d31797daff71a02",
+    "rankef_by_generator.csv": "04f0b2142613d0ab20a46f20148c8196fd288a7155a2d8da946a4af93351aee4",
+    "rankef_pairs.csv": "3a88ee637f395723d52ec159d66a15f6c53ed50c84488f0da3484e979978467e",
+    "scores_external.csv": "e82843e3348c4ea0e8988ca2eebf61ab1616004a8a7906386c0532408909a354",
+    "scores_fixed.csv": "2708acd18e013285f19a623cb9b2d70f2bbd927ffbe6dc7e319952fa55d09ac5",
+    "selection.csv": "963d08d3d031c5c6223947961b0dd6fa42564b8338496206f76ecc938b865d9d",
+    "selection_summary.csv": "0961411d9059e13b66e1f947fb6fca4fee7a20bb6a134a874a93a5b3887d52bf",
+    "source_map.csv": "017786e4f9b002279d39499f62c769a0b345307faaf3affaa23d6a1f05dc85c5"
+  }
+}

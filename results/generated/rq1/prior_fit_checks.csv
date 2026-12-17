@@ -1,0 +1,8 @@
+unit,partition,training_candidates,training_tasks,evaluation_candidates,evaluation_tasks,task_disjoint
+oof,0,3606,1202,1005,335,True
+oof,1,3606,1202,1005,335,True
+oof,2,3609,1203,1002,334,True
+oof,3,3609,1203,1002,334,True
+oof,4,3615,1205,996,332,True
+fixed,fixed,4005,1335,507,169,True
+external,external,4005,1335,1833,611,True

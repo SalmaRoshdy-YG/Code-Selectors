@@ -1,0 +1,8 @@
+unit,partition,training_candidates,evaluation_candidates,features,status
+oof,0,3606,1005,M2: generator+benchmark | M3: generator+benchmark+execution status | NC refit: generator+benchmark,refitted training-only
+oof,1,3606,1005,M2: generator+benchmark | M3: generator+benchmark+execution status | NC refit: generator+benchmark,refitted training-only
+oof,2,3609,1002,M2: generator+benchmark | M3: generator+benchmark+execution status | NC refit: generator+benchmark,refitted training-only
+oof,3,3609,1002,M2: generator+benchmark | M3: generator+benchmark+execution status | NC refit: generator+benchmark,refitted training-only
+oof,4,3615,996,M2: generator+benchmark | M3: generator+benchmark+execution status | NC refit: generator+benchmark,refitted training-only
+fixed,fixed,4005,507,M2: generator+benchmark | M3: generator+benchmark+execution status | NC refit: generator+benchmark,refitted training-only
+external,external,4005,1833,M2: generator+benchmark | M3: generator+benchmark+execution status | NC refit: generator+benchmark,refitted training-only
