@@ -1,0 +1,131 @@
+{
+  "config": {
+    "data_dir": "ICTEVAL",
+    "inputs": null,
+    "splits": "ICTEVAL/baselines/folds/splits_fold2.json",
+    "problems_csv": null,
+    "split_report": "",
+    "allow_missing_splits": false,
+    "out": "ICTEVAL/baselines/folds/lever_fold2.parquet",
+    "backbone": "google-t5/t5-large",
+    "seeds": [
+      42
+    ],
+    "epochs": 10,
+    "lr": 5e-05,
+    "warmup": 100,
+    "tasks_per_step": 16,
+    "programs_per_task": 4,
+    "micro_batch": 16,
+    "eval_batch_size": 64,
+    "max_len": 512,
+    "truncation": "balanced",
+    "precision": "bf16",
+    "grad_ckpt": true,
+    "device": "cuda",
+    "determinism_warn_only": false,
+    "max_rows": null,
+    "save_ckpt_dir": null
+  },
+  "seeds": {
+    "42": {
+      "threshold": 0.6001883149147034,
+      "best_epoch": 4,
+      "best_step": 304,
+      "best_val_tau": 0.5027257384410931,
+      "history": [
+        {
+          "seed": 42,
+          "epoch": 1,
+          "step": 76,
+          "train_loss": 1.3513677038840557,
+          "val_tau": 0.36191829875122644
+        },
+        {
+          "seed": 42,
+          "epoch": 2,
+          "step": 152,
+          "train_loss": 0.6372846667899897,
+          "val_tau": 0.4028071593301861
+        },
+        {
+          "seed": 42,
+          "epoch": 3,
+          "step": 228,
+          "train_loss": 0.5836264653817603,
+          "val_tau": 0.4569694247353959
+        },
+        {
+          "seed": 42,
+          "epoch": 4,
+          "step": 304,
+          "train_loss": 0.550835780701355,
+          "val_tau": 0.5027257384410931
+        },
+        {
+          "seed": 42,
+          "epoch": 5,
+          "step": 380,
+          "train_loss": 0.5134822281665707,
+          "val_tau": 0.48694606970934196
+        },
+        {
+          "seed": 42,
+          "epoch": 6,
+          "step": 456,
+          "train_loss": 0.48396010079274054,
+          "val_tau": 0.49438036084994263
+        },
+        {
+          "seed": 42,
+          "epoch": 7,
+          "step": 532,
+          "train_loss": 0.4355656106123014,
+          "val_tau": 0.4874770905050992
+        },
+        {
+          "seed": 42,
+          "epoch": 8,
+          "step": 608,
+          "train_loss": 0.4030011540866996,
+          "val_tau": 0.4925217880647924
+        },
+        {
+          "seed": 42,
+          "epoch": 9,
+          "step": 684,
+          "train_loss": 0.35498696773950206,
+          "val_tau": 0.4473850204254314
+        },
+        {
+          "seed": 42,
+          "epoch": 10,
+          "step": 760,
+          "train_loss": 0.3198082967857389,
+          "val_tau": 0.44366787485513104
+        }
+      ],
+      "eval_tau": {
+        "BigCodeBench/test": 0.3535869518468576,
+        "HumanEvalPlus/test": 0.19258407745788786,
+        "LiveCodeBench/heldout": 0.3940269572339166,
+        "MBPP/test": 0.47809318047662064
+      }
+    }
+  },
+  "inputs": [
+    "ICTEVAL/rich_HumanEvalPlus_DeepSeek_v3fresh.parquet",
+    "ICTEVAL/rich_HumanEvalPlus_Llama_v3fresh.parquet",
+    "ICTEVAL/rich_HumanEvalPlus_Qwen_v3fresh.parquet",
+    "ICTEVAL/rich_MBPP_DeepSeek_v3fresh.parquet",
+    "ICTEVAL/rich_MBPP_Llama_v3fresh.parquet",
+    "ICTEVAL/rich_MBPP_Qwen_v3fresh.parquet",
+    "ICTEVAL/rich_BigCodeBench_DeepSeek_v3fresh.parquet",
+    "ICTEVAL/rich_BigCodeBench_Llama_v3fresh.parquet",
+    "ICTEVAL/rich_BigCodeBench_Qwen_v3fresh.parquet",
+    "ICTEVAL/rich_LiveCodeBench_DeepSeek_v3fresh.parquet",
+    "ICTEVAL/rich_LiveCodeBench_Llama_v3fresh.parquet",
+    "ICTEVAL/rich_LiveCodeBench_Qwen_v3fresh.parquet"
+  ],
+  "runtime_s": 3058.5391709804535
+}

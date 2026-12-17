@@ -1,0 +1,5 @@
+benchmark,n_rows,median_exposed_tests,orig_pct_truncated,orig_median_trace_tokens,orig_median_tests_started,orig_median_tests_complete,alltests_pct_truncated,alltests_pct_out_cut,alltests_pct_in_cut,alltests_pct_with_states,alltests_median_trace_tokens,alltests_max_trace_tokens,alltests_median_tests_represented,alltests_pct_all_tests_represented,alltests_unaligned_inputs_rows,alltests_rejected_inputs
+HumanEvalPlus,492,54.0,99.79674796747967,510.0,3.0,2.0,87.1951219512195,47.357723577235774,81.70731707317073,8.536585365853659,384.0,384,54.0,100.0,0,0
+MBPP,1122,52.0,96.79144385026738,510.0,4.0,3.0,82.0855614973262,46.613190730837786,80.03565062388593,9.536541889483066,384.0,384,52.0,100.0,0,0
+BigCodeBench,3396,2.0,64.31095406360424,510.0,2.0,1.0,0.0,0.0,0.0,82.89163722025913,86.0,384,2.0,100.0,1771,0
+LiveCodeBench,1833,11.0,95.74468085106383,510.0,1.0,0.0,67.21222040370976,12.274959083469723,66.77577741407529,27.986906710310965,384.0,384,11.0,100.0,0,0

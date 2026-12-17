@@ -1,0 +1,30 @@
+{
+  "HumanEvalPlus": {
+    "n_all": 164,
+    "n_train": 131,
+    "n_val": 16,
+    "n_test": 17,
+    "role": "in-distribution (train/val/test + 5-fold OOF over all problems)"
+  },
+  "MBPP": {
+    "n_all": 374,
+    "n_train": 299,
+    "n_val": 37,
+    "n_test": 38,
+    "role": "in-distribution (train/val/test + 5-fold OOF over all problems)"
+  },
+  "LiveCodeBench": {
+    "n_all": 611,
+    "n_train": 488,
+    "n_val": 61,
+    "n_test": 62,
+    "role": "HELD-OUT (sealed; scored on ALL problems, never trained on)"
+  },
+  "BigCodeBench": {
+    "n_all": 1132,
+    "n_train": 905,
+    "n_val": 113,
+    "n_test": 114,
+    "role": "in-distribution (train/val/test + 5-fold OOF over all problems)"
+  }
+}
